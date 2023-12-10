@@ -362,6 +362,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-signalk](https://www.npmjs.com/package/homebridge-signalk) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
+| [homebridge-sinricpro](https://www.npmjs.com/package/homebridge-sinricpro) | 2023-12-10 | [↗](https://github.com/homebridge/verified/issues/618)
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-slide-shutter](https://www.npmjs.com/package/homebridge-slide-shutter) |
 | [homebridge-sma-home-manager](https://www.npmjs.com/package/homebridge-sma-home-manager) | 2023-10-12 | [↗](https://github.com/homebridge/verified/issues/527) |
