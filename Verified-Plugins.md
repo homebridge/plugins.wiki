@@ -459,6 +459,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
 | [homebridge-xiaomi-mi-air-purifier](https://www.npmjs.com/package/homebridge-xiaomi-mi-air-purifier) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
+| [homebridge-yamaha-receiver](https://www.npmjs.com/package/homebridge-yamaha-receiver) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/636) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-yet-another-ping](https://www.npmjs.com/package/homebridge-yet-another-ping) |
 | [homebridge-yindl](https://www.npmjs.com/package/homebridge-yindl) |
