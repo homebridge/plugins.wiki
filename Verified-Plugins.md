@@ -143,6 +143,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dyson-bp01](https://www.npmjs.com/package/homebridge-dyson-bp01) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-easee](https://www.npmjs.com/package/homebridge-easee) |
+| [homebridge-ecoforest-thermostat](https://www.npmjs.com/package/homebridge-ecoforest-thermostat) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/616) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
 | [homebridge-eggtimer-plugin](https://www.npmjs.com/package/homebridge-eggtimer-plugin) |
