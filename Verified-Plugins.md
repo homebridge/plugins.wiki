@@ -113,6 +113,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x) |
+| [homebridge-cool-automation](https://www.npmjs.com/package/homebridge-cool-automation) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/633) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
 | [homebridge-cron-scheduler](https://www.npmjs.com/package/homebridge-cron-scheduler) |
 | [homebridge-cuby](https://www.npmjs.com/package/homebridge-cuby) |
