@@ -134,6 +134,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye) |
+| [homebridge-dolphin](https://www.npmjs.com/package/homebridge-dolphin) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/635) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
 | [homebridge-dreo](https://www.npmjs.com/package/homebridge-dreo) |
