@@ -228,6 +228,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton) |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers) |
+| [homebridge-lg-enervu](https://www.npmjs.com/package/homebridge-lg-enervu) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/645) |
 | [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
