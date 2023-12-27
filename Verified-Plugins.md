@@ -449,6 +449,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check) |
 | [homebridge-wemo](https://www.npmjs.com/package/homebridge-wemo) |
+| [homebridge-winix-purifiers](https://www.npmjs.com/package/homebridge-winix-purifiers) | 2023-12-27 | [↗](https://github.com/homebridge/verified/issues/648) |
 | [homebridge-wiser](https://www.npmjs.com/package/homebridge-wiser) |
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
