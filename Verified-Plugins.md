@@ -210,6 +210,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans) |
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2) |
+| [homebridge-intelliclima](https://www.npmjs.com/package/homebridge-intelliclima) | 2023-12-29 | [↗](https://github.com/homebridge/verified/issues/663) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat) |
 | [homebridge-irobot](https://www.npmjs.com/package/homebridge-irobot) |
 | [homebridge-itho-daalderop](https://www.npmjs.com/package/homebridge-itho-daalderop) |
