@@ -419,6 +419,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tibber-price](https://www.npmjs.com/package/homebridge-tibber-price) |
 | [homebridge-tibberswitch](https://www.npmjs.com/package/homebridge-tibberswitch) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
+| [homebridge-tiko](https://www.npmjs.com/package/homebridge-tiko) | 2024-01-08 | [↗](https://github.com/homebridge/verified/issues/671) |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
 | [homebridge-tp-link-access-control](https://www.npmjs.com/package/homebridge-tp-link-access-control) |
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
