@@ -177,6 +177,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-frigidaire-dehumidifier](https://www.npmjs.com/package/homebridge-frigidaire-dehumidifier) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
+| [homebridge-futurehome](https://www.npmjs.com/package/homebridge-futurehome) | 2024-02-11 | [↗](https://github.com/homebridge/verified/issues/680) |
 | [homebridge-genie-aladdin-connect](https://www.npmjs.com/package/homebridge-genie-aladdin-connect) |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
