@@ -333,6 +333,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor) |
 | [homebridge-purpleair](https://www.npmjs.com/package/homebridge-purpleair) | 2023-09-03 | [↗](https://github.com/homebridge/verified/issues/564) |
 | [homebridge-qolsys](https://www.npmjs.com/package/homebridge-qolsys) |
+| [homebridge-ra2-select](https://www.npmjs.com/package/homebridge-ra2-select) | 2024-03-16 | [↗](https://github.com/homebridge/verified/issues/689) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-rademacher-homepilot](https://www.npmjs.com/package/homebridge-rademacher-homepilot) | 2023-09-14 | [↗](https://github.com/homebridge/verified/issues/569) |
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2) |
