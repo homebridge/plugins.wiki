@@ -123,6 +123,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-cloud](https://www.npmjs.com/package/homebridge-daikin-cloud) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
+| [homebridge-daikin-local-platform](https://www.npmjs.com/package/homebridge-daikin-local-platform) | 2024-03-16 | [↗](https://github.com/homebridge/verified/issues/677) |
 | [homebridge-daikin-oneplus](https://www.npmjs.com/package/homebridge-daikin-oneplus) |
 | [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
