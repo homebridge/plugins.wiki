@@ -201,6 +201,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homewizard-energy-socket](https://www.npmjs.com/package/homebridge-homewizard-energy-socket) |
+| [homebridge-homewizard-power-consumption](https://www.npmjs.com/package/homebridge-homewizard-power-consumption) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/697) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors) |
