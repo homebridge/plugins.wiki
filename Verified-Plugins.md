@@ -324,6 +324,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
 | [homebridge-playstation](https://www.npmjs.com/package/homebridge-playstation) |
+| [homebridge-playstation-game-title](https://www.npmjs.com/package/homebridge-playstation-game-title) | 2024-03-25 | [↗](https://github.com/homebridge/verified/issues/686) |
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) |
 | [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) |
