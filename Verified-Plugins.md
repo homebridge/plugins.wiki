@@ -289,6 +289,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat) | 2023-11-11 | [↗](https://github.com/homebridge/verified/issues/581)|
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) |
+| [homebridge-nordpool-baltics](https://www.npmjs.com/package/homebridge-nordpool-baltics) | 2024-03-25 | [↗](https://github.com/homebridge/verified/issues/693)|
 | [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
