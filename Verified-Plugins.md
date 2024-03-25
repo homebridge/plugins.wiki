@@ -292,6 +292,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
+| [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik) | 2023-03-25 | [↗](https://github.com/homebridge/verified/issues/706) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-onstar](https://www.npmjs.com/package/homebridge-onstar) |
 | [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame) |
