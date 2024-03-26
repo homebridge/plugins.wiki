@@ -260,7 +260,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mi-humidifier](https://www.npmjs.com/package/homebridge-mi-humidifier) |
 | [homebridge-mi-hygrothermograph](https://www.npmjs.com/package/homebridge-mi-hygrothermograph) |
 | [homebridge-micronova-agua-iot-stove](https://www.npmjs.com/package/homebridge-micronova-agua-iot-stove) |
-| [homebridge-midea-air](https://www.npmjs.com/package/homebridge-midea-air) |
 | [homebridge-midea-platform](https://www.npmjs.com/package/homebridge-midea-platform) | 2024-03-25 | [↗](https://github.com/homebridge/verified/issues/703) |
 | [homebridge-mieleathome](https://www.npmjs.com/package/homebridge-mieleathome) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
