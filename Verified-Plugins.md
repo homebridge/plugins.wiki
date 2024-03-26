@@ -392,6 +392,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
+| [homebridge-somfy-tahoma-screen](https://www.npmjs.com/package/homebridge-somfy-tahoma-screen) | 2024-03-26 | [↗](https://github.com/homebridge/verified/issues/694) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track) |
