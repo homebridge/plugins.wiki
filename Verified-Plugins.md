@@ -49,6 +49,7 @@ These plugins have been verified by the Homebridge team:
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
+| [@ubreu/homebridge-helios-kwl](https://www.npmjs.com/package/@ubreu/homebridge-helios-kwl) | 2024-03-30 | [↗](https://github.com/homebridge/verified/issues/704) |
 | [@ubreu/homebridge-ibrickso](https://www.npmjs.com/package/@ubreu/homebridge-ibricks) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/701) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
