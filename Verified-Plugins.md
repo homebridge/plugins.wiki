@@ -277,6 +277,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-musiccast-multiroom](https://www.npmjs.com/package/homebridge-musiccast-multiroom) |
 | [homebridge-my-wallbox](https://www.npmjs.com/package/homebridge-my-wallbox) |
 | [homebridge-mylink](https://www.npmjs.com/package/homebridge-mylink) |
+| [homebridge-myplace](https://www.npmjs.com/package/homebridge-myplace) | 2024-03-30 | [↗](https://github.com/homebridge/verified/issues/692) |
 | [homebridge-myq](https://www.npmjs.com/package/homebridge-myq) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-naim-audio](https://www.npmjs.com/package/homebridge-naim-audio) |
