@@ -71,6 +71,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-aladdinconnect](https://www.npmjs.com/package/homebridge-aladdinconnect) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
 | [homebridge-alexa-smarthome](https://www.npmjs.com/package/homebridge-alexa-smarthome) |
+| [homebridge-alphaess](https://www.npmjs.com/package/homebridge-alphaess) | 2024-04-07 | [↗](https://github.com/homebridge/verified/issues/720) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
