@@ -3,6 +3,8 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
+There are current **459** verified plugins.
+
 ## Current Requirements
 
 - **General**
