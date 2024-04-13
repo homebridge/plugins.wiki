@@ -253,6 +253,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
 | [homebridge-magic-occupancy](https://www.npmjs.com/package/homebridge-magic-occupancy) |
 | [homebridge-magichome-dynamic-platform](https://www.npmjs.com/package/homebridge-magichome-dynamic-platform) |
+| [homebridge-meater](https://www.npmjs.com/package/homebridge-meater) |
 | [homebridge-melcloud-control](https://www.npmjs.com/package/homebridge-melcloud-control) |
 | [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
 | [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
