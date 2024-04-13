@@ -269,8 +269,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-miot](https://www.npmjs.com/package/homebridge-miot) |
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
+| [homebridge-moonraker](https://www.npmjs.com/package/homebridge-moonraker) | 2024-04-13 | [↗](https://github.com/homebridge/verified/issues/719) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
-| [homebridge-mqtt-ceiling-fan-remote](https://www.npmjs.com/package/homebridge-homebridge-mqtt-ceiling-fan-remote) | 2024-04-01 | [↗](https://github.com/homebridge/verified/issues/707) |
+| [homebridge-mqtt-ceiling-fan-remote](https://www.npmjs.com/package/homebridge-mqtt-ceiling-fan-remote) | 2024-04-01 | [↗](https://github.com/homebridge/verified/issues/707) |
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota) |
 | [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor) | 2023-09-11 | [↗](https://github.com/homebridge/verified/issues/573) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
