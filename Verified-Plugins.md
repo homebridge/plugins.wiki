@@ -392,8 +392,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartdry](https://www.npmjs.com/package/homebridge-smartdry) |
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smarthomeng](https://www.npmjs.com/package/homebridge-smarthomeng) |
-| [homebridge-smartthings-ik](https://www.npmjs.com/package/homebridge-smartthings-ik) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
+| [homebridge-smartthings-ik](https://www.npmjs.com/package/homebridge-smartthings-ik) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-snowsense](https://www.npmjs.com/package/homebridge-snowsense) |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
