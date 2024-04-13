@@ -325,8 +325,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
 | [homebridge-philips-android-tv](https://www.npmjs.com/package/homebridge-philips-android-tv) |
 | [homebridge-philipsair-platform](https://www.npmjs.com/package/homebridge-philipsair-platform) |
-| [homebridge-pico-w-bridge](https://www.npmjs.com/package/homebridge-pico-w-bridge) |
 | [homebridge-pico](https://www.npmjs.com/package/homebridge-pico) |
+| [homebridge-pico-w-bridge](https://www.npmjs.com/package/homebridge-pico-w-bridge) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
