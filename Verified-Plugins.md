@@ -362,8 +362,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rointe-unofficial](https://www.npmjs.com/package/homebridge-rointe-unofficial) |
 | [homebridge-roomba2](https://www.npmjs.com/package/homebridge-roomba2) |
 | [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
-| [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
+| [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch) |
 | [homebridge-runnable-platform](https://www.npmjs.com/package/homebridge-runnable-platform) |
 | [homebridge-samsung-tizen](https://www.npmjs.com/package/homebridge-samsung-tizen) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
