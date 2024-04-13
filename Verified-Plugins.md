@@ -93,11 +93,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay) |
 | [homebridge-blauberg-vento](https://www.npmjs.com/package/homebridge-blauberg-vento) |
 | [homebridge-ble-thermobeacon](https://www.npmjs.com/package/homebridge-ble-thermobeacon) |
-| [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
+| [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
-| [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble) |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold) |
+| [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-boschcontrolpanel_bgseries](https://www.npmjs.com/package/homebridge-boschcontrolpanel_bgseries) |
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
