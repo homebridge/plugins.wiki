@@ -82,8 +82,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-appletv-enhanced](https://www.npmjs.com/package/homebridge-appletv-enhanced) | 2023-12-30 | [↗](https://github.com/homebridge/verified/issues/666) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-august](https://www.npmjs.com/package/homebridge-august) |
-| [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
+| [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-aws-iot](https://www.npmjs.com/package/homebridge-aws-iot) |
