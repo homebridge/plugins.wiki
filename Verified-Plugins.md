@@ -289,8 +289,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nb](https://www.npmjs.com/package/homebridge-nb) |
 | [homebridge-neptun-smart](https://www.npmjs.com/package/homebridge-neptun-smart) |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x) |
-| [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
+| [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
 | [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat) | 2023-11-11 | [↗](https://github.com/homebridge/verified/issues/581)|
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
