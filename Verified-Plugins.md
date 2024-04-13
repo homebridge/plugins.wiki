@@ -377,9 +377,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sensit-tank-monitor](https://www.npmjs.com/package/homebridge-sensit-tank-monitor) |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
 | [homebridge-sharkiq](https://www.npmjs.com/package/homebridge-sharkiq) |
+| [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-shelly-2pm-plus](https://www.npmjs.com/package/homebridge-shelly-2pm-plus) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
-| [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-signalk](https://www.npmjs.com/package/homebridge-signalk) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
