@@ -462,8 +462,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
 | [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow) |
-| [homebridge-wattbox-ip](https://www.npmjs.com/package/homebridge-wattbox-ip) |
 | [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox) |
+| [homebridge-wattbox-ip](https://www.npmjs.com/package/homebridge-wattbox-ip) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-weatherflow-tempest](https://www.npmjs.com/package/homebridge-weatherflow-tempest) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
