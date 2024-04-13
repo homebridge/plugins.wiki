@@ -69,10 +69,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-aladdinconnect](https://www.npmjs.com/package/homebridge-aladdinconnect) |
+| [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
 | [homebridge-alexa-smarthome](https://www.npmjs.com/package/homebridge-alexa-smarthome) |
 | [homebridge-alphaess](https://www.npmjs.com/package/homebridge-alphaess) | 2024-04-07 | [↗](https://github.com/homebridge/verified/issues/720) |
-| [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
 | [homebridge-ambient-weather-sensors](https://www.npmjs.com/package/homebridge-ambient-weather-sensors) | 2023-12-09 | [↗](https://github.com/homebridge/verified/issues/611) |
