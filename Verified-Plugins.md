@@ -401,9 +401,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-somfy-tahoma-screen](https://www.npmjs.com/package/homebridge-somfy-tahoma-screen) | 2024-03-26 | [↗](https://github.com/homebridge/verified/issues/694) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
+| [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track) |
-| [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform) |
 | [homebridge-spanet](https://www.npmjs.com/package/homebridge-spanet) | 2023-11-11 | [↗](https://github.com/homebridge/verified/issues/591) |
