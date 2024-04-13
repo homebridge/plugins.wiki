@@ -441,10 +441,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-ttlock](https://www.npmjs.com/package/homebridge-ttlock) |
-| [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir) |
-| [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
-| [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
+| [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir) |
+| [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
+| [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
 | [homebridge-twinkly-plus](https://github.com/vanHoesel/homebridge-twinkly-plus) |
 | [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
