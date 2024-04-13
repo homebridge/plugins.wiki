@@ -448,10 +448,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-twinkly-plus](https://github.com/vanHoesel/homebridge-twinkly-plus) |
 | [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
+| [homebridge-unifi-access](https://www.npmjs.com/package/homebridge-unifi-access) |
 | [homebridge-unifi-occupancy](https://www.npmjs.com/package/homebridge-unifi-occupancy) |
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
-| [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
+| [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower) |
 | [homebridge-ups](https://www.npmjs.com/package/homebridge-ups) |
 | [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active) |
