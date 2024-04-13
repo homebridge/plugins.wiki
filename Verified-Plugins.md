@@ -100,8 +100,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-boschcontrolpanel_bgseries](https://www.npmjs.com/package/homebridge-boschcontrolpanel_bgseries) |
-| [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
+| [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
 | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer) |
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam) |
