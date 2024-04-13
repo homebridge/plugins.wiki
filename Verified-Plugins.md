@@ -342,8 +342,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-programmable-http-switch](https://www.npmjs.com/package/homebridge-programmable-http-switch) |
 | [homebridge-prosegur](https://www.npmjs.com/package/homebridge-prosegur) |
 | [homebridge-prusa-link](https://www.npmjs.com/package/homebridge-prusa-link) |
-| [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor) |
 | [homebridge-purpleair](https://www.npmjs.com/package/homebridge-purpleair) | 2023-09-03 | [↗](https://github.com/homebridge/verified/issues/564) |
+| [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor) |
 | [homebridge-qolsys](https://www.npmjs.com/package/homebridge-qolsys) |
 | [homebridge-ra2-select](https://www.npmjs.com/package/homebridge-ra2-select) | 2024-03-16 | [↗](https://github.com/homebridge/verified/issues/689) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
