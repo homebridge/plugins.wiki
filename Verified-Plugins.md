@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are current **459** verified plugins.
+There are current **460** verified plugins.
 
 ## Current Requirements
 
@@ -250,6 +250,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-logic-switch](https://www.npmjs.com/package/homebridge-logic-switch) |
 | [homebridge-logo-platform](https://www.npmjs.com/package/homebridge-logo-platform) |
+| [homebridge-loxone-control](https://www.npmjs.com/package/homebridge-loxone-control) | 2024-04-19 | [↗](https://github.com/homebridge/verified/issues/683) |
 | [homebridge-loxone-proxy](https://www.npmjs.com/package/homebridge-loxone-proxy) |
 | [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
