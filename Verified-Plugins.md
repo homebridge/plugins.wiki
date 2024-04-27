@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are current **460** verified plugins.
+There are currently **461** verified plugins.
 
 ## Current Requirements
 
@@ -179,6 +179,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
 | [homebridge-flume](https://www.npmjs.com/package/homebridge-flume) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
+| [homebridge-foxess](https://www.npmjs.com/package/homebridge-foxess) | 2024-04-27 | [↗](https://github.com/homebridge/verified/issues/722) |
 | [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api) |
 | [homebridge-freebox-player-delta](https://www.npmjs.com/package/homebridge-freebox-player-delta) |
 | [homebridge-frigidaire-dehumidifier](https://www.npmjs.com/package/homebridge-frigidaire-dehumidifier) |
