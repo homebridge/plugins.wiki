@@ -385,6 +385,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-shelly-2pm-plus](https://www.npmjs.com/package/homebridge-shelly-2pm-plus) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
+| [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons) | 2024-05-04 | [↗](https://github.com/homebridge/verified/issues/723) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-signalk](https://www.npmjs.com/package/homebridge-signalk) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
