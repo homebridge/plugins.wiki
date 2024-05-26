@@ -39,7 +39,6 @@ These plugins have been verified by the Homebridge team:
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit) |
 | [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger) |
-| [@fjs21/homebridge-blueair](https://www.npmjs.com/package/@fjs21/homebridge-blueair) |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser) |
 | [@hernas/homebridge-panasonic-heat-pump](https://www.npmjs.com/package/@hernas/homebridge-panasonic-heat-pump) |
 | [@hernas/homebridge-salus-sq610](https://www.npmjs.com/package/@hernas/homebridge-salus-sq610) |
@@ -98,6 +97,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
+| [homebridge-blueair-purifier](https://www.npmjs.com/package/homebridge-blueair-purifier) | 2024-05-26 | [↗](https://github.com/homebridge/verified/issues/728) |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold) |
 | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
