@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **464** verified plugins.
+There are currently **465** verified plugins.
 
 ## Current Requirements
 
@@ -209,6 +209,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homewizard-energy-socket](https://www.npmjs.com/package/homebridge-homewizard-energy-socket) |
 | [homebridge-homewizard-power-consumption](https://www.npmjs.com/package/homebridge-homewizard-power-consumption) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/697) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
+| [homebridge-hsd](https://www.npmjs.com/package/homebridge-hsd) | 2024-05-26 | [↗](https://github.com/homebridge/verified/issues/685) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors) |
 | [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
