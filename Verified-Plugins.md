@@ -82,6 +82,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-appletv-enhanced](https://www.npmjs.com/package/homebridge-appletv-enhanced) | 2023-12-30 | [↗](https://github.com/homebridge/verified/issues/666) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
+| [homebridge-atomberg-fan](https://www.npmjs.com/package/homebridge-atomberg-fan) | 2024-05-31 | [↗](https://github.com/homebridge/verified/issues/729) |
 | [homebridge-august](https://www.npmjs.com/package/homebridge-august) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
