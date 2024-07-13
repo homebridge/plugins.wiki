@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **466** verified plugins.
+There are currently **467** verified plugins.
 
 ## Current Requirements
 
@@ -52,6 +52,7 @@ These plugins have been verified by the Homebridge team:
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
 | [@ubreu/homebridge-helios-kwl](https://www.npmjs.com/package/@ubreu/homebridge-helios-kwl) | 2024-03-30 | [↗](https://github.com/homebridge/verified/issues/704) |
 | [@ubreu/homebridge-ibricks](https://www.npmjs.com/package/@ubreu/homebridge-ibricks) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/701) |
+| [homebridge-2-enet](https://www.npmjs.com/package/homebridge-2-enet) | 2024-07-13 | [↗](https://github.com/homebridge/verified/issues/725) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
