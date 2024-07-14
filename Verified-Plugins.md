@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **467** verified plugins.
+There are currently **468** verified plugins.
 
 ## Current Requirements
 
@@ -187,6 +187,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-frigidaire-dehumidifier](https://www.npmjs.com/package/homebridge-frigidaire-dehumidifier) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
+| [homebridge-fujitsu-airstage](https://www.npmjs.com/package/homebridge-fujitsu-airstage) | 2024-07-14 | [↗](https://github.com/homebridge/verified/issues/732) |
 | [homebridge-futurehome](https://www.npmjs.com/package/homebridge-futurehome) | 2024-02-11 | [↗](https://github.com/homebridge/verified/issues/680) |
 | [homebridge-genie-aladdin-connect](https://www.npmjs.com/package/homebridge-genie-aladdin-connect) |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
