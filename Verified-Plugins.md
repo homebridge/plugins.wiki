@@ -3,7 +3,7 @@
 
 Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **468** verified plugins.
+There are currently **466** verified plugins.
 
 ## Current Requirements
 
@@ -374,7 +374,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
 | [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch) |
-| [homebridge-runnable-platform](https://www.npmjs.com/package/homebridge-runnable-platform) |
 | [homebridge-samsung-tizen](https://www.npmjs.com/package/homebridge-samsung-tizen) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
 | [homebridge-samsungtvht](https://www.npmjs.com/package/homebridge-samsungtvht) |
@@ -388,7 +387,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
 | [homebridge-sharkiq](https://www.npmjs.com/package/homebridge-sharkiq) |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
-| [homebridge-shelly-2pm-plus](https://www.npmjs.com/package/homebridge-shelly-2pm-plus) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons) | 2024-05-04 | [↗](https://github.com/homebridge/verified/issues/723) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
