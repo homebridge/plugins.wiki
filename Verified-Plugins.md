@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **467** verified plugins.
+There are currently **468** verified plugins.
 
 ## Current Requirements
 
@@ -23,7 +23,7 @@ There are currently **467** verified plugins.
   - The plugin must not contain any analytics or calls that enable you to track the user.
   - If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Home
 
-These verification requirements were last updated on 2023-12-08. Existing verified plugins will have met the requirements at the time of verification, and not necessarily the current requirements.
+These verification requirements were last updated on 2023-12-08. Existing verified plugins will have met the requirements at the time of verification and not necessarily the current requirements.
 
 ## How To Get Your Plugin Verified
 
@@ -31,7 +31,7 @@ See https://github.com/homebridge/verified
 
 ## Verified Plugins
 
-These plugins have been verified by the Homebridge team:
+The Homebridge team has verified these plugins:
 
 | Plugin  | Date Verified | PR |
 |---------|:-------------:|:--:|
@@ -63,7 +63,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-aeg-robot](https://www.npmjs.com/package/homebridge-aeg-robot) |
 | [homebridge-aeg-wellbeing](https://www.npmjs.com/package/homebridge-aeg-wellbeing) |
-| [homebridge-air](https://www.npmjs.com/package/homebridge-air | 2024-09-07 | [↗](https://github.com/homebridge/verified/issues/756) |
+| [homebridge-air](https://www.npmjs.com/package/homebridge-air) | 2024-09-07 | [↗](https://github.com/homebridge/verified/issues/756) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
 | [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected) |
@@ -86,6 +86,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-atomberg-fan](https://www.npmjs.com/package/homebridge-atomberg-fan) | 2024-05-31 | [↗](https://github.com/homebridge/verified/issues/729) |
 | [homebridge-august](https://www.npmjs.com/package/homebridge-august) |
+| [homebridge-better-roku](https://www.npmjs.com/package/homebridge-better-roku) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/760) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
