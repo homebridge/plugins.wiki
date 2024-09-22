@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **478** verified plugins.
+There are currently **479** verified plugins.
 
 ## Current Requirements
 
@@ -344,6 +344,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
 | [homebridge-philips-android-tv](https://www.npmjs.com/package/homebridge-philips-android-tv) |
 | [homebridge-philipsair-platform](https://www.npmjs.com/package/homebridge-philipsair-platform) |
+| [homebridge-philipstv-saphitvos](https://www.npmjs.com/package/homebridge-philipstv-saphitvos) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/741) |
 | [homebridge-pichler-pkom4](https://www.npmjs.com/package/homebridge-pichler-pkom4) | 2024-05-04 | [↗](https://github.com/homebridge/verified/issues/721) |
 | [homebridge-pico](https://www.npmjs.com/package/homebridge-pico) |
 | [homebridge-pico-w-bridge](https://www.npmjs.com/package/homebridge-pico-w-bridge) |
