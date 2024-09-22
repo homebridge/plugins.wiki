@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **481** verified plugins.
+There are currently **482** verified plugins.
 
 ## Current Requirements
 
@@ -130,6 +130,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x) |
+| [homebridge-connectlife-ac](https://www.npmjs.com/package/homebridge-connectlife-ac) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/735) |
 | [homebridge-cool-automation](https://www.npmjs.com/package/homebridge-cool-automation) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/633) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
 | [homebridge-cron-scheduler](https://www.npmjs.com/package/homebridge-cron-scheduler) |
