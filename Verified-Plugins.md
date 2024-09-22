@@ -239,7 +239,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2) |
 | [homebridge-intelliclima](https://www.npmjs.com/package/homebridge-intelliclima) | 2023-12-29 | [↗](https://github.com/homebridge/verified/issues/663) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat) |
-| [homebridge-irobot](https://www.npmjs.com/package/homebridge-irobot) |
+| [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/738) |
 | [homebridge-itho-daalderop](https://www.npmjs.com/package/homebridge-itho-daalderop) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
