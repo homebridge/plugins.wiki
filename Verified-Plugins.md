@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **479** verified plugins.
+There are currently **480** verified plugins.
 
 ## Current Requirements
 
@@ -55,6 +55,7 @@ The Homebridge team has verified these plugins:
 | [@ubreu/homebridge-helios-kwl](https://www.npmjs.com/package/@ubreu/homebridge-helios-kwl) | 2024-03-30 | [↗](https://github.com/homebridge/verified/issues/704) |
 | [@ubreu/homebridge-ibricks](https://www.npmjs.com/package/@ubreu/homebridge-ibricks) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/701) |
 | [@vandubois/homebridge-virtual-switch](https://www.npmjs.com/package/@vandubois/homebridge-virtual-switch) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/752) |
+| [@xenuiswatching/homebridge-hubspace](https://www.npmjs.com/package/@xenuiswatching/homebridge-hubspace) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/737) |
 | [homebridge-2-enet](https://www.npmjs.com/package/homebridge-2-enet) | 2024-07-13 | [↗](https://github.com/homebridge/verified/issues/725) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
