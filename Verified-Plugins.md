@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **474** verified plugins.
+There are currently **475** verified plugins.
 
 ## Current Requirements
 
@@ -65,6 +65,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-aeg-robot](https://www.npmjs.com/package/homebridge-aeg-robot) |
 | [homebridge-aeg-wellbeing](https://www.npmjs.com/package/homebridge-aeg-wellbeing) |
+| [homebridge-agile-octopus-rates](https://www.npmjs.com/package/homebridge-agile-octopus-rates) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/754) |
 | [homebridge-air](https://www.npmjs.com/package/homebridge-air) | 2024-09-07 | [↗](https://github.com/homebridge/verified/issues/756) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
