@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **476** verified plugins.
+There are currently **477** verified plugins.
 
 ## Current Requirements
 
@@ -278,6 +278,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-mertik-fireplace](https://www.npmjs.com/package/homebridge-mertik-fireplace) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
 | [homebridge-mhacwifi1-lan](https://www.npmjs.com/package/homebridge-mhacwifi1-lan) |
+| [homebridge-mhi-wfrac](https://www.npmjs.com/package/homebridge-mhi-wfrac) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/744) |
 | [homebridge-mi-humidifier](https://www.npmjs.com/package/homebridge-mi-humidifier) |
 | [homebridge-mi-hygrothermograph](https://www.npmjs.com/package/homebridge-mi-hygrothermograph) |
 | [homebridge-micronova-agua-iot-stove](https://www.npmjs.com/package/homebridge-micronova-agua-iot-stove) |
