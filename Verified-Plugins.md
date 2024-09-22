@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **469** verified plugins.
+There are currently **470** verified plugins.
 
 ## Current Requirements
 
@@ -449,6 +449,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tiko](https://www.npmjs.com/package/homebridge-tiko) | 2024-01-08 | [↗](https://github.com/homebridge/verified/issues/671) |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
+| [homebridge-tovala](https://www.npmjs.com/package/homebridge-tovala) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/753) |
 | [homebridge-tp-link-access-control](https://www.npmjs.com/package/homebridge-tp-link-access-control) |
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
