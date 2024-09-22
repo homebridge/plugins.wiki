@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **483** verified plugins.
+There are currently **484** verified plugins.
 
 ## Current Requirements
 
@@ -127,6 +127,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-cleanmate](https://www.npmjs.com/package/homebridge-cleanmate) |
 | [homebridge-cloudflared-tunnel](https://www.npmjs.com/package/homebridge-cloudflared-tunnel) |
 | [homebridge-cmd4-advantageair](https://www.npmjs.com/package/homebridge-cmd4-advantageair) |
+| [homebridge-comed-hourlypricing](https://www.npmjs.com/package/homebridge-comed-hourlypricing) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/761) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
