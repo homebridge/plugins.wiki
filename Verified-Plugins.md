@@ -120,6 +120,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
 | [homebridge-carrier-infinity](https://www.npmjs.com/package/homebridge-carrier-infinity) |
+| [homebridge-cgd-garage-door](https://www.npmjs.com/package/homebridge-cgd-garage-door) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/745) |
 | [homebridge-cleanmate](https://www.npmjs.com/package/homebridge-cleanmate) |
 | [homebridge-cloudflared-tunnel](https://www.npmjs.com/package/homebridge-cloudflared-tunnel) |
 | [homebridge-cmd4-advantageair](https://www.npmjs.com/package/homebridge-cmd4-advantageair) |
