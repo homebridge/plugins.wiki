@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **473** verified plugins.
+There are currently **474** verified plugins.
 
 ## Current Requirements
 
@@ -239,6 +239,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
 | [homebridge-juicebox](https://www.npmjs.com/package/homebridge-juicebox) |
 | [homebridge-kasa-hub](https://www.npmjs.com/package/homebridge-kasa-hub) | 2023-12-03 | [↗](https://github.com/homebridge/verified/issues/603)|
+| [homebridge-kasa-python](https://www.npmjs.com/package/homebridge-kasa-python) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/746)|
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
