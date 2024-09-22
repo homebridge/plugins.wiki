@@ -1,9 +1,9 @@
 [comment]: <> (The requirements listed here should be kept in sync with https://github.com/homebridge/verified)
-[comment]: <> (If you have a suggestion for additional requirements or think a requirement should be removed please start a discussion there.)
+[comment]: <> (If you have a suggestion for additional requirements or think a requirement should be removed, please start a discussion there.)
 
-Homebridge plugins that are marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
+Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **466** verified plugins.
+There are currently **467** verified plugins.
 
 ## Current Requirements
 
@@ -63,6 +63,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-aeg-robot](https://www.npmjs.com/package/homebridge-aeg-robot) |
 | [homebridge-aeg-wellbeing](https://www.npmjs.com/package/homebridge-aeg-wellbeing) |
+| [homebridge-air](https://www.npmjs.com/package/homebridge-air | 2024-09-07 | [↗](https://github.com/homebridge/verified/issues/756) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
 | [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected) |
