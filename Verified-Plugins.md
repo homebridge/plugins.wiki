@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **484** verified plugins.
+There are currently **485** verified plugins.
 
 ## Current Requirements
 
@@ -231,6 +231,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
 | [homebridge-http-json-thermometer](https://www.npmjs.com/package/homebridge-http-json-thermometer) |
 | [homebridge-http-leak-sensor](https://www.npmjs.com/package/homebridge-http-leak-sensor) |
+| [homebridge-http-sensors-switches](https://www.npmjs.com/package/homebridge-http-sensors-switches) | 2024-09-25 | [↗](https://github.com/homebridge/verified/issues/755) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
