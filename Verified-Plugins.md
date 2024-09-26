@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **485** verified plugins.
+There are currently **484** verified plugins.
 
 ## Current Requirements
 
@@ -395,7 +395,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
 | [homebridge-samsungtvht](https://www.npmjs.com/package/homebridge-samsungtvht) |
 | [homebridge-saphi-tv](https://www.npmjs.com/package/homebridge-saphi-tv) |
-| [homebridge-sc](https://www.npmjs.com/package/homebridge-sc) |
 | [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
