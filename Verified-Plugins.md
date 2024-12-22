@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **484** verified plugins.
+There are currently **485** verified plugins.
 
 ## Current Requirements
 
@@ -487,6 +487,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
+| [homebridge-virtual-accessories](https://www.npmjs.com/package/homebridge-virtual-accessories) | 2024-12-22 | [↗](https://github.com/homebridge/verified/issues/782) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
 | [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow) |
 | [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox) |
