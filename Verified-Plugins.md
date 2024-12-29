@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **489** verified plugins.
+There are currently **490** verified plugins.
 
 ## Current Requirements
 
@@ -237,6 +237,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
+| [homebridge-hue-daylight-sync](https://www.npmjs.com/package/homebridge-hue-daylight-sync) | 2024-12-29 | [↗](https://github.com/homebridge/verified/issues/772) |
 | [homebridge-hunter-hydrawise](https://www.npmjs.com/package/homebridge-hunter-hydrawise) | 2024-05-26 | [↗](https://github.com/homebridge/verified/issues/727) |
 | [homebridge-hyperion-jub](https://www.npmjs.com/package/homebridge-hyperion-jub) | 2023-11-10 | [↗](https://github.com/homebridge/verified/issues/588) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
