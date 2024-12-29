@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **485** verified plugins.
+There are currently **486** verified plugins.
 
 ## Current Requirements
 
@@ -437,6 +437,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
+| [homebridge-sternet-smart-lan](https://www.npmjs.com/package/homebridge-sternet-smart-lan) | 2024-12-29 | [↗](https://github.com/homebridge/verified/issues/778) |
 | [homebridge-sunsa](https://www.npmjs.com/package/homebridge-sunsa) |
 | [homebridge-switch-button](https://www.npmjs.com/package/homebridge-switch-button) |
 | [homebridge-switchbot-bluetooth-platform](https://www.npmjs.com/package/homebridge-switchbot-bluetooth-platform) |
