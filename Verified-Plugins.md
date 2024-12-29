@@ -139,6 +139,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-cuby](https://www.npmjs.com/package/homebridge-cuby) |
 | [homebridge-daelim-smarthome](https://www.npmjs.com/package/homebridge-daelim-smarthome) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
+| [homebridge-dahua-alarm](https://www.npmjs.com/package/homebridge-dahua-alarm) | 2024-12-29 | [↗](https://github.com/homebridge/verified/issues/773) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-cloud](https://www.npmjs.com/package/homebridge-daikin-cloud) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
