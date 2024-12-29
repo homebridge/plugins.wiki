@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **486** verified plugins.
+There are currently **487** verified plugins.
 
 ## Current Requirements
 
@@ -172,6 +172,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-eggtimer-plugin](https://www.npmjs.com/package/homebridge-eggtimer-plugin) |
 | [homebridge-egreat-androidtv](https://www.npmjs.com/package/homebridge-egreat-androidtv) |
 | [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart) |
+| [homebridge-electricitymaps](https://www.npmjs.com/package/homebridge-electricitymaps) | 2024-12-29 | [↗](https://github.com/homebridge/verified/issues/777) |
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1) |
 | [homebridge-eltako-minisafe2](https://www.npmjs.com/package/homebridge-eltako-minisafe2) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/736) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
