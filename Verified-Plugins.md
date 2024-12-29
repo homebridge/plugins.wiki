@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **487** verified plugins.
+There are currently **488** verified plugins.
 
 ## Current Requirements
 
@@ -501,6 +501,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-wemo](https://www.npmjs.com/package/homebridge-wemo) |
 | [homebridge-winix-purifiers](https://www.npmjs.com/package/homebridge-winix-purifiers) | 2023-12-27 | [↗](https://github.com/homebridge/verified/issues/648) |
 | [homebridge-wiser](https://www.npmjs.com/package/homebridge-wiser) |
+| [homebridge-wiz-lan](https://www.npmjs.com/package/homebridge-wiz-lan) | 2024-12-29 | [↗](https://github.com/homebridge/verified/issues/776) |
 | [homebridge-wled-ws](https://www.npmjs.com/package/homebridge-wled-ws) | 2024-03-17 | [↗](https://github.com/homebridge/verified/issues/696) |
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
