@@ -15,3 +15,16 @@ These scoped plugins will be managed within GitHub repositories under the Homebr
 The Homebridge UI provides a straightforward tool to help users transition from older, non-scoped plugin versions to their re-published scoped counterparts. The scoped plugins installed through this tool will be identical in version and codebase to the original plugins, ensuring a smooth and hassle-free migration process. Furthermore, this transition will not affect your Homebridge or HomeKit accessories, including room associations, scenes, and automations.
 
 By adopting scoped plugins and enhancing plugin management, Homebridge aims to create a more robust and user-friendly ecosystem for all its users.
+
+## Available Plugins
+
+| Old Plugin                                                                                   | New Plugin                                                                                                                            |
+|----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| [homebridge-cloudflared-tunnel](https://www.npmjs.com/package/homebridge-cloudflared-tunnel) | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)  |
+| [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)  |
+| [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)  |
+| [homebridge-meater](https://www.npmjs.com/package/homebridge-meater) | [@homebridge-plugins/homebridge-meater](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meater)  |
+| [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) | [@homebridge-plugins/homebridge-meross](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meross)  |
+| [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) | [@homebridge-plugins/homebridge-noip](https://www.npmjs.com/package/@homebridge-plugins/homebridge-noip)  |
+| [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) | [@homebridge-plugins/homebridge-rainbird](https://www.npmjs.com/package/@homebridge-plugins/homebridge-rainbird)  |
+| [homebridge-resideo](https://www.npmjs.com/package/homebridge-resideo) | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo)  |
