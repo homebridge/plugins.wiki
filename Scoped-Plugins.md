@@ -6,14 +6,14 @@ Despite these efforts, there have been instances where plugin maintainers became
 
 ## Scoped Plugins
 
-To improve plugin management and streamline the user experience, the Homebridge team is introducing scoped plugins with the NPM scope `@homebridge-plugins/`. For example, the plugin `homebridge-govee` will now be re-published as `@homebridge-plugins/homebridge-govee`.
+To improve plugin management and streamline the user experience, the Homebridge team is introducing scoped plugins with the NPM organization `@homebridge-plugins/`. For example, the plugin `homebridge-govee` will now be re-published as `@homebridge-plugins/homebridge-govee`.
 
 > [!NOTE]
 > Homebridge refers to any plugin with an NPM `@homebridge-plugins/` prefix as a scoped plugin.
 
-Only a member of the Homebridge maintainers team can initially publish a plugin with the `@homebridge-plugins/` prefix.
+Only a member of the Homebridge collaborators team can initially publish a plugin with the `@homebridge-plugins/` prefix.
 
-These scoped plugins will be managed within GitHub repositories under the Homebridge Plugins organization. The original maintainer of the plugin will continue to oversee the new scoped version, ensuring continuity and familiarity for users. Additionally, the Homebridge team will have access to these repositories, allowing them to take over maintenance if the original maintainer becomes unavailable. This approach reduces confusion and ensures plugins remain reliable and well-maintained in the long term.
+These scoped plugins will be managed within GitHub repositories under the Homebridge Plugins organization and the `@homebridge-plugins` npm organization. The original maintainer of the plugin will continue to oversee and manage the new scoped version, ensuring continuity and familiarity for users. Additionally, the Homebridge team will have access to the repositories, allowing them to transfer maintenance if the original maintainer becomes unavailable. This approach reduces confusion and ensures plugins remain reliable and well-maintained in the long term.
 
 ## Transitioning to Scoped Plugins
 
