@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **491** verified plugins.
+There are currently **492** verified plugins.
 
 ## Current Requirements
 
@@ -458,6 +458,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-tcc](https://www.npmjs.com/package/homebridge-tcc) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht) |
+| [homebridge-tempo](https://www.npmjs.com/package/homebridge-tempo) | 2024-12-30 | [↗](https://github.com/homebridge/verified/issues/787) |
 | [homebridge-tempstick](https://www.npmjs.com/package/homebridge-tempstick) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/751) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
