@@ -17,7 +17,13 @@ These scoped plugins will be managed within GitHub repositories under the Homebr
 
 ## Transitioning to Scoped Plugins
 
-The Homebridge UI provides a straightforward tool to help users transition from older, non-scoped plugin versions to their re-published scoped counterparts. The scoped plugins installed through this tool will be identical in version and codebase to the original plugins, ensuring a smooth and hassle-free migration process. Furthermore, this transition will not affect your Homebridge or HomeKit accessories, including room associations, scenes, and automations.
+The Homebridge UI provides a straightforward tool to help users transition from older, non-scoped plugin versions to their re-published scoped counterparts. The scoped plugins installed through this tool will be identical in version and codebase to the original plugins, ensuring a smooth and hassle-free migration process. Furthermore, this transition will not affect your Homebridge or HomeKit accessories, including room associations, scenes, and automation.
+
+The tool follows a process which can also be performed manually. So long as Homebridge is **not** restarted between steps one and two, then your Homebridge/HomeKit accessories will not be affected.
+
+1. Install the new `@homebridge-plugins/homebridge-example` plugin
+2. Uninstall the old `homebridge-example` plugin
+3. Restart Homebridge
 
 By adopting scoped plugins and enhancing plugin management, Homebridge aims to create a more robust and user-friendly ecosystem for all its users.
 
