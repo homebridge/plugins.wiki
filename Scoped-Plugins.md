@@ -1,3 +1,6 @@
+> [!NOTE]
+> Scoped plugins are a new concept and some of the final details may change.
+
 ## Current Situation
 
 Homebridge allows anyone to create plugins by publishing an NPM package with the prefix `homebridge-*` and including the `homebridge-plugin` keyword. This open system has led to a diverse and creative ecosystem of plugins, but it has also introduced some challenges. To address these, the Homebridge team launched the "Verified by Homebridge" program. Plugins with this designation are reviewed by the Homebridge team to ensure they adhere to best practices, maintain high-quality standards, and provide a reliable user experience.
@@ -14,6 +17,8 @@ To improve plugin management and streamline the user experience, the Homebridge 
 Only a member of the Homebridge collaborators team can initially publish a plugin with the `@homebridge-plugins/` prefix.
 
 These scoped plugins will be managed within GitHub repositories under the Homebridge Plugins organization and the `@homebridge-plugins` npm organization. The original maintainer of the plugin will continue to oversee and manage the new scoped version, ensuring continuity and familiarity for users. Additionally, the Homebridge team will have access to the repositories, allowing them to transfer maintenance if the original maintainer becomes unavailable. This approach reduces confusion and ensures plugins remain reliable and well-maintained in the long term.
+
+All scoped plugins also pass the criteria for the Homebridge Verified scheme.
 
 ## Transitioning to Scoped Plugins
 
