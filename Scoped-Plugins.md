@@ -45,3 +45,4 @@ By adopting scoped plugins and enhancing plugin management, Homebridge aims to c
 | [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) | [@homebridge-plugins/homebridge-plugin-update-check](https://www.npmjs.com/package/@homebridge-plugins/homebridge-plugin-update-check)  |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) | [@homebridge-plugins/homebridge-rainbird](https://www.npmjs.com/package/@homebridge-plugins/homebridge-rainbird)  |
 | [homebridge-resideo](https://www.npmjs.com/package/homebridge-resideo) | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo)  |
+| | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)  |
