@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **493** verified plugins.
+There are currently **494** verified plugins.
 
 ## Current Requirements
 
@@ -40,6 +40,7 @@ The Homebridge team has verified these plugins:
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit) |
 | [@chazepps/homebridge-hejhome](https://www.npmjs.com/package/@chazepps/homebridge-hejhome) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/750) |
 | [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger) |
+| [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/806) |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser) |
 | [@hernas/homebridge-panasonic-heat-pump](https://www.npmjs.com/package/@hernas/homebridge-panasonic-heat-pump) |
 | [@hernas/homebridge-salus-sq610](https://www.npmjs.com/package/@hernas/homebridge-salus-sq610) |
