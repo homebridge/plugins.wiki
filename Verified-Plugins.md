@@ -119,6 +119,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer) |
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam) |
+| [homebridge-bthome](https://www.npmjs.com/package/homebridge-bthome) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/796) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-caddx-interlogix](https://www.npmjs.com/package/homebridge-caddx-interlogix) |
 | [homebridge-calendar-scheduler](https://www.npmjs.com/package/homebridge-calendar-scheduler) |
