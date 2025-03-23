@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **495** verified plugins.
+There are currently **496** verified plugins.
 
 ## Current Requirements
 
@@ -158,6 +158,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye) |
+| [homebridge-digitalstrom-plugin](https://www.npmjs.com/package/homebridge-digitalstrom-plugin) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/799) |
 | [homebridge-dolphin](https://www.npmjs.com/package/homebridge-dolphin) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/635) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
