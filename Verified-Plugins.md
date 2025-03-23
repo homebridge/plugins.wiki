@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **492** verified plugins.
+There are currently **493** verified plugins.
 
 ## Current Requirements
 
@@ -413,6 +413,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-sinricpro](https://www.npmjs.com/package/homebridge-sinricpro) | 2023-12-10 | [↗](https://github.com/homebridge/verified/issues/618) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
+| [homebridge-sleepme](https://www.npmjs.com/package/homebridge-sleepme) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/788) |
 | [homebridge-slide-shutter](https://www.npmjs.com/package/homebridge-slide-shutter) |
 | [homebridge-sma-home-manager](https://www.npmjs.com/package/homebridge-sma-home-manager) | 2023-10-12 | [↗](https://github.com/homebridge/verified/issues/527) |
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation) |
