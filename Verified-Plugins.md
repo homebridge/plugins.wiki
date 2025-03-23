@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **494** verified plugins.
+There are currently **495** verified plugins.
 
 ## Current Requirements
 
@@ -63,6 +63,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
 | [homebridge-actron-neo](https://www.npmjs.com/package/homebridge-actron-neo) | 2023-09-14 | [↗](https://github.com/homebridge/verified/issues/574) |
 | [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que) |
+| [homebridge-adb](https://www.npmjs.com/package/homebridge-adb) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/804) |
 | [homebridge-adguardhome](https://www.npmjs.com/package/homebridge-adguardhome) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
