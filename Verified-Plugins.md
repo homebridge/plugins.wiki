@@ -41,6 +41,7 @@ The Homebridge team has verified these plugins:
 | [@chazepps/homebridge-hejhome](https://www.npmjs.com/package/@chazepps/homebridge-hejhome) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/750) |
 | [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger) |
 | [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings) | 2025-03-23 | [↗](https://github.com/homebridge/verified/issues/806) |
+| [@elshaer/homebridge-hdl-buspro-enhanced](https://www.npmjs.com/package/@elshaer/homebridge-hdl-buspro-enhanced) | 2025-03-24 | [↗](https://github.com/homebridge/verified/issues/809) |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser) |
 | [@hernas/homebridge-panasonic-heat-pump](https://www.npmjs.com/package/@hernas/homebridge-panasonic-heat-pump) |
 | [@hernas/homebridge-salus-sq610](https://www.npmjs.com/package/@hernas/homebridge-salus-sq610) |
@@ -223,7 +224,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest) |
-| [homebridge-hdlbuspro-enhanced](https://www.npmjs.com/package/homebridge-hdlbuspro-enhanced) | 2025-03-24 | [↗](https://github.com/homebridge/verified/issues/809) |
 | [homebridge-hikconnect](https://www.npmjs.com/package/homebridge-hikconnect) |
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
