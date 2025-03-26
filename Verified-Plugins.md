@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **498** verified plugins.
+There are currently **499** verified plugins.
 
 ## Current Requirements
 
@@ -264,6 +264,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
 | [homebridge-lay-z-spa](https://www.npmjs.com/package/homebridge-lay-z-spa) |
+| [homebridge-leridian-dynamics](https://www.npmjs.com/package/homebridge-leridian-dynamics) | 2025-03-26 | [↗](https://github.com/homebridge/verified/issues/802) |
 | [homebridge-level-sense](https://www.npmjs.com/package/homebridge-level-sense) |
 | [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton) |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
