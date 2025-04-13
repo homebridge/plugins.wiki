@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **499** verified plugins.
+There are currently **500** verified plugins.
 
 ## Current Requirements
 
@@ -49,6 +49,7 @@ The Homebridge team has verified these plugins:
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv) |
 | [@ohmantics/homebridge-airmega](https://www.npmjs.com/package/@ohmantics/homebridge-airmega) |
+| [@petro-kushchak/homebridge-homepod-radio](https://www.npmjs.com/package/@petro-kushchak/homebridge-homepod-radio) | 2025-04-13 | [↗](https://github.com/homebridge/verified/issues/821) |
 | [@pietrolubini/homebridge-ecoflow](https://www.npmjs.com/package/@pietrolubini/homebridge-ecoflow) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/742) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom) |
