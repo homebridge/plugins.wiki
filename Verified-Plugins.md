@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **501** verified plugins.
+There are currently **502** verified plugins.
 
 ## Current Requirements
 
@@ -174,6 +174,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-easee](https://www.npmjs.com/package/homebridge-easee) |
 | [homebridge-ecoforest-thermostat](https://www.npmjs.com/package/homebridge-ecoforest-thermostat) | 2023-12-14 | [↗](https://github.com/homebridge/verified/issues/616) |
+| [homebridge-econet-rheem](https://www.npmjs.com/package/homebridge-econet-rheem) | 2025-04-19 | [↗](https://github.com/homebridge/verified/issues/818) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-ecowitt-weather-sensors](https://www.npmjs.com/package/homebridge-ecowitt-weather-sensors) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/758) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
