@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **500** verified plugins.
+There are currently **501** verified plugins.
 
 ## Current Requirements
 
@@ -51,6 +51,7 @@ The Homebridge team has verified these plugins:
 | [@ohmantics/homebridge-airmega](https://www.npmjs.com/package/@ohmantics/homebridge-airmega) |
 | [@petro-kushchak/homebridge-homepod-radio](https://www.npmjs.com/package/@petro-kushchak/homebridge-homepod-radio) | 2025-04-13 | [↗](https://github.com/homebridge/verified/issues/821) |
 | [@pietrolubini/homebridge-ecoflow](https://www.npmjs.com/package/@pietrolubini/homebridge-ecoflow) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/742) |
+| [@pst-on-npm/homebridge-enocean](https://www.npmjs.com/package/@pst-on-npm/homebridge-enocean) | 2025-04-19 | [↗](https://github.com/homebridge/verified/issues/820) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
