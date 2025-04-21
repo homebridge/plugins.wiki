@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **503** verified plugins.
+There are currently **504** verified plugins.
 
 ## Current Requirements
 
@@ -93,6 +93,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver) |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-appletv-enhanced](https://www.npmjs.com/package/homebridge-appletv-enhanced) | 2023-12-30 | [↗](https://github.com/homebridge/verified/issues/666) |
+| [homebridge-aqara-ir-controller](homebridge-aqara-ir-controller) | 2025-04-21 | [↗](https://github.com/homebridge/verified/issues/794) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-argo](https://www.npmjs.com/package/homebridge-argo) | 2024-09-22 | [↗](https://github.com/homebridge/verified/issues/734) |
 | [homebridge-atomberg-fan](https://www.npmjs.com/package/homebridge-atomberg-fan) | 2024-05-31 | [↗](https://github.com/homebridge/verified/issues/729) |
