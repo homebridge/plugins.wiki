@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **502** verified plugins.
+There are currently **503** verified plugins.
 
 ## Current Requirements
 
@@ -350,6 +350,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-overda-uranus](https://www.npmjs.com/package/homebridge-overda-uranus) |
 | [homebridge-owfs](https://www.npmjs.com/package/homebridge-owfs) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
+| [homebridge-palgate](https://www.npmjs.com/package/homebridge-palgate) | 2025-04-21 | [↗](https://github.com/homebridge/verified/issues/803) |
 | [homebridge-panasonic-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-ac-platform) |
 | [homebridge-panasonic-miraie-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-miraie-ac-platform) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
