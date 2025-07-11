@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **481** verified plugins.
+There are currently **482** verified plugins.
 
 ## Current Requirements
 
@@ -322,6 +322,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-neptun-smart](https://www.npmjs.com/package/homebridge-neptun-smart)                                                           |               |                                                        |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x)                                                                 |               |                                                        |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                        |
+| [homebridge-nest-accfactory](https://www.npmjs.com/package/homebridge-nest-accfactory)                                                     |  2025-07-11   | [↗](https://github.com/homebridge/verified/issues/808) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence)                                                   |               |                                                        |
 | [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat)                                           |  2023-11-11   | [↗](https://github.com/homebridge/verified/issues/581) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com)                                               |               |                                                        |
