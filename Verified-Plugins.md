@@ -50,6 +50,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-august](https://www.npmjs.com/package/@homebridge-plugins/homebridge-august)                               |               |                                                        |
 | [@homebridge-plugins/homebridge-camera-ffmpeg](https://www.npmjs.com/package/@homebridge-plugins/homebridge-camera-ffmpeg)                 |               |                                                        |
 | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)       |               |                                                        |
+| [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                        |
 | [@homebridge-plugins/homebridge-lutron-caseta-leap](https://www.npmjs.com/package/@homebridge-plugins/homebridge-lutron-caseta-leap)       |               |                                                        |
@@ -164,7 +165,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud)                                 |               |                                                        |
 | [homebridge-davis](https://www.npmjs.com/package/homebridge-davis)                                                                         |  2023-09-01   | [↗](https://github.com/homebridge/verified/issues/566) |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz)                                                                       |               |                                                        |
-| [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot)                                                                       |               |                                                        |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs)                                                         |               |                                                        |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch)                                                           |               |                                                        |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos)                                                               |               |                                                        |
