@@ -61,6 +61,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-rainbird](https://www.npmjs.com/package/@homebridge-plugins/homebridge-rainbird)                           |               |                                                        |
 | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-roomba](https://www.npmjs.com/package/@homebridge-plugins/homebridge-roomba)                               |               |                                                        |
+| [@homebridge-plugins/homebridge-sharkiq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-sharkiq)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-tado](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tado)                                   |               |                                                        |
 | [@homebridge-plugins/homebridge-unifi-network](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-network)                 |               |                                                        |
@@ -403,7 +404,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac)                                                               |               |                                                        |
 | [homebridge-sensit-tank-monitor](https://www.npmjs.com/package/homebridge-sensit-tank-monitor)                                             |               |                                                        |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity)                                                       |               |                                                        |
-| [homebridge-sharkiq](https://www.npmjs.com/package/homebridge-sharkiq)                                                                     |               |                                                        |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly)                                                                       |               |                                                        |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                        |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   | [↗](https://github.com/homebridge/verified/issues/723) |
