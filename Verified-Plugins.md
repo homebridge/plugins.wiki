@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **487** verified plugins.
+There are currently **488** verified plugins.
 
 ## Current Requirements
 
@@ -177,6 +177,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye)                                                                           |               |                                                        |
 | [homebridge-digitalstrom-plugin](https://www.npmjs.com/package/homebridge-digitalstrom-plugin)                                             |  2025-03-23   | [↗](https://github.com/homebridge/verified/issues/799) |
 | [homebridge-dolphin](https://www.npmjs.com/package/homebridge-dolphin)                                                                     |  2023-12-14   | [↗](https://github.com/homebridge/verified/issues/635) |
+| [homebridge-doorbell-telegram-photo](https://www.npmjs.com/package/homebridge-doorbell-telegram-photo)                                     |   2025-07-1   | [↗](https://github.com/homebridge/verified/issues/785) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird)                                                                   |               |                                                        |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm)                                                       |               |                                                        |
 | [homebridge-dreo](https://www.npmjs.com/package/homebridge-dreo)                                                                           |               |                                                        |
