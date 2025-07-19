@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **485** verified plugins.
+There are currently **486** verified plugins.
 
 ## Current Requirements
 
@@ -133,6 +133,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold)                                                                           |               |                                                        |
 | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble)                                                                   |               |                                                        |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond)                                                                           |               |                                                        |
+| [homebridge-bondbridge](https://www.npmjs.com/package/homebridge-bondbridge)                                                               |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/762) |
 | [homebridge-boschcontrolpanel_bgseries](https://www.npmjs.com/package/homebridge-boschcontrolpanel_bgseries)                               |               |                                                        |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia)                                                                       |               |                                                        |
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos)                                                             |               |                                                        |
