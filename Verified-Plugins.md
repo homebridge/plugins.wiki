@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **482** verified plugins.
+There are currently **483** verified plugins.
 
 ## Current Requirements
 
@@ -258,6 +258,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   | [↗](https://github.com/homebridge/verified/issues/738) |
 | [homebridge-itho-daalderop](https://www.npmjs.com/package/homebridge-itho-daalderop)                                                       |               |                                                        |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron)                                                                 |               |                                                        |
+| [homebridge-homebridge-jci-hitachi-platform](https://www.npmjs.com/package/homebridge-jci-hitachi-platform)                                |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/678) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar)                                                     |               |                                                        |
 | [homebridge-juicebox](https://www.npmjs.com/package/homebridge-juicebox)                                                                   |               |                                                        |
 | [homebridge-kasa-hub](https://www.npmjs.com/package/homebridge-kasa-hub)                                                                   |  2023-12-03   | [↗](https://github.com/homebridge/verified/issues/603) |
