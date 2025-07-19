@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **486** verified plugins.
+There are currently **487** verified plugins.
 
 ## Current Requirements
 
@@ -105,6 +105,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-alphaess](https://www.npmjs.com/package/homebridge-alphaess)                                                                   |  2024-04-07   | [↗](https://github.com/homebridge/verified/issues/720) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac)                                                       |               |                                                        |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback)                                                                   |               |                                                        |
+| [homebridge-ambient-realtime](https://www.npmjs.com/package/homebridge-ambient-realtime)                                                   |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/763) |
 | [homebridge-ambient-weather-sensors](https://www.npmjs.com/package/homebridge-ambient-weather-sensors)                                     |  2023-12-09   | [↗](https://github.com/homebridge/verified/issues/611) |
 | [homebridge-androidtv](https://www.npmjs.com/package/homebridge-androidtv)                                                                 |               |                                                        |
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver)                                                       |               |                                                        |
