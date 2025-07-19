@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **484** verified plugins.
+There are currently **485** verified plugins.
 
 ## Current Requirements
 
@@ -123,6 +123,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa)                                                               |               |                                                        |
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control)                                                             |               |                                                        |
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay)                                                                     |               |                                                        |
+| [homebridge-blaq](https://www.npmjs.com/package/homebridge-blaq)                                                                           |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/740) |
 | [homebridge-blauberg-vento](https://www.npmjs.com/package/homebridge-blauberg-vento)                                                       |               |                                                        |
 | [homebridge-ble-thermobeacon](https://www.npmjs.com/package/homebridge-ble-thermobeacon)                                                   |               |                                                        |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds)                                                                       |               |                                                        |
