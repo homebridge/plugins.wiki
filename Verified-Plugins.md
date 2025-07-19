@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **483** verified plugins.
+There are currently **484** verified plugins.
 
 ## Current Requirements
 
@@ -254,6 +254,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans)                                                         |               |                                                        |
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2)                                                         |               |                                                        |
 | [homebridge-intelliclima](https://www.npmjs.com/package/homebridge-intelliclima)                                                           |  2023-12-29   | [↗](https://github.com/homebridge/verified/issues/663) |
+| [homebridge-intercom](https://www.npmjs.com/package/homebridge-intercom)                                                                   |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/733) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat)                                     |               |                                                        |
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   | [↗](https://github.com/homebridge/verified/issues/738) |
 | [homebridge-itho-daalderop](https://www.npmjs.com/package/homebridge-itho-daalderop)                                                       |               |                                                        |
