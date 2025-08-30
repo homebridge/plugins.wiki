@@ -36,6 +36,7 @@ The Homebridge team has verified these plugins:
 | Plugin                                                                                                                                     | Date Verified |                           PR                           |
 |--------------------------------------------------------------------------------------------------------------------------------------------|:-------------:|:------------------------------------------------------:|
 | [@0x5e/homebridge-tuya-platform](https://www.npmjs.com/package/@0x5e/homebridge-tuya-platform)                                             |               |                                                        |
+| [@350d/homebridge-http-lock](https://www.npmjs.com/package/@350d/homebridge-http-lock)                                                     |  2025-08-30   | [↗](https://github.com/homebridge/verified/issues/831) |
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint)                                                   |               |                                                        |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit)                                                       |               |                                                        |
 | [@chazepps/homebridge-hejhome](https://www.npmjs.com/package/@chazepps/homebridge-hejhome)                                                 |  2024-09-22   | [↗](https://github.com/homebridge/verified/issues/750) |
@@ -255,7 +256,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors)                                                 |               |                                                        |
 | [homebridge-http-json-thermometer](https://www.npmjs.com/package/homebridge-http-json-thermometer)                                         |               |                                                        |
 | [homebridge-http-leak-sensor](https://www.npmjs.com/package/homebridge-http-leak-sensor)                                                   |               |                                                        |
-| [homebridge-http-lock](https://www.npmjs.com/package/homebridge-http-lock)                                                                 |  2025-08-30   | [↗](https://github.com/homebridge/verified/issues/831) |
 | [homebridge-http-sensors-switches](https://www.npmjs.com/package/homebridge-http-sensors-switches)                                         |  2024-09-25   | [↗](https://github.com/homebridge/verified/issues/755) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7)                                                   |               |                                                        |
 | [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace)                                                                      |               |                                                        |
