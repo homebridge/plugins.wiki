@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **507** verified plugins.
+There are currently **505** verified plugins.
 
 ## Current Requirements
 
@@ -132,7 +132,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-ble-thermobeacon](https://www.npmjs.com/package/homebridge-ble-thermobeacon)                                                   |               |                                                        |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds)                                                                       |               |                                                        |
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd)                                                               |               |                                                        |
-| [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home)                                                       |  2020-11-10   | [↗](https://github.com/homebridge/plugins/issues/205)  |
 | [homebridge-blueair-purifier](https://www.npmjs.com/package/homebridge-blueair-purifier)                                                   |  2024-05-26   | [↗](https://github.com/homebridge/verified/issues/728) |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold)                                                                           |               |                                                        |
 | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble)                                                                   |               |                                                        |
@@ -382,7 +381,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit)                                                       |               |                                                        |
 | [homebridge-playstation](https://www.npmjs.com/package/homebridge-playstation)                                                             |               |                                                        |
 | [homebridge-playstation-game-title](https://www.npmjs.com/package/homebridge-playstation-game-title)                                       |  2024-03-25   | [↗](https://github.com/homebridge/verified/issues/686) |
-| [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks)                                                         |               |                                                        |
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)                                                           |               |                                                        |
 | [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan)                                                       |               |                                                        |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph)                                     |               |                                                        |
