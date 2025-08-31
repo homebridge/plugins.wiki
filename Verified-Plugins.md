@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **505** verified plugins.
+There are currently **507** verified plugins.
 
 ## Current Requirements
 
@@ -68,6 +68,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-unifi-network](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-network)                 |               |                                                        |
 | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-wemo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo)                                   |               |                                                        |
+| [@jackietreeh0rn/homebridge-smartrent](https://www.npmjs.com/package/@jackietreeh0rn/homebridge-smartrent)                                 |  2025-08-31   | [↗](https://github.com/homebridge/verified/issues/858) |
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web)                         |               |                                                        |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                                                 |               |                                                        |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                        |
@@ -346,6 +347,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents)                                                           |               |                                                        |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio)                                                                       |               |                                                        |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo)                                                                           |               |                                                        |
+| [homebridge-obis-powermeter](https://www.npmjs.com/package/homebridge-obis-powermeter)                                                     |  2025-08-31   | [↗](https://github.com/homebridge/verified/issues/864) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion)                                                   |               |                                                        |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   | [↗](https://github.com/homebridge/verified/issues/706) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform)                                                 |               |                                                        |
