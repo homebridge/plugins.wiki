@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **507** verified plugins.
+There are currently **509** verified plugins.
 
 ## Current Requirements
 
@@ -211,6 +211,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink)                                                               |               |                                                        |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco)                                                 |               |                                                        |
 | [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb)                                                                       |               |                                                        |
+| [homebridge-esphome-haier-ac](https://www.npmjs.com/package/homebridge-esphome-haier-ac)                                                   |  2025-09-01   | [↗](https://github.com/homebridge/verified/issues/865) |
 | [homebridge-eufy-security](https://www.npmjs.com/package/homebridge-eufy-security)                                                         |               |                                                        |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome)                                                                     |               |                                                        |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo)                                                                         |               |                                                        |
@@ -445,6 +446,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-somfy-tahoma-screen](https://www.npmjs.com/package/homebridge-somfy-tahoma-screen)                                             |  2024-03-26   | [↗](https://github.com/homebridge/verified/issues/694) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo)                                                                       |               |                                                        |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos)                                                                         |               |                                                        |
+| [homebridge-sonos-control](https://www.npmjs.com/package/homebridge-sonos-control)                                                         |  2025-09-01   | [↗](https://github.com/homebridge/verified/issues/826) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom)                                                     |               |                                                        |
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track)                                             |               |                                                        |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio)                                                               |               |                                                        |
