@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **509** verified plugins.
+There are currently **510** verified plugins.
 
 ## Current Requirements
 
@@ -352,6 +352,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion)                                                   |               |                                                        |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   | [↗](https://github.com/homebridge/verified/issues/706) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform)                                                 |               |                                                        |
+| [homebridge-ondilo-ico](https://www.npmjs.com/package/homebridge-ondilo-ico)                                                               |  2025-09-06   | [↗](https://github.com/homebridge/verified/issues/860) |
 | [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame)                                                             |               |                                                        |
 | [homebridge-openrgb](https://www.npmjs.com/package/homebridge-openrgb)                                                                     |               |                                                        |
 | [homebridge-opensprinkler-api](https://www.npmjs.com/package/homebridge-opensprinkler-api)                                                 |               |                                                        |
