@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **510** verified plugins.
+There are currently **511** verified plugins.
 
 ## Current Requirements
 
@@ -173,12 +173,13 @@ The Homebridge team has verified these plugins:
 | [homebridge-davis](https://www.npmjs.com/package/homebridge-davis)                                                                         |  2023-09-01   | [↗](https://github.com/homebridge/verified/issues/566) |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz)                                                                       |               |                                                        |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs)                                                         |               |                                                        |
+| [homebridge-delay-countdown-switch](https://www.npmjs.com/package/homebridge-delay-countdown-switch)                                       |  2025-08-30   | [↗](https://github.com/homebridge/verified/issues/817) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch)                                                           |               |                                                        |
+| [homebridge-delonghi-comfort](https://www.npmjs.com/package/homebridge-delonghi-comfort)                                                   |  2025-09-11   | [↗](https://github.com/homebridge/verified/issues/870) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos)                                                               |               |                                                        |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv)                                                                   |               |                                                        |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive)                                                           |               |                                                        |
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye)                                                                           |               |                                                        |
-| [homebridge-delay-countdown-switch](https://www.npmjs.com/package/homebridge-delay-countdown-switch)                                       |  2025-08-30   | [↗](https://github.com/homebridge/verified/issues/817) |
 | [homebridge-digitalstrom-plugin](https://www.npmjs.com/package/homebridge-digitalstrom-plugin)                                             |  2025-03-23   | [↗](https://github.com/homebridge/verified/issues/799) |
 | [homebridge-dolphin](https://www.npmjs.com/package/homebridge-dolphin)                                                                     |  2023-12-14   | [↗](https://github.com/homebridge/verified/issues/635) |
 | [homebridge-doorbell-telegram-photo](https://www.npmjs.com/package/homebridge-doorbell-telegram-photo)                                     |  2025-07-19   | [↗](https://github.com/homebridge/verified/issues/785) |
