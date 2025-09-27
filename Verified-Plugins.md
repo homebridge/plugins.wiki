@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **514** verified plugins.
+There are currently **515** verified plugins.
 
 ## Current Requirements
 
@@ -65,6 +65,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-sharkiq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-sharkiq)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-tado](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tado)                                   |               |                                                        |
+| [@homebridge-plugins/homebridge-tuya](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya)                                   |  2025-09-27   | [↗](https://github.com/homebridge/verified/issues/875) |
 | [@homebridge-plugins/homebridge-unifi-network](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-network)                 |               |                                                        |
 | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-wemo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo)                                   |               |                                                        |
