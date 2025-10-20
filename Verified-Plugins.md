@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **517** verified plugins.
+There are currently **518** verified plugins.
 
 ## Current Requirements
 
@@ -57,6 +57,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                        |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                        |
 | [@homebridge-plugins/homebridge-lutron-caseta-leap](https://www.npmjs.com/package/@homebridge-plugins/homebridge-lutron-caseta-leap)       |               |                                                        |
+| [@homebridge-plugins/homebridge-matter](https://www.npmjs.com/package/@homebridge-plugins/homebridge-matter)                               |  2025-10-20   |                                                        |
 | [@homebridge-plugins/homebridge-meater](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meater)                               |               |                                                        |
 | [@homebridge-plugins/homebridge-meross](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meross)                               |               |                                                        |
 | [@homebridge-plugins/homebridge-noip](https://www.npmjs.com/package/@homebridge-plugins/homebridge-noip)                                   |               |                                                        |
