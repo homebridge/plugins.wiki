@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **518** verified plugins.
+There are currently **520** verified plugins.
 
 ## Current Requirements
 
@@ -45,6 +45,7 @@ The Homebridge team has verified these plugins:
 | [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger)                                   |               |                                                        |
 | [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings)                                               |  2025-03-23   | [↗](https://github.com/homebridge/verified/issues/806) |
 | [@elshaer/homebridge-hdl-buspro-enhanced](https://www.npmjs.com/package/@elshaer/homebridge-hdl-buspro-enhanced)                           |  2025-03-24   | [↗](https://github.com/homebridge/verified/issues/809) |
+| [@george.talusan/homebridge-eufy-robovac](https://www.npmjs.com/package/@george.talusan/homebridge-eufy-robovac)                           |  2025-10-20   | [↗](https://github.com/homebridge/verified/issues/879) |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser)                             |               |                                                        |
 | [@hernas/homebridge-panasonic-heat-pump](https://www.npmjs.com/package/@hernas/homebridge-panasonic-heat-pump)                             |               |                                                        |
 | [@hernas/homebridge-salus-sq610](https://www.npmjs.com/package/@hernas/homebridge-salus-sq610)                                             |               |                                                        |
@@ -486,6 +487,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht)                                       |               |                                                        |
 | [homebridge-tempo](https://www.npmjs.com/package/homebridge-tempo)                                                                         |  2024-12-30   | [↗](https://github.com/homebridge/verified/issues/787) |
 | [homebridge-tempstick](https://www.npmjs.com/package/homebridge-tempstick)                                                                 |  2024-09-22   | [↗](https://github.com/homebridge/verified/issues/751) |
+| [homebridge-tesmart](https://www.npmjs.com/package/homebridge-tesmart)                                                                     |  2025-10-20   | [↗](https://github.com/homebridge/verified/issues/880) |
 | [homebridge-tessie](https://www.npmjs.com/package/homebridge-tessie)                                                                       |  2025-08-30   | [↗](https://github.com/homebridge/verified/issues/833) |
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2)                                                       |               |                                                        |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect)                                                     |               |                                                        |
