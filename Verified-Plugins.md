@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **520** verified plugins.
+There are currently **521** verified plugins.
 
 ## Current Requirements
 
@@ -104,6 +104,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-air](https://www.npmjs.com/package/homebridge-air)                                                                             |  2024-09-07   | [↗](https://github.com/homebridge/verified/issues/756) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q)                                                                         |               |                                                        |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz)                     |               |                                                        |
+| [homebridge-airfi](https://www.npmjs.com/package/homebridge-homebridge-airfi)                                                              |  2025-10-25   | [↗](https://github.com/homebridge/verified/issues/882) |
 | [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected)                                 |               |                                                        |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings)                                                                 |               |                                                        |
 | [homebridge-airtouch5-platform](https://www.npmjs.com/package/homebridge-airtouch5-platform)                                               |  2023-10-01   | [↗](https://github.com/homebridge/verified/issues/580) |
