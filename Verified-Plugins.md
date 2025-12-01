@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **527** verified plugins.
+There are currently **528** verified plugins.
 
 ## Current Requirements
 
@@ -166,6 +166,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager)                                                           |               |                                                       |
 | [homebridge-cron-scheduler](https://www.npmjs.com/package/homebridge-cron-scheduler)                                                       |               |                                                       |
 | [homebridge-cuby](https://www.npmjs.com/package/homebridge-cuby)                                                                           |               |                                                       |
+| [homebridge-cync-app](https://www.npmjs.com/package/homebridge-cync-app)                                                                   |  2025-12-01   | [↗](https://github.com/homebridge/plugins/issues/900) |
 | [homebridge-daelim-smarthome](https://www.npmjs.com/package/homebridge-daelim-smarthome)                                                   |               |                                                       |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish)                                         |               |                                                       |
 | [homebridge-dahua-alarm](https://www.npmjs.com/package/homebridge-dahua-alarm)                                                             |  2024-12-29   | [↗](https://github.com/homebridge/plugins/issues/773) |
