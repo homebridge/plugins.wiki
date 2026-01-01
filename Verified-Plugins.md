@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **528** verified plugins.
+There are currently **540** verified plugins.
 
 ## Current Requirements
 
@@ -120,9 +120,10 @@ The Homebridge team has verified these plugins:
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver)                                                       |               |                                                       |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500)                                               |               |                                                       |
 | [homebridge-appletv-enhanced](https://www.npmjs.com/package/homebridge-appletv-enhanced)                                                   |  2023-12-30   | [↗](https://github.com/homebridge/plugins/issues/666) |
-| [homebridge-aqara-ir-controller](homebridge-aqara-ir-controller)                                                                           |  2025-04-21   | [↗](https://github.com/homebridge/plugins/issues/794) |
+| [homebridge-aqara-ir-controller](https://www.npmjs.com/package/homebridge-aqara-ir-controller)                                             |  2025-04-21   | [↗](https://github.com/homebridge/plugins/issues/794) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn)                                                                         |               |                                                       |
 | [homebridge-argo](https://www.npmjs.com/package/homebridge-argo)                                                                           |  2024-09-22   | [↗](https://github.com/homebridge/plugins/issues/734) |
+| [homebridge-arctic-spas](https://www.npmjs.com/package/homebridge-arctic-spas)                                                             |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/906) |
 | [homebridge-atomberg-fan](https://www.npmjs.com/package/homebridge-atomberg-fan)                                                           |  2024-05-31   | [↗](https://github.com/homebridge/plugins/issues/729) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower)                                                                 |               |                                                       |
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform)                                               |               |                                                       |
@@ -162,6 +163,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform)                                         |               |                                                       |
 | [homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x)                                                             |               |                                                       |
 | [homebridge-connectlife-ac](https://www.npmjs.com/package/homebridge-connectlife-ac)                                                       |  2024-09-22   | [↗](https://github.com/homebridge/plugins/issues/735) |
+| [homebridge-connectlife-aircon](https://www.npmjs.com/package/homebridge-connectlife-aircon)                                               |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/908) |
 | [homebridge-cool-automation](https://www.npmjs.com/package/homebridge-cool-automation)                                                     |  2023-12-14   | [↗](https://github.com/homebridge/plugins/issues/633) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager)                                                           |               |                                                       |
 | [homebridge-cron-scheduler](https://www.npmjs.com/package/homebridge-cron-scheduler)                                                       |               |                                                       |
@@ -283,6 +285,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-intelliclima](https://www.npmjs.com/package/homebridge-intelliclima)                                                           |  2023-12-29   | [↗](https://github.com/homebridge/plugins/issues/663) |
 | [homebridge-intercom](https://www.npmjs.com/package/homebridge-intercom)                                                                   |  2025-07-19   | [↗](https://github.com/homebridge/plugins/issues/733) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat)                                     |               |                                                       |
+| [homebridge-inteo-somfy-blinds](https://www.npmjs.com/package/homebridge-inteo-somfy-blinds)                                               |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/904) |
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   | [↗](https://github.com/homebridge/plugins/issues/738) |
 | [homebridge-itho-daalderop](https://www.npmjs.com/package/homebridge-itho-daalderop)                                                       |               |                                                       |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron)                                                                 |               |                                                       |
@@ -298,11 +301,13 @@ The Homebridge team has verified these plugins:
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected)                                                                 |               |                                                       |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo)                                                                           |               |                                                       |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid)                                                                   |               |                                                       |
+| [homebridge-la-marzocco](https://www.npmjs.com/package/homebridge-la-marzocco)                                                             |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/913) |
 | [homebridge-leridian-dynamics](https://www.npmjs.com/package/homebridge-leridian-dynamics)                                                 |  2025-03-26   | [↗](https://github.com/homebridge/plugins/issues/802) |
 | [homebridge-level-sense](https://www.npmjs.com/package/homebridge-level-sense)                                                             |               |                                                       |
 | [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton)                                                                     |               |                                                       |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier)                                             |               |                                                       |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers)                                               |               |                                                       |
+| [homebridge-lennox](https://www.npmjs.com/package/homebridge-lennox)                                                                       |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/910) |
 | [homebridge-lg-enervu](https://www.npmjs.com/package/homebridge-lg-enervu)                                                                 |  2023-12-14   | [↗](https://github.com/homebridge/plugins/issues/645) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq)                                                                   |               |                                                       |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv)                                                               |               |                                                       |
@@ -353,6 +358,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x)                                                                 |               |                                                       |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                       |
 | [homebridge-nest-accfactory](https://www.npmjs.com/package/homebridge-nest-accfactory)                                                     |  2025-07-11   | [↗](https://github.com/homebridge/plugins/issues/808) |
+| [homebridge-nolongerevil-nest](https://www.npmjs.com/package/homebridge-nolongerevil-nest)                                                 |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/909) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence)                                                   |               |                                                       |
 | [homebridge-nextdns](https://www.npmjs.com/package/homebridge-nextdns)                                                                     |  2025-09-16   | [↗](https://github.com/homebridge/plugins/issues/871) |
 | [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat)                                           |  2023-11-11   | [↗](https://github.com/homebridge/plugins/issues/581) |
@@ -374,6 +380,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-oppo-udp](https://www.npmjs.com/package/homebridge-oppo-udp)                                                                   |               |                                                       |
 | [homebridge-orbit-irrigation](https://www.npmjs.com/package/homebridge-orbit-irrigation)                                                   |               |                                                       |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw)                                                                           |               |                                                       |
+| [homebridge-otodo-vav](https://www.npmjs.com/package/homebridge-otodo-vav)                                                                 |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/891) |
 | [homebridge-overda-uranus](https://www.npmjs.com/package/homebridge-overda-uranus)                                                         |               |                                                       |
 | [homebridge-owfs](https://www.npmjs.com/package/homebridge-owfs)                                                                           |               |                                                       |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1)                                                                               |               |                                                       |
@@ -402,6 +409,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)                                                           |               |                                                       |
 | [homebridge-plugin-klares4](https://www.npmjs.com/package/homebridge-plugin-klares4)                                                       |  2025-09-21   | [↗](https://github.com/homebridge/plugins/issues/874) |
 | [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan)                                                       |               |                                                       |
+| [homebridge-powershades](https://www.npmjs.com/package/homebridge-powershades)                                                             |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/902) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph)                                     |               |                                                       |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack)                                         |               |                                                       |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer)                                                                     |               |                                                       |
@@ -418,6 +426,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-rademacher-homepilot](https://www.npmjs.com/package/homebridge-rademacher-homepilot)                                           |  2023-09-14   | [↗](https://github.com/homebridge/plugins/issues/569) |
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2)                                                                   |               |                                                       |
 | [homebridge-ratgdo](https://www.npmjs.com/package/homebridge-ratgdo)                                                                       |               |                                                       |
+| [homebridge-rainsoft-remind](https://www.npmjs.com/package/homebridge-rainsoft-remind)                                                     |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/901) |
 | [homebridge-red-alert-via-kumta](https://www.npmjs.com/package/homebridge-red-alert-via-kumta)                                             |  2023-10-16   | [↗](https://github.com/homebridge/plugins/issues/577) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio)                                                                   |               |                                                       |
 | [homebridge-rgb-ledstrip](https://www.npmjs.com/package/homebridge-rgb-ledstrip)                                                           |               |                                                       |
@@ -438,8 +447,10 @@ The Homebridge team has verified these plugins:
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout)                                                                         |               |                                                       |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem)                                                       |               |                                                       |
 | [homebridge-sense-energy-monitor](https://www.npmjs.com/package/homebridge-sense-energy-monitor)                                           |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/859) |
+| [homebridge-sensi](https://www.npmjs.com/package/homebridge-sensi)                                                                         |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/903) |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac)                                                               |               |                                                       |
 | [homebridge-sensit-tank-monitor](https://www.npmjs.com/package/homebridge-sensit-tank-monitor)                                             |               |                                                       |
+| [homebridge-sensorpush](https://www.npmjs.com/package/homebridge-sensorpush)                                                               |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/896) |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity)                                                       |               |                                                       |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly)                                                                       |               |                                                       |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                       |
@@ -523,6 +534,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control)                                                 |               |                                                       |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect)                                                         |               |                                                       |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion)                             |               |                                                       |
+| [homebridge-unifi-protect-webhook](https://www.npmjs.com/package/homebridge-unifi-protect-webhook)                                         |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/890) |
 | [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower)                                                   |               |                                                       |
 | [homebridge-ups](https://www.npmjs.com/package/homebridge-ups)                                                                             |               |                                                       |
 | [homebridge-velux](https://www.npmjs.com/package/homebridge-velux)                                                                         |               |                                                       |
