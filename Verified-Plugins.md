@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **540** verified plugins.
+There are currently **539** verified plugins.
 
 ## Current Requirements
 
@@ -530,7 +530,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect)                                                                   |               |                                                       |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom)                                                                       |               |                                                       |
 | [homebridge-unifi-access](https://www.npmjs.com/package/homebridge-unifi-access)                                                           |               |                                                       |
-| [homebridge-unifi-occupancy](https://www.npmjs.com/package/homebridge-unifi-occupancy)                                                     |               |                                                       |
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control)                                                 |               |                                                       |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect)                                                         |               |                                                       |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion)                             |               |                                                       |
