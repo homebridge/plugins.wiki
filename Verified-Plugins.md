@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **548** verified plugins.
+There are currently **549** verified plugins.
 
 ## Current Requirements
 
@@ -211,7 +211,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz)                                                                 |               |                                                       |
 | [homebridge-eggtimer-plugin](https://www.npmjs.com/package/homebridge-eggtimer-plugin)                                                     |               |                                                       |
 | [homebridge-egreat-androidtv](https://www.npmjs.com/package/homebridge-egreat-androidtv)                                                   |               |                                                       |
-| [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart)                                                         |               |                                                       |
+| [homebridge-electra-smart-v2](https://www.npmjs.com/package/homebridge-electra-smart-v2)                                                   |  2026-02-02   | [↗](https://github.com/homebridge/plugins/issues/924) |
 | [homebridge-electricitymaps](https://www.npmjs.com/package/homebridge-electricitymaps)                                                     |  2024-12-29   | [↗](https://github.com/homebridge/plugins/issues/777) |
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1)                                                                         |               |                                                       |
 | [homebridge-eltako-minisafe2](https://www.npmjs.com/package/homebridge-eltako-minisafe2)                                                   |  2024-09-22   | [↗](https://github.com/homebridge/plugins/issues/736) |
@@ -472,6 +472,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation)                                                   |               |                                                       |
 | [homebridge-smart-occupancy](https://www.npmjs.com/package/homebridge-smart-occupancy)                                                     |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/855) |
 | [homebridge-smarthomeng](https://www.npmjs.com/package/homebridge-smarthomeng)                                                             |               |                                                       |
+| [homebridge-smartika](https://www.npmjs.com/package/smartika)                                                                              |  2026-02-02   | [↗](https://github.com/homebridge/plugins/issues/928) |
 | [homebridge-smartthings-ik](https://www.npmjs.com/package/homebridge-smartthings-ik)                                                       |               |                                                       |
 | [homebridge-smartthings-oauth](https://www.npmjs.com/package/homebridge-smartthings-oauth)                                                 |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/825) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion)                                                             |               |                                                       |
