@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **551** verified plugins.
+There are currently **552** verified plugins.
 
 ## Current Requirements
 
@@ -259,6 +259,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest)                                                     |               |                                                       |
 | [homebridge-heurespleines-heurescreuses](https://www.npmjs.com/package/homebridge-heurespleines-heurescreuses)                             |  2025-12-01   | [↗](https://github.com/homebridge/plugins/issues/888) |
 | [homebridge-hikconnect](https://www.npmjs.com/package/homebridge-hikconnect)                                                               |               |                                                       |
+| [homebridge-hikvision-ultimate](https://www.npmjs.com/package/homebridge-hikvision-ultimate)                                               |  2026-02-09   | [↗](https://github.com/homebridge/plugins/issues/932) |
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo)                                                                           |               |                                                       |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect)                                                             |               |                                                       |
 | [homebridge-home-depot-hubspace](https://www.npmjs.com/package/homebridge-home-depot-hubspace)                                             |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/844) |
