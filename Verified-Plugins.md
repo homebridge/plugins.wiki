@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **549** verified plugins.
+There are currently **551** verified plugins.
 
 ## Current Requirements
 
@@ -309,6 +309,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier)                                             |               |                                                       |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers)                                               |               |                                                       |
 | [homebridge-lennox](https://www.npmjs.com/package/homebridge-lennox)                                                                       |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/910) |
+| [homebridge-lennox-icomfort-cloud](https://www.npmjs.com/package/homebridge-lennox-icomfort-cloud)                                         |  2026-02-09   | [↗](https://github.com/homebridge/plugins/issues/931) |
 | [homebridge-lg-enervu](https://www.npmjs.com/package/homebridge-lg-enervu)                                                                 |  2023-12-14   | [↗](https://github.com/homebridge/plugins/issues/645) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq)                                                                   |               |                                                       |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv)                                                               |               |                                                       |
@@ -460,6 +461,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sensorpush](https://www.npmjs.com/package/homebridge-sensorpush)                                                               |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/896) |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity)                                                       |               |                                                       |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly)                                                                       |               |                                                       |
+| [homebridge-shelly-3em](https://www.npmjs.com/package/homebridge-shelly-3em)                                                               |  2026-02-09   | [↗](https://github.com/homebridge/plugins/issues/930) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                       |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   | [↗](https://github.com/homebridge/plugins/issues/723) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x)                                                                         |               |                                                       |
