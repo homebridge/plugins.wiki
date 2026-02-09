@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **552** verified plugins.
+There are currently **553** verified plugins.
 
 ## Current Requirements
 
@@ -74,6 +74,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                             |               |                                                       |
 | [@homebridge-plugins/homebridge-wemo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo)                                   |               |                                                       |
 | [@jackietreeh0rn/homebridge-smartrent](https://www.npmjs.com/package/@jackietreeh0rn/homebridge-smartrent)                                 |  2025-08-31   | [↗](https://github.com/homebridge/plugins/issues/858) |
+| [@jay-d-tyler/homebridge-somfy-protect](https://www.npmjs.com/package/@jay-d-tyler/homebridge-somfy-protect)                               |  2026-02-09   | [↗](https://github.com/homebridge/plugins/issues/933) |
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web)                         |               |                                                       |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                                                 |               |                                                       |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                       |
