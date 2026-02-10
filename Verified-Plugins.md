@@ -473,7 +473,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sinricpro](https://www.npmjs.com/package/homebridge-sinricpro)                                                                 |  2023-12-10   | [↗](https://github.com/homebridge/plugins/issues/618) |
 | [homebridge-sleepme](https://www.npmjs.com/package/homebridge-sleepme)                                                                     |  2025-03-23   | [↗](https://github.com/homebridge/plugins/issues/788) |
 | [homebridge-sleepme-dockpro](https://www.npmjs.com/package/homebridge-sleepme-dockpro)                                                     |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/812) |
-| [homebridge-sleeptracker-bed](https://www.npmjs.com/package/homebridge-sleeptracker-bed)                                                   |   2026-02-0   | [↗](https://github.com/homebridge/plugins/issues/937) |
+| [homebridge-sleeptracker-bed](https://www.npmjs.com/package/homebridge-sleeptracker-bed)                                                   |  2026-02-10   | [↗](https://github.com/homebridge/plugins/issues/937) |
 | [homebridge-sma-home-manager](https://www.npmjs.com/package/homebridge-sma-home-manager)                                                   |  2023-10-12   | [↗](https://github.com/homebridge/plugins/issues/527) |
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation)                                                   |               |                                                       |
 | [homebridge-smart-occupancy](https://www.npmjs.com/package/homebridge-smart-occupancy)                                                     |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/855) |
