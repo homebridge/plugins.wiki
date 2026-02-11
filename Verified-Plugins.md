@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **555** verified plugins.
+There are currently **557** verified plugins.
 
 ## Current Requirements
 
@@ -86,6 +86,7 @@ The Homebridge team has verified these plugins:
 | [@pst-on-npm/homebridge-enocean](https://www.npmjs.com/package/@pst-on-npm/homebridge-enocean)                                             |  2025-04-19   | [↗](https://github.com/homebridge/plugins/issues/820) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |               |                                                       |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom)                                                     |               |                                                       |
+| [@smarterhomeapp/homebridge-vantage](https://www.npmjs.com/package/@smarterhomeapp/homebridge-vantage)                                     |  2026-02-11   | [↗](https://github.com/homebridge/plugins/issues/940) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser)                               |               |                                                       |
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot)                                           |               |                                                       |
 | [@ubreu/homebridge-helios-kwl](https://www.npmjs.com/package/@ubreu/homebridge-helios-kwl)                                                 |  2024-03-30   | [↗](https://github.com/homebridge/plugins/issues/704) |
@@ -266,6 +267,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect)                                                             |               |                                                       |
 | [homebridge-home-depot-hubspace](https://www.npmjs.com/package/homebridge-home-depot-hubspace)                                             |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/844) |
 | [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control)                                                     |               |                                                       |
+| [homebridge-homepod-mini-music-sensor](https://www.npmjs.com/package/homebridge-homepod-mini-music-sensor)                                 |  2026-02-11   | [↗](https://github.com/homebridge/plugins/issues/938) |
 | [homebridge-homewizard-energy-socket](https://www.npmjs.com/package/homebridge-homewizard-energy-socket)                                   |               |                                                       |
 | [homebridge-homewizard-power-consumption](https://www.npmjs.com/package/homebridge-homewizard-power-consumption)                           |  2024-03-17   | [↗](https://github.com/homebridge/plugins/issues/697) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks)                                                                 |               |                                                       |
