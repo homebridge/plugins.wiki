@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **557** verified plugins.
+There are currently **559** verified plugins.
 
 ## Current Requirements
 
@@ -85,6 +85,7 @@ The Homebridge team has verified these plugins:
 | [@prs.io/homebridge-smartthings-webhook](https://www.npmjs.com/package/@prs.io/homebridge-smartthings-webhook)                             |  2026-02-01   | [↗](https://github.com/homebridge/plugins/issues/925) |
 | [@pst-on-npm/homebridge-enocean](https://www.npmjs.com/package/@pst-on-npm/homebridge-enocean)                                             |  2025-04-19   | [↗](https://github.com/homebridge/plugins/issues/820) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |               |                                                       |
+| [@qandnotu/homebridge-pura](https://www.npmjs.com/package/@qandnotu/homebridge-pura)                                                       |  2026-02-12   | [↗](https://github.com/homebridge/plugins/issues/941) |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom)                                                     |               |                                                       |
 | [@smarterhomeapp/homebridge-vantage](https://www.npmjs.com/package/@smarterhomeapp/homebridge-vantage)                                     |  2026-02-11   | [↗](https://github.com/homebridge/plugins/issues/940) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser)                               |               |                                                       |
@@ -302,6 +303,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kasa-python](https://www.npmjs.com/package/homebridge-kasa-python)                                                             |  2024-09-22   | [↗](https://github.com/homebridge/plugins/issues/746) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights)                                                                 |               |                                                       |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid)                                                                   |               |                                                       |
+| [homebridge-klereo-connect](https://www.npmjs.com/package/homebridge-klereo-connect)                                                       |  2026-02-12   | [↗](https://github.com/homebridge/plugins/issues/935) |
 | [homebridge-kobold](https://www.npmjs.com/package/homebridge-kobold)                                                                       |  2025-10-26   | [↗](https://github.com/homebridge/plugins/issues/883) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi)                                                                           |               |                                                       |
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected)                                                                 |               |                                                       |
