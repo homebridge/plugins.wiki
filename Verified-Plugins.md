@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **559** verified plugins.
+There are currently **560** verified plugins.
 
 ## Current Requirements
 
@@ -594,3 +594,4 @@ The Homebridge team has verified these plugins:
 | [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv)                                                     |               |                                                       |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt)                                                                 |               |                                                       |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp)                                                                               |               |                                                       |
+| [homebridge-zwave-usb](https://www.npmjs.com/package/homebridge-zwave-usb)                                                                 |  2026-02-14   | [↗](https://github.com/homebridge/plugins/issues/944) |
