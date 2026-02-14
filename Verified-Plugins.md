@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **560** verified plugins.
+There are currently **561** verified plugins.
 
 ## Current Requirements
 
@@ -63,6 +63,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-meross](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meross)                               |               |                                                       |
 | [@homebridge-plugins/homebridge-noip](https://www.npmjs.com/package/@homebridge-plugins/homebridge-noip)                                   |               |                                                       |
 | [@homebridge-plugins/homebridge-plugin-update-check](https://www.npmjs.com/package/@homebridge-plugins/homebridge-plugin-update-check)     |               |                                                       |
+| [@homebridge-plugins/homebridge-pura](https://www.npmjs.com/package/@homebridge-plugins/homebridge-pura)                                   |               |                                                       |
 | [@homebridge-plugins/homebridge-rainbird](https://www.npmjs.com/package/@homebridge-plugins/homebridge-rainbird)                           |               |                                                       |
 | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo)                             |               |                                                       |
 | [@homebridge-plugins/homebridge-roomba](https://www.npmjs.com/package/@homebridge-plugins/homebridge-roomba)                               |               |                                                       |
