@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **561** verified plugins.
+There are currently **562** verified plugins.
 
 ## Current Requirements
 
@@ -179,6 +179,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish)                                         |               |                                                       |
 | [homebridge-dahua-alarm](https://www.npmjs.com/package/homebridge-dahua-alarm)                                                             |  2024-12-29   | [↗](https://github.com/homebridge/plugins/issues/773) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts)                                                           |               |                                                       |
+| [homebridge-dahua-ultimate](https://www.npmjs.com/package/homebridge-dahua-ultimate)                                                       |  2026-02-15   | [↗](https://github.com/homebridge/plugins/issues/946) |
 | [homebridge-daikin-cloud](https://www.npmjs.com/package/homebridge-daikin-cloud)                                                           |               |                                                       |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local)                                                           |               |                                                       |
 | [homebridge-daikin-local-platform](https://www.npmjs.com/package/homebridge-daikin-local-platform)                                         |  2024-03-16   | [↗](https://github.com/homebridge/plugins/issues/677) |
