@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **562** verified plugins.
+There are currently **563** verified plugins.
 
 ## Current Requirements
 
@@ -423,6 +423,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-playstation-game-title](https://www.npmjs.com/package/homebridge-playstation-game-title)                                       |  2024-03-25   | [↗](https://github.com/homebridge/plugins/issues/686) |
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)                                                           |               |                                                       |
 | [homebridge-plugin-klares4](https://www.npmjs.com/package/homebridge-plugin-klares4)                                                       |  2025-09-21   | [↗](https://github.com/homebridge/plugins/issues/874) |
+| [homebridge-pollen](https://www.npmjs.com/package/homebridge-pollen)                                                                       |  2026-02-17   | [↗](https://github.com/homebridge/plugins/issues/948) |
 | [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan)                                                       |               |                                                       |
 | [homebridge-powershades](https://www.npmjs.com/package/homebridge-powershades)                                                             |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/902) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph)                                     |               |                                                       |
