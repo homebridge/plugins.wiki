@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **563** verified plugins.
+There are currently **566** verified plugins.
 
 ## Current Requirements
 
@@ -383,10 +383,12 @@ The Homebridge team has verified these plugins:
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo)                                                                           |               |                                                       |
 | [homebridge-obis-powermeter](https://www.npmjs.com/package/homebridge-obis-powermeter)                                                     |  2025-08-31   | [↗](https://github.com/homebridge/plugins/issues/864) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion)                                                   |               |                                                       |
+| [homebridge-omlet](https://www.npmjs.com/package/homebridge-omlet)                                                                         |  2026-02-18   | [↗](https://github.com/homebridge/plugins/issues/951) |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   | [↗](https://github.com/homebridge/plugins/issues/706) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform)                                                 |               |                                                       |
 | [homebridge-ondilo-ico](https://www.npmjs.com/package/homebridge-ondilo-ico)                                                               |  2025-09-06   | [↗](https://github.com/homebridge/plugins/issues/860) |
 | [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame)                                                             |               |                                                       |
+| [homebridge-openclaw](https://www.npmjs.com/package/homebridge-openclaw)                                                                   |  2026-02-18   |  [↗](https://github.com/homebridge/plugins/issues/)   |
 | [homebridge-openrgb](https://www.npmjs.com/package/homebridge-openrgb)                                                                     |               |                                                       |
 | [homebridge-opensprinkler-api](https://www.npmjs.com/package/homebridge-opensprinkler-api)                                                 |               |                                                       |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv)                                                           |               |                                                       |
@@ -463,6 +465,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-scentair](https://www.npmjs.com/package/homebridge-scentair)                                                                   |  2026-02-01   | [↗](https://github.com/homebridge/plugins/issues/918) |
 | [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule)                                                                   |               |                                                       |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout)                                                                         |               |                                                       |
+| [homebridge-seasons](https://www.npmjs.com/package/homebridge-seasons)                                                                     |  2026-02-18   | [↗](https://github.com/homebridge/plugins/issues/950) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem)                                                       |               |                                                       |
 | [homebridge-sense-energy-monitor](https://www.npmjs.com/package/homebridge-sense-energy-monitor)                                           |  2025-08-30   | [↗](https://github.com/homebridge/plugins/issues/859) |
 | [homebridge-sensi](https://www.npmjs.com/package/homebridge-sensi)                                                                         |  2026-01-01   | [↗](https://github.com/homebridge/plugins/issues/903) |
