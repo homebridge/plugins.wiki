@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **567** verified plugins.
+There are currently **568** verified plugins.
 
 ## Current Requirements
 
@@ -368,6 +368,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-myplace](https://www.npmjs.com/package/homebridge-myplace)                                                                     |  2024-03-30   | [↗](https://github.com/homebridge/plugins/issues/692) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge)                                           |               |                                                       |
 | [homebridge-nb](https://www.npmjs.com/package/homebridge-nb)                                                                               |               |                                                       |
+| [homebridge-neakasa](https://www.npmjs.com/package/homebridge-neakasa)                                                                     |  2026-02-21   | [↗](https://github.com/homebridge/plugins/issues/952) |
 | [homebridge-neptun-smart](https://www.npmjs.com/package/homebridge-neptun-smart)                                                           |               |                                                       |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x)                                                                 |               |                                                       |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                       |
