@@ -3,7 +3,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **566** verified plugins.
+There are currently **567** verified plugins.
 
 ## Current Requirements
 
@@ -55,6 +55,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-camera-ffmpeg](https://www.npmjs.com/package/@homebridge-plugins/homebridge-camera-ffmpeg)                 |               |                                                       |
 | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)       |               |                                                       |
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                       |
+| [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                       |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                       |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                       |
 | [@homebridge-plugins/homebridge-lutron-caseta-leap](https://www.npmjs.com/package/@homebridge-plugins/homebridge-lutron-caseta-leap)       |               |                                                       |
