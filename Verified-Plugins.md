@@ -577,7 +577,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-velux](https://www.npmjs.com/package/homebridge-velux)                                                                         |               |                                                                                                                    |
 | [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active)                                                           |               |                                                                                                                    |
 | [homebridge-verisure](https://www.npmjs.com/package/homebridge-verisure)                                                                   |               |                                                                                                                    |
-| [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell)                                                         |               |                                                         r                                                          |
+| [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell)                                                         |               |                                                                                                                    |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic)                                                               |               |                                                                                                                    |
 | [homebridge-viessmann-vicare](https://www.npmjs.com/package/homebridge-viessmann-vicare)                                                   |  2026-03-01   | [↗](https://github.com/homebridge/plugins/issues/954                                                             ) |
 | [homebridge-virtual-accessories](https://www.npmjs.com/package/homebridge-virtual-accessories)                                             |  2024-12-22   |                               [↗](https://github.com/homebridge/plugins/issues/782)                                |
@@ -820,7 +820,7 @@ The [#plugin-development](https://discord.gg/A7nCjbz) channel in the official Ho
 
 ## License
 
-Copyright (c) 2024-2025 Homebridge
+Copyright (c) 2024-2026 Homebridge
 Copyright (c) 2022-2024 oznu
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
