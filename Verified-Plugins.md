@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **571** verified plugins.
+There are currently **572** verified plugins.
 
 ## Current Requirements
 
@@ -64,6 +64,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-august](https://www.npmjs.com/package/@homebridge-plugins/homebridge-august)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-camera-ffmpeg](https://www.npmjs.com/package/@homebridge-plugins/homebridge-camera-ffmpeg)                 |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)       |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-ecoplug](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecoplug)                             |  2026-03-06   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                                                                                    |
