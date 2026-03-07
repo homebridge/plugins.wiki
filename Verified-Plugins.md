@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **572** verified plugins.
+There are currently **570** verified plugins.
 
 ## Current Requirements
 
@@ -64,7 +64,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-august](https://www.npmjs.com/package/@homebridge-plugins/homebridge-august)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-camera-ffmpeg](https://www.npmjs.com/package/@homebridge-plugins/homebridge-camera-ffmpeg)                 |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)       |               |                                                                                                                    |
-| [@homebridge-plugins/homebridge-ecoplugs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecoplugs)                             |  2026-03-06   |                                                                                                                    |
+| [@homebridge-plugins/homebridge-ecoplugs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecoplugs)                           |  2026-03-06   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                                                                                    |
@@ -419,7 +419,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume)                                                                 |               |                                                                                                                    |
 | [homebridge-pentair-intellicenter-ai](https://www.npmjs.com/package/homebridge-pentair-intellicenter-ai)                                   |  2025-06-29   |                               [↗](https://github.com/homebridge/plugins/issues/838)                                |
 | [homebridge-pentair-screenlogic](https://www.npmjs.com/package/homebridge-pentair-screenlogic)                                             |               |                                                                                                                    |
-| [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro)                                                               |               |                                                                                                                    |
 | [homebridge-petkit-pet-feeder](https://www.npmjs.com/package/homebridge-petkit-pet-feeder)                                                 |               |                                                                                                                    |
 | [homebridge-petkit-platform](https://www.npmjs.com/package/homebridge-petkit-platform)                                                     |               |                                                                                                                    |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed)                                               |               |                                                                                                                    |
@@ -555,7 +554,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-tibber-price](https://www.npmjs.com/package/homebridge-tibber-price)                                                           |               |                                                                                                                    |
 | [homebridge-tibberswitch](https://www.npmjs.com/package/homebridge-tibberswitch)                                                           |               |                                                                                                                    |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt)                                                                       |               |                                                                                                                    |
-| [homebridge-tiko](https://www.npmjs.com/package/homebridge-tiko)                                                                           |  2024-01-08   |                               [↗](https://github.com/homebridge/plugins/issues/671)                                |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control)                                                           |               |                                                                                                                    |
 | [homebridge-tovala](https://www.npmjs.com/package/homebridge-tovala)                                                                       |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/753)                                |
 | [homebridge-tp-link-access-control](https://www.npmjs.com/package/homebridge-tp-link-access-control)                                       |               |                                                                                                                    |
