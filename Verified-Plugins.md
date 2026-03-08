@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **570** verified plugins.
+There are currently **571** verified plugins.
 
 ## Current Requirements
 
@@ -151,6 +151,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode)                                                                 |               |                                                                                                                    |
 | [homebridge-aws-iot](https://www.npmjs.com/package/homebridge-aws-iot)                                                                     |               |                                                                                                                    |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa)                                                               |               |                                                                                                                    |
+| [homebridge-bambu-lab](https://www.npmjs.com/package/homebridge-bambu-lab)                                                                 |  2026-03-08   |                               [↗](https://github.com/homebridge/plugins/issues/960)                                |
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control)                                                             |               |                                                                                                                    |
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay)                                                                     |               |                                                                                                                    |
 | [homebridge-blaq](https://www.npmjs.com/package/homebridge-blaq)                                                                           |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/740)                                |
