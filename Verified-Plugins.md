@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **575** verified plugins.
+There are currently **573** verified plugins.
 
 ## Current Requirements
 
@@ -383,7 +383,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-myplace](https://www.npmjs.com/package/homebridge-myplace)                                                                     |  2024-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/692)                                |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge)                                           |               |                                                                                                                    |
 | [homebridge-nb](https://www.npmjs.com/package/homebridge-nb)                                                                               |               |                                                                                                                    |
-| [homebridge-neakasa](https://www.npmjs.com/package/homebridge-neakasa)                                                                     |  2026-02-21   |                               [↗](https://github.com/homebridge/plugins/issues/952)                                |
 | [homebridge-neptun-smart](https://www.npmjs.com/package/homebridge-neptun-smart)                                                           |               |                                                                                                                    |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x)                                                                 |               |                                                                                                                    |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                                                                                    |
@@ -480,7 +479,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-sanremo-cube-coffeemachine](https://www.npmjs.com/package/homebridge-sanremo-cube-coffeemachine)                               |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/897)                                |
 | [homebridge-saphi-tv](https://www.npmjs.com/package/homebridge-saphi-tv)                                                                   |               |                                                                                                                    |
 | [homebridge-scentair](https://www.npmjs.com/package/homebridge-scentair)                                                                   |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/918)                                |
-| [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule)                                                                   |               |                                                                                                                    |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout)                                                                         |               |                                                                                                                    |
 | [homebridge-seasons](https://www.npmjs.com/package/homebridge-seasons)                                                                     |  2026-02-18   |                               [↗](https://github.com/homebridge/plugins/issues/950)                                |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem)                                                       |               |                                                                                                                    |
