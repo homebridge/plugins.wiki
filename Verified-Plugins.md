@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **572** verified plugins.
+There are currently **573** verified plugins.
 
 ## Current Requirements
 
@@ -531,6 +531,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-subaru-enhanced](https://www.npmjs.com/package/homebridge-subaru-enhanced)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/894)                                |
 | [homebridge-sunsa](https://www.npmjs.com/package/homebridge-sunsa)                                                                         |               |                                                                                                                    |
 | [homebridge-sunsynk](https://www.npmjs.com/package/homebridge-sunsynk)                                                                     |  2025-07-26   |                               [↗](https://github.com/homebridge/plugins/issues/779)                                |
+| [homebridge-swidget-fans](https://www.npmjs.com/package/homebridge-swidget-fans)                                                           |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/965)                                |
 | [homebridge-switch-button](https://www.npmjs.com/package/homebridge-switch-button)                                                         |               |                                                                                                                    |
 | [homebridge-switchbot-bluetooth-platform](https://www.npmjs.com/package/homebridge-switchbot-bluetooth-platform)                           |               |                                                                                                                    |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac)                                                 |               |                                                                                                                    |
