@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **573** verified plugins.
+There are currently **574** verified plugins.
 
 ## Current Requirements
 
@@ -105,6 +105,7 @@ The Homebridge team has verified these plugins:
 | [@smarterhomeapp/homebridge-vantage](https://www.npmjs.com/package/@smarterhomeapp/homebridge-vantage)                                     |  2026-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/940)                                |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser)                               |               |                                                                                                                    |
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot)                                           |               |                                                                                                                    |
+| [@toharush/homebridge-redalert](https://www.npmjs.com/package/@toharush/homebridge-redalert)                                               |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/966)                                |
 | [@ubreu/homebridge-helios-kwl](https://www.npmjs.com/package/@ubreu/homebridge-helios-kwl)                                                 |  2024-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/704)                                |
 | [@ubreu/homebridge-ibricks](https://www.npmjs.com/package/@ubreu/homebridge-ibricks)                                                       |  2024-03-17   |                               [↗](https://github.com/homebridge/plugins/issues/701)                                |
 | [@vandubois/homebridge-virtual-switch](https://www.npmjs.com/package/@vandubois/homebridge-virtual-switch)                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/752)                                |
