@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **571** verified plugins.
+There are currently **572** verified plugins.
 
 ## Current Requirements
 
@@ -83,7 +83,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-tado](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tado)                                   |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-tuya](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya)                                   |  2025-09-27   |                               [↗](https://github.com/homebridge/plugins/issues/875)                                |
-| [@homebridge-plugins/homebridge-unifi-network](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-network)                 |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-unifi-smartpower](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-smartpower)           |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-wemo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo)                                   |               |                                                                                                                    |
 | [@jackietreeh0rn/homebridge-blink-security](https://www.npmjs.com/package/@jackietreeh0rn/homebridge-blink-security)                       |  2026-03-05   |                               [↗](https://github.com/homebridge/plugins/issues/956)                                |
@@ -91,6 +91,7 @@ The Homebridge team has verified these plugins:
 | [@jay-d-tyler/homebridge-somfy-protect](https://www.npmjs.com/package/@jay-d-tyler/homebridge-somfy-protect)                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/933)                                |
 | [@jay-d-tyler/homebridge-somfy-protect-automate](https://www.npmjs.com/package/@jay-d-tyler/homebridge-somfy-protect-automate)             |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/934)                                |
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web)                         |               |                                                                                                                    |
+| [@mikezucker/homebridge-kohler-generator](https://www.npmjs.com/package/@mikezucker/homebridge-kohler-generator)                           |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/963)                                |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                                                 |               |                                                                                                                    |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                                                                                    |
 | [@ohmantics/homebridge-airmega](https://www.npmjs.com/package/@ohmantics/homebridge-airmega)                                               |               |                                                                                                                    |
