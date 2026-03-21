@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **574** verified plugins.
+There are currently **575** verified plugins.
 
 ## Current Requirements
 
@@ -114,6 +114,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter)                                                   |               |                                                                                                                    |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino)                                                             |               |                                                                                                                    |
 | [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights)                                                           |               |                                                                                                                    |
+| [homebridge-ac-freedom](https://www.npmjs.com/package/homebridge-ac-freedom)                                                               |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/968)                                |
 | [homebridge-actron-neo](https://www.npmjs.com/package/homebridge-actron-neo)                                                               |  2023-09-14   |                               [↗](https://github.com/homebridge/plugins/issues/574)                                |
 | [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que)                                                               |               |                                                                                                                    |
 | [homebridge-adb](https://www.npmjs.com/package/homebridge-adb)                                                                             |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/804)                                |
