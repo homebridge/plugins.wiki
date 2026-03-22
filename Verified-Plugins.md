@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **573** verified plugins.
+There are currently **574** verified plugins.
 
 ## Current Requirements
 
@@ -269,6 +269,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2)                                                                 |               |                                                                                                                    |
 | [homebridge-google-nest-sdm](https://www.npmjs.com/package/homebridge-google-nest-sdm)                                                     |               |                                                                                                                    |
 | [homebridge-gpio-doorbell](https://www.npmjs.com/package/homebridge-gpio-doorbell)                                                         |               |                                                                                                                    |
+| [homebridge-gpio-electric-rim-lock](https://www.npmjs.com/package/homebridge-gpio-electric-rim-lock)                                       |  2026-03-22   |                               [↗](https://github.com/homebridge/plugins/issues/962)                                |
 | [homebridge-gpio-rgb-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgb-ledstrip)                                                 |               |                                                                                                                    |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip)                                               |               |                                                                                                                    |
 | [homebridge-gree-ac](https://www.npmjs.com/package/homebridge-gree-ac)                                                                     |  2023-09-30   |                               [↗](https://github.com/homebridge/plugins/issues/575)                                |
