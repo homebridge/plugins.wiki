@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **576** verified plugins.
+There are currently **577** verified plugins.
 
 ## Current Requirements
 
@@ -248,6 +248,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb)                                                                       |               |                                                                                                                    |
 | [homebridge-esphome-haier-ac](https://www.npmjs.com/package/homebridge-esphome-haier-ac)                                                   |  2025-09-01   |                               [↗](https://github.com/homebridge/plugins/issues/865)                                |
 | [homebridge-eufy-security](https://www.npmjs.com/package/homebridge-eufy-security)                                                         |               |                                                                                                                    |
+| [homebridge-eveatmo](https://www.npmjs.com/package/homebridge-eveatmo)                                                                     |  2026-03-26   |                               [↗](https://github.com/homebridge/plugins/issues/967)                                |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome)                                                                     |               |                                                                                                                    |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo)                                                                         |               |                                                                                                                    |
 | [homebridge-faber-range-hood](https://www.npmjs.com/package/homebridge-faber-range-hood)                                                   |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/899)                                |
