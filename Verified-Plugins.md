@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **580** verified plugins.
+There are currently **582** verified plugins.
 
 ## Current Requirements
 
@@ -519,6 +519,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api)                                                       |               |                                                                                                                    |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery)                                                     |               |                                                                                                                    |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired)                                                       |               |                                                                                                                    |
+| [homebridge-somfy-tahoma](https://www.npmjs.com/package/homebridge-somfy-tahoma)                                                           |  2026-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/984)                                |
 | [homebridge-somfy-tahoma-screen](https://www.npmjs.com/package/homebridge-somfy-tahoma-screen)                                             |  2024-03-26   |                               [↗](https://github.com/homebridge/plugins/issues/694)                                |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo)                                                                       |               |                                                                                                                    |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos)                                                                         |               |                                                                                                                    |
@@ -535,6 +536,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus)                                                       |               |                                                                                                                    |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector)                                                       |               |                                                                                                                    |
 | [homebridge-sternet-smart-lan](https://www.npmjs.com/package/homebridge-sternet-smart-lan)                                                 |  2024-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/778)                                |
+| [homebridge-stormaudio-isp](https://www.npmjs.com/package/homebridge-stormaudio-isp)                                                       |  2026-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/983)                                |
 | [homebridge-subaru-enhanced](https://www.npmjs.com/package/homebridge-subaru-enhanced)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/894)                                |
 | [homebridge-sunsa](https://www.npmjs.com/package/homebridge-sunsa)                                                                         |               |                                                                                                                    |
 | [homebridge-sunsynk](https://www.npmjs.com/package/homebridge-sunsynk)                                                                     |  2025-07-26   |                               [↗](https://github.com/homebridge/plugins/issues/779)                                |
