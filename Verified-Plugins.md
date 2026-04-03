@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **587** verified plugins.
+There are currently **588** verified plugins.
 
 ## Current Requirements
 
@@ -216,6 +216,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv)                                                                   |               |                                                                                                                    |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive)                                                           |               |                                                                                                                    |
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye)                                                                           |               |                                                                                                                    |
+| [homebridge-dibby-wemo](https://www.npmjs.com/package/homebridge-dibby-wemo)                                                               |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/988)                                |
 | [homebridge-digitalstrom-plugin](https://www.npmjs.com/package/homebridge-digitalstrom-plugin)                                             |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/799)                                |
 | [homebridge-dolphin](https://www.npmjs.com/package/homebridge-dolphin)                                                                     |  2023-12-14   |                               [↗](https://github.com/homebridge/plugins/issues/635)                                |
 | [homebridge-doorbell-telegram-photo](https://www.npmjs.com/package/homebridge-doorbell-telegram-photo)                                     |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/785)                                |
