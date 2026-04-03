@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **586** verified plugins.
+There are currently **587** verified plugins.
 
 ## Current Requirements
 
@@ -198,6 +198,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish)                                         |               |                                                                                                                    |
 | [homebridge-dahua-alarm](https://www.npmjs.com/package/homebridge-dahua-alarm)                                                             |  2024-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/773)                                |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts)                                                           |               |                                                                                                                    |
+| [homebridge-dahua-camera-ultimate](https://www.npmjs.com/package/homebridge-dahua-camera-ultimate)                                         |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/991)                                |
 | [homebridge-dahua-ultimate](https://www.npmjs.com/package/homebridge-dahua-ultimate)                                                       |  2026-02-15   |                               [↗](https://github.com/homebridge/plugins/issues/946)                                |
 | [homebridge-daikin-cloud](https://www.npmjs.com/package/homebridge-daikin-cloud)                                                           |               |                                                                                                                    |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local)                                                           |               |                                                                                                                    |
