@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **583** verified plugins.
+There are currently **586** verified plugins.
 
 ## Current Requirements
 
@@ -268,6 +268,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion)                                                               |               |                                                                                                                    |
 | [homebridge-fujitsu-airstage](https://www.npmjs.com/package/homebridge-fujitsu-airstage)                                                   |  2024-07-14   |                               [↗](https://github.com/homebridge/plugins/issues/732)                                |
 | [homebridge-futurehome](https://www.npmjs.com/package/homebridge-futurehome)                                                               |  2024-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/680)                                |
+| [homebridge-garagedooropenercloud](https://www.npmjs.com/package/homebridge-garagedooropenercloud)                                         |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/993)                                |
 | [homebridge-genie-aladdin-connect](https://www.npmjs.com/package/homebridge-genie-aladdin-connect)                                         |               |                                                                                                                    |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances)                                                                     |               |                                                                                                                    |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2)                                                                 |               |                                                                                                                    |
@@ -290,6 +291,8 @@ The Homebridge team has verified these plugins:
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo)                                                                           |               |                                                                                                                    |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect)                                                             |               |                                                                                                                    |
 | [homebridge-home-depot-hubspace](https://www.npmjs.com/package/homebridge-home-depot-hubspace)                                             |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/844)                                |
+| [homebridge-homeassistant-garagedoor](https://www.npmjs.com/package/homebridge-homeassistant-garagedoor)                                   |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/989)                                |
+| [homebridge-homeassistant-things](https://www.npmjs.com/package/homebridge-homeassistant-things)                                           |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/992)                                |
 | [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control)                                                     |               |                                                                                                                    |
 | [homebridge-homepod-mini-music-sensor](https://www.npmjs.com/package/homebridge-homepod-mini-music-sensor)                                 |  2026-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/938)                                |
 | [homebridge-homewizard-energy-socket](https://www.npmjs.com/package/homebridge-homewizard-energy-socket)                                   |               |                                                                                                                    |
