@@ -24,7 +24,7 @@ There are currently **588** verified plugins.
   - The plugin must be published to NPM and the source code available on a GitHub repository, with issues enabled.
   - A GitHub release should be created for every new version of your plugin, with release notes.
 - **Environment**
-  - The plugin must run on all [supported LTS versions of Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js), at the time of writing, this is Node `v20`, `v22` and `v24`.
+  - The plugin must run on all [supported LTS versions of Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js), at the time of writing, this is Node `v22` and `v24`.
   - The plugin must successfully install and not start unless it is configured.
   - The plugin must not execute post-install scripts that modify the users' system in any way.
   - The plugin must not require the user to run Homebridge in a TTY or with non-standard startup parameters, even for initial configuration.
@@ -33,7 +33,7 @@ There are currently **588** verified plugins.
   - The plugin must not contain any analytics or calls that enable you to track the user.
   - If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Home
 
-These verification requirements were last updated on 2024-11-02. Existing verified plugins will have met the requirements at the time of verification and not necessarily the current requirements.
+These verification requirements were last updated on 2026-05-05. Existing verified plugins will have met the requirements at the time of verification and not necessarily the current requirements.
 
 ## How To Get Your Plugin Verified
 
