@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **602** verified plugins.
+There are currently **603** verified plugins.
 
 ## Current Requirements
 
@@ -545,6 +545,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sonos-control](https://www.npmjs.com/package/homebridge-sonos-control)                                                         |  2025-09-01   |                               [↗](https://github.com/homebridge/plugins/issues/826)                                |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom)                                                     |               |                                                                                                                    |
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track)                                             |               |                                                                                                                    |
+| [homebridge-sony-adcp](https://www.npmjs.com/package/homebridge-sony-adcp)                                                                 |  2026-07-12   |                               [↗](https://github.com/homebridge/plugins/issues/1111)                               |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio)                                                               |               |                                                                                                                    |
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform)                                                     |               |                                                                                                                    |
 | [homebridge-spanet](https://www.npmjs.com/package/homebridge-spanet)                                                                       |  2023-11-11   |                               [↗](https://github.com/homebridge/plugins/issues/591)                                |
