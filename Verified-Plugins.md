@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **629** verified plugins.
+There are currently **631** verified plugins.
 
 ## Current Requirements
 
@@ -282,6 +282,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-futurehome](https://www.npmjs.com/package/homebridge-futurehome)                                                               |  2024-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/680)                                |
 | [homebridge-garagedooropenercloud](https://www.npmjs.com/package/homebridge-garagedooropenercloud)                                         |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/993)                                |
 | [homebridge-genie-aladdin-connect](https://www.npmjs.com/package/homebridge-genie-aladdin-connect)                                         |               |                                                                                                                    |
+| [homebridge-giv-iog-local](https://www.npmjs.com/package/homebridge-giv-iog-local)                                                         |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1053)                               |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances)                                                                     |               |                                                                                                                    |
 | [homebridge-godox-tl](https://www.npmjs.com/package/homebridge-godox-tl)                                                                   |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1047)                               |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2)                                                                 |               |                                                                                                                    |
@@ -657,6 +658,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws)                                                                               |               |                                                                                                                    |
 | [homebridge-wyze-smart-home](https://www.npmjs.com/package/homebridge-wyze-smart-home)                                                     |               |                                                                                                                    |
 | [homebridge-x-sense-v2](https://www.npmjs.com/package/homebridge-x-sense-v2)                                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1056)                                |
+| [homebridge-xbloom](https://www.npmjs.com/package/homebridge-xbloom)                                                                       |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1098)                               |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv)                                                                     |               |                                                                                                                    |
 | [homebridge-xfinityhome](https://www.npmjs.com/package/homebridge-xfinityhome)                                                             |               |                                                                                                                    |
 | [homebridge-xiaomi-aqara-ac-cooler](https://www.npmjs.com/package/homebridge-xiaomi-aqara-ac-cooler)                                       |               |                                                                                                                    |
