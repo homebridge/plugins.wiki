@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **631** verified plugins.
+There are currently **633** verified plugins.
 
 ## Current Requirements
 
@@ -126,6 +126,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-aeg-robot-matter](https://www.npmjs.com/package/homebridge-aeg-robot-matter)                                                   |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1096)                                |
 | [homebridge-agile-octopus-rates](https://www.npmjs.com/package/homebridge-agile-octopus-rates)                                             |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/754)                                |
 | [homebridge-ahoy-dtu](https://www.npmjs.com/package/homebridge-ahoy-dtu)                                                                   |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/866)                                |
+| [homebridge-aiper](https://www.npmjs.com/package/homebridge-aiper)                                                                         |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1092)                               |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q)                                                                         |               |                                                                                                                    |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz)                     |               |                                                                                                                    |
 | [homebridge-airfi](https://www.npmjs.com/package/homebridge-airfi)                                                                         |  2025-10-25   |                               [↗](https://github.com/homebridge/plugins/issues/882)                                |
@@ -274,6 +275,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-flume](https://www.npmjs.com/package/homebridge-flume)                                                                         |               |                                                                                                                    |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass)                                                                   |               |                                                                                                                    |
 | [homebridge-foscam-controls](https://www.npmjs.com/package/homebridge-foscam-controls)                                                     |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1013)                               |
+| [homebridge-fp2](https://www.npmjs.com/package/homebridge-fp2)                                                                             |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1122)                               |
 | [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api)                                           |               |                                                                                                                    |
 | [homebridge-frigidaire-dehumidifier](https://www.npmjs.com/package/homebridge-frigidaire-dehumidifier)                                     |               |                                                                                                                    |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform)                                                       |               |                                                                                                                    |
