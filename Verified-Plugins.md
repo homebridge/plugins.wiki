@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **633** verified plugins.
+There are currently **632** verified plugins.
 
 ## Current Requirements
 
@@ -439,7 +439,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-nuheat2](https://www.npmjs.com/package/homebridge-nuheat2)                                                                     |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1001)                               |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio)                                                                       |               |                                                                                                                    |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo)                                                                           |               |                                                                                                                    |
-| [homebridge-obis-powermeter](https://www.npmjs.com/package/homebridge-obis-powermeter)                                                     |  2025-08-31   |                               [↗](https://github.com/homebridge/plugins/issues/864)                                |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion)                                                   |               |                                                                                                                    |
 | [homebridge-omlet](https://www.npmjs.com/package/homebridge-omlet)                                                                         |  2026-02-18   |                               [↗](https://github.com/homebridge/plugins/issues/951)                                |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   |                               [↗](https://github.com/homebridge/plugins/issues/706)                                |
