@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **628** verified plugins.
+There are currently **629** verified plugins.
 
 ## Current Requirements
 
@@ -352,6 +352,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi)                                                                           |               |                                                                                                                    |
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected)                                                                 |               |                                                                                                                    |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo)                                                                           |               |                                                                                                                    |
+| [homebridge-lametric](https://www.npmjs.com/package/homebridge-lametric)                                                                   |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1060)                               |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid)                                                                   |               |                                                                                                                    |
 | [homebridge-lanternic](https://www.npmjs.com/package/homebridge-lanternic)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1088)                                |
 | [homebridge-legrand-radiant](https://www.npmjs.com/package/homebridge-legrand-radiant)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/922)                                |
