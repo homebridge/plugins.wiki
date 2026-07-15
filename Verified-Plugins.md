@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **633** verified plugins.
+There are currently **634** verified plugins.
 
 ## Current Requirements
 
@@ -96,6 +96,7 @@ The Homebridge team has verified these plugins:
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                                                 |               |                                                                                                                    |
 | [@ncovercash/homebridge-wled-presets](https://www.npmjs.com/package/@ncovercash/homebridge-wled-presets)                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1007)                               |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                                                                                    |
+| [@oblongmedulla/homebridge-pawport](https://www.npmjs.com/package/@oblongmedulla/homebridge-pawport)                                       |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1076)                               |
 | [@pietrolubini/homebridge-ecoflow](https://www.npmjs.com/package/@pietrolubini/homebridge-ecoflow)                                         |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/742)                                |
 | [@prs.io/homebridge-smartthings-webhook](https://www.npmjs.com/package/@prs.io/homebridge-smartthings-webhook)                             |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/925)                                |
 | [@pst-on-npm/homebridge-enocean](https://www.npmjs.com/package/@pst-on-npm/homebridge-enocean)                                             |  2025-04-19   |                               [↗](https://github.com/homebridge/plugins/issues/820)                                |
