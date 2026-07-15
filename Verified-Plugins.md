@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **632** verified plugins.
+There are currently **633** verified plugins.
 
 ## Current Requirements
 
@@ -423,6 +423,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-neakasa](https://www.npmjs.com/package/homebridge-neakasa)                                                                     |  2026-03-29   |                               [↗](https://github.com/homebridge/plugins/issues/982)                                |
 | [homebridge-nee-vo-propane](https://www.npmjs.com/package/homebridge-nee-vo-propane)                                                       |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1034)                               |
 | [homebridge-neptun-smart](https://www.npmjs.com/package/homebridge-neptun-smart)                                                           |               |                                                                                                                    |
+| [homebridge-netatmo-home-control](https://www.npmjs.com/package/homebridge-netatmo-home-control)                                           |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1107)                               |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x)                                                                 |               |                                                                                                                    |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                                                                                    |
 | [homebridge-nest-accfactory](https://www.npmjs.com/package/homebridge-nest-accfactory)                                                     |  2025-07-11   |                               [↗](https://github.com/homebridge/plugins/issues/808)                                |
