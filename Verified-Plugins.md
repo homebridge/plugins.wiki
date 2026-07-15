@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **632** verified plugins.
+There are currently **631** verified plugins.
 
 ## Current Requirements
 
@@ -69,7 +69,6 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                                                                                    |
-| [@homebridge-plugins/homebridge-firstalert](https://www.npmjs.com/package/@homebridge-plugins/homebridge-firstalert)                       |  2026-03-14   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-homepod-radio](https://www.npmjs.com/package/@homebridge-plugins/homebridge-homepod-radio)                 |  2025-04-13   |                               [↗](https://github.com/homebridge/plugins/issues/821)                                |
 | [@homebridge-plugins/homebridge-lutron](https://www.npmjs.com/package/@homebridge-plugins/homebridge-lutron)                               |               |                                                                                                                    |
