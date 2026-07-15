@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **631** verified plugins.
+There are currently **632** verified plugins.
 
 ## Current Requirements
 
@@ -515,6 +515,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform)                                         |               |                                                                                                                    |
 | [homebridge-rivian](https://www.npmjs.com/package/homebridge-rivian)                                                                       |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1089)                                |
 | [homebridge-robonect](https://www.npmjs.com/package/homebridge-robonect)                                                                   |               |                                                                                                                    |
+| [homebridge-roborock-matter](https://www.npmjs.com/package/homebridge-roborock-matter)                                                     |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1124)                               |
 | [homebridge-rointe-unofficial](https://www.npmjs.com/package/homebridge-rointe-unofficial)                                                 |               |                                                                                                                    |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi)                                                                             |               |                                                                                                                    |
 | [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch)                                                         |               |                                                                                                                    |
