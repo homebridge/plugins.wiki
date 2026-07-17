@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **634** verified plugins.
+There are currently **637** verified plugins.
 
 ## Current Requirements
 
@@ -65,6 +65,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-august](https://www.npmjs.com/package/@homebridge-plugins/homebridge-august)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-camera-ffmpeg](https://www.npmjs.com/package/@homebridge-plugins/homebridge-camera-ffmpeg)                 |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel)       |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-controlmyspa](https://www.npmjs.com/package/@homebridge-plugins/homebridge-controlmyspa)                   |  2026-07-17   |                               [↗](https://github.com/homebridge/plugins/issues/1127)                               |
 | [@homebridge-plugins/homebridge-ecoplugs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecoplugs)                           |  2026-03-06   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
@@ -356,6 +357,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected)                                                                 |               |                                                                                                                    |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo)                                                                           |               |                                                                                                                    |
 | [homebridge-lametric](https://www.npmjs.com/package/homebridge-lametric)                                                                   |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1060)                               |
+| [homebridge-lametric-time-messenger](https://www.npmjs.com/package/homebridge-lametric-time-messenger)                                     |   2026-07-17  |                               [↗](https://github.com/homebridge/plugins/issues/1125)                               |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid)                                                                   |               |                                                                                                                    |
 | [homebridge-lanternic](https://www.npmjs.com/package/homebridge-lanternic)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1088)                                |
 | [homebridge-legrand-radiant](https://www.npmjs.com/package/homebridge-legrand-radiant)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/922)                                |
@@ -416,6 +418,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-myleviton](https://www.npmjs.com/package/homebridge-myleviton)                                                                 |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/917)                                |
 | [homebridge-mylink](https://www.npmjs.com/package/homebridge-mylink)                                                                       |               |                                                                                                                    |
 | [homebridge-myplace](https://www.npmjs.com/package/homebridge-myplace)                                                                     |  2024-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/692)                                |
+| [homebridge-myplaceiq](https://www.npmjs.com/package/homebridge-myplaceiq)                                                                 |   2026-07-17  |                               [↗](https://github.com/homebridge/plugins/issues/1121)                               |
 | [homebridge-myq-camera](https://www.npmjs.com/package/homebridge-myq-camera)                                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1116)                                |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge)                                           |               |                                                                                                                    |
 | [homebridge-mystrataheat](https://www.npmjs.com/package/homebridge-mystrataheat)                                                           |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1048)                               |
