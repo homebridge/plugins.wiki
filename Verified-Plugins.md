@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **638** verified plugins.
+There are currently **639** verified plugins.
 
 ## Current Requirements
 
@@ -100,6 +100,7 @@ The Homebridge team has verified these plugins:
 | [@oblongmedulla/homebridge-pawport](https://www.npmjs.com/package/@oblongmedulla/homebridge-pawport)                                       |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1076)                               |
 | [@pietrolubini/homebridge-ecoflow](https://www.npmjs.com/package/@pietrolubini/homebridge-ecoflow)                                         |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/742)                                |
 | [@prasad-edlabadkar/homebridge-wiser](https://www.npmjs.com/package/@prasad-edlabadkar/homebridge-wiser)                                   |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1131)                                |
+| [@prasad.edlabadkar/homebridge-smarteefi](https://www.npmjs.com/package/@prasad.edlabadkar/homebridge-smarteefi)                           |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1132)                                |
 | [@prs.io/homebridge-smartthings-webhook](https://www.npmjs.com/package/@prs.io/homebridge-smartthings-webhook)                             |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/925)                                |
 | [@pst-on-npm/homebridge-enocean](https://www.npmjs.com/package/@pst-on-npm/homebridge-enocean)                                             |  2025-04-19   |                               [↗](https://github.com/homebridge/plugins/issues/820)                                |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |               |                                                                                                                    |
