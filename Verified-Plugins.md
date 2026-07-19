@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **640** verified plugins.
+There are currently **641** verified plugins.
 
 ## Current Requirements
 
@@ -450,6 +450,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-omlet](https://www.npmjs.com/package/homebridge-omlet)                                                                         |  2026-02-18   |                               [↗](https://github.com/homebridge/plugins/issues/951)                                |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   |                               [↗](https://github.com/homebridge/plugins/issues/706)                                |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform)                                                 |               |                                                                                                                    |
+| [homebridge-omnilogic-pool](https://www.npmjs.com/package/homebridge-omnilogic-pool)                                                       |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1040)                                |
 | [homebridge-ondilo-ico](https://www.npmjs.com/package/homebridge-ondilo-ico)                                                               |  2025-09-06   |                               [↗](https://github.com/homebridge/plugins/issues/860)                                |
 | [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame)                                                             |               |                                                                                                                    |
 | [homebridge-openclaw](https://www.npmjs.com/package/homebridge-openclaw)                                                                   |  2026-02-18   |                                 [↗](https://github.com/homebridge/plugins/issues/)                                 |
