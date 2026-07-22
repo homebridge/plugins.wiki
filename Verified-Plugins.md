@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **642** verified plugins.
+There are currently **643** verified plugins.
 
 ## Current Requirements
 
@@ -473,6 +473,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-pentair-cloud](https://www.npmjs.com/package/homebridge-pentair-cloud)                                                         |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1059)                                |
 | [homebridge-pentair-intellicenter-ai](https://www.npmjs.com/package/homebridge-pentair-intellicenter-ai)                                   |  2025-06-29   |                               [↗](https://github.com/homebridge/plugins/issues/838)                                |
 | [homebridge-pentair-screenlogic](https://www.npmjs.com/package/homebridge-pentair-screenlogic)                                             |               |                                                                                                                    |
+| [homebridge-persistent-alarm](https://www.npmjs.com/package/homebridge-persistent-alarm)                                                   |   2026-07-22  |                                [↗](https://github.com/homebridge/plugins/issues/1138)                                |
 | [homebridge-petkit-pet-feeder](https://www.npmjs.com/package/homebridge-petkit-pet-feeder)                                                 |               |                                                                                                                    |
 | [homebridge-petkit-platform](https://www.npmjs.com/package/homebridge-petkit-platform)                                                     |               |                                                                                                                    |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed)                                               |               |                                                                                                                    |
