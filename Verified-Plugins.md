@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **641** verified plugins.
+There are currently **642** verified plugins.
 
 ## Current Requirements
 
@@ -638,6 +638,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-unifi-access](https://www.npmjs.com/package/homebridge-unifi-access)                                                           |               |                                                                                                                    |
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control)                                                 |               |                                                                                                                    |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect)                                                         |               |                                                                                                                    |
+| [homebridge-unifi-protect-alarm-hub](https://www.npmjs.com/package/homebridge-unifi-protect-alarm-hub)                                     |  2026-07-22   |                                [↗](https://github.com/homebridge/plugins/issues/1137)                                |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion)                             |               |                                                                                                                    |
 | [homebridge-unifi-protect-webhook](https://www.npmjs.com/package/homebridge-unifi-protect-webhook)                                         |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/890)                                |
 | [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower)                                                   |               |                                                                                                                    |
