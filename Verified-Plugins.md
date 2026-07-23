@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **643** verified plugins.
+There are currently **644** verified plugins.
 
 ## Current Requirements
 
@@ -159,6 +159,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower)                                                                 |               |                                                                                                                    |
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform)                                               |               |                                                                                                                    |
 | [homebridge-aux-cloud](https://www.npmjs.com/package/homebridge-aux-cloud)                                                                 |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/886)                                |
+| [homebridge-awair-local](https://www.npmjs.com/package/homebridge-awair-local)                                                             |   2026-07-23  |                                [↗](https://github.com/homebridge/plugins/issues/1139)                                |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2)                                                                       |               |                                                                                                                    |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode)                                                                 |               |                                                                                                                    |
 | [homebridge-aws-iot](https://www.npmjs.com/package/homebridge-aws-iot)                                                                     |               |                                                                                                                    |
