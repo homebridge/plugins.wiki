@@ -31,7 +31,8 @@ There are currently **643** verified plugins.
 - **Codebase**
   - The plugin must implement the [Homebridge Plugin Settings GUI](https://developers.homebridge.io/#/config-schema).
   - The plugin must not contain any analytics or calls that enable you to track the user.
-  - If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Home
+  - If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Homebridge storage directory.
+  - The plugin must not throw unhandled exceptions, the plugin must catch and log its own errors.
 
 These verification requirements were last updated on 2026-05-05. Existing verified plugins will have met the requirements at the time of verification and not necessarily the current requirements.
 
