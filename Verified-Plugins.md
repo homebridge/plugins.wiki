@@ -8,8 +8,8 @@
 
 </span>
 
-<!-- (The requirements listed here should be kept in sync with https://github.com/homebridge/plugins)
-[comment]: <> (If you have a suggestion for additional requirements or think a requirement should be removed, please start a discussion there.) -->
+<!-- (This page is the single source of truth for the verification requirements: the plugins repo README, the verification request issue template, and the homebridge-plugin-template README all link here rather than carrying their own copies.)
+[comment]: <> (If you have a suggestion for additional requirements or think a requirement should be removed, please start a discussion on the plugins repo.) -->
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
