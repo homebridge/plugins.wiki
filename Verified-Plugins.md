@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **644** verified plugins.
+There are currently **643** verified plugins.
 
 ## Current Requirements
 
@@ -311,7 +311,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-hikvision-ultimate](https://www.npmjs.com/package/homebridge-hikvision-ultimate)                                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/932)                                |
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo)                                                                           |               |                                                                                                                    |
 | [homebridge-hive-thermostat](https://www.npmjs.com/package/homebridge-hive-thermostat)                                                     |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1090)                                |
-| [homebridge-home-depot-hubspace](https://www.npmjs.com/package/homebridge-home-depot-hubspace)                                             |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/844)                                |
 | [homebridge-homeassistant-garagedoor](https://www.npmjs.com/package/homebridge-homeassistant-garagedoor)                                   |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/989)                                |
 | [homebridge-homeassistant-things](https://www.npmjs.com/package/homebridge-homeassistant-things)                                           |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/992)                                |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect)                                                             |               |                                                                                                                    |
@@ -328,7 +327,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-http-leak-sensor](https://www.npmjs.com/package/homebridge-http-leak-sensor)                                                   |               |                                                                                                                    |
 | [homebridge-http-sensors-switches](https://www.npmjs.com/package/homebridge-http-sensors-switches)                                         |  2024-09-25   |                               [↗](https://github.com/homebridge/plugins/issues/755)                                |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7)                                                   |               |                                                                                                                    |
-| [homebridge-hubspace](https://www.npmjs.com/package/homebridge-hubspace)                                                                   |               |                                                                                                                    |
+| [homebridge-hubspace-platform](https://www.npmjs.com/package/homebridge-hubspace-platform)                                                 |   2026-07-26  |                               [↗](https://github.com/homebridge/plugins/issues/1027)                               |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue)                                                                             |               |                                                                                                                    |
 | [homebridge-hue-daylight-sync](https://www.npmjs.com/package/homebridge-hue-daylight-sync)                                                 |  2024-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/772)                                |
 | [homebridge-hunter-hydrawise](https://www.npmjs.com/package/homebridge-hunter-hydrawise)                                                   |  2024-05-26   |                               [↗](https://github.com/homebridge/plugins/issues/727)                                |
