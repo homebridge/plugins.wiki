@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **645** verified plugins.
+There are currently **647** verified plugins.
 
 ## Current Requirements
 
@@ -336,6 +336,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink)                                                   |               |                                                                                                                    |
 | [homebridge-hyundai-ht](https://www.npmjs.com/package/homebridge-hyundai-ht)                                                               |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/830)                                |
 | [homebridge-iaqualink](https://www.npmjs.com/package/homebridge-iaqualink)                                                                 |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1003)                               |
+| [homebridge-iaqualink-matter](https://www.npmjs.com/package/homebridge-iaqualink-matter)                                                   |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1155)                               |
 | [homebridge-icloud-smtp](https://www.npmjs.com/package/homebridge-icloud-smtp)                                                             |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1051)                                |
 | [homebridge-ies-heatpump](https://www.npmjs.com/package/homebridge-ies-heatpump)                                                           |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/898)                                |
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2)                                                         |               |                                                                                                                    |
@@ -613,6 +614,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht)                                       |               |                                                                                                                    |
 | [homebridge-tempo](https://www.npmjs.com/package/homebridge-tempo)                                                                         |  2024-12-30   |                               [↗](https://github.com/homebridge/plugins/issues/787)                                |
 | [homebridge-tempstick](https://www.npmjs.com/package/homebridge-tempstick)                                                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/751)                                |
+| [homebridge-tempurpedic](https://www.npmjs.com/package/homebridge-tempurpedic)                                                             |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1156)                               |
 | [homebridge-tesmart](https://www.npmjs.com/package/homebridge-tesmart)                                                                     |  2025-10-20   |                               [↗](https://github.com/homebridge/plugins/issues/880)                                |
 | [homebridge-tessie](https://www.npmjs.com/package/homebridge-tessie)                                                                       |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/833)                                |
 | [homebridge-tesvor-matter](https://www.npmjs.com/package/homebridge-tesvor-matter)                                                         |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1081)                                |
