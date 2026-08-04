@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **643** verified plugins.
+There are currently **644** verified plugins.
 
 ## Current Requirements
 
@@ -578,6 +578,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos)                                                                         |               |                                                                                                                    |
 | [homebridge-sonos-alert](https://www.npmjs.com/package/homebridge-sonos-alert)                                                             |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/919)                                |
 | [homebridge-sonos-control](https://www.npmjs.com/package/homebridge-sonos-control)                                                         |  2025-09-01   |                               [↗](https://github.com/homebridge/plugins/issues/826)                                |
+| [homebridge-sonos-control-pro](https://www.npmjs.com/package/homebridge-sonos-control-pro)                                                 |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1153)                               |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom)                                                     |               |                                                                                                                    |
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track)                                             |               |                                                                                                                    |
 | [homebridge-sony-adcp](https://www.npmjs.com/package/homebridge-sony-adcp)                                                                 |  2026-07-12   |                               [↗](https://github.com/homebridge/plugins/issues/1111)                               |
