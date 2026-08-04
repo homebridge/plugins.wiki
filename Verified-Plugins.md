@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **644** verified plugins.
+There are currently **645** verified plugins.
 
 ## Current Requirements
 
@@ -404,6 +404,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway)                                                         |               |                                                                                                                    |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform)                                             |               |                                                                                                                    |
 | [homebridge-miot](https://www.npmjs.com/package/homebridge-miot)                                                                           |               |                                                                                                                    |
+| [homebridge-mitsubishi-heatpump](https://www.npmjs.com/package/homebridge-mitsubishi-heatpump)                                             |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1151)                               |
 | [homebridge-mitsubishi-wfrac](https://www.npmjs.com/package/homebridge-mitsubishi-wfrac)                                                   |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/828)                                |
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink)                                                               |               |                                                                                                                    |
 | [homebridge-modern-forms-fans-v2](https://www.npmjs.com/package/homebridge-modern-forms-fans-v2)                                           |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1055)                                |
