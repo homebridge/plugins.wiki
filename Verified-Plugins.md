@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **648** verified plugins.
+There are currently **649** verified plugins.
 
 ## Current Requirements
 
@@ -552,6 +552,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sensorpush](https://www.npmjs.com/package/homebridge-sensorpush)                                                               |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/896)                                |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly)                                                                       |               |                                                                                                                    |
 | [homebridge-shelly-3em](https://www.npmjs.com/package/homebridge-shelly-3em)                                                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/930)                                |
+| [homebridge-shelly-matter](https://www.npmjs.com/package/homebridge-shelly-matter)                                                         |  2026-08-08   |                               [↗](https://github.com/homebridge/plugins/issues/1163)                               |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                                                                                    |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   |                               [↗](https://github.com/homebridge/plugins/issues/723)                                |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x)                                                                         |               |                                                                                                                    |
