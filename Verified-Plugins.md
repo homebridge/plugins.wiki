@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **649** verified plugins.
+There are currently **650** verified plugins.
 
 ## Current Requirements
 
@@ -451,6 +451,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio)                                                                       |               |                                                                                                                    |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo)                                                                           |               |                                                                                                                    |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion)                                                   |               |                                                                                                                    |
+| [homebridge-octopus-energy-live](https://www.npmjs.com/package/homebridge-octopus-energy-live)                                             |  2026-08-09   |                               [↗](https://github.com/homebridge/plugins/issues/1164)                               |
 | [homebridge-omlet](https://www.npmjs.com/package/homebridge-omlet)                                                                         |  2026-02-18   |                               [↗](https://github.com/homebridge/plugins/issues/951)                                |
 | [homebridge-omnik](https://www.npmjs.com/package/homebridge-omnik)                                                                         |  2024-03-25   |                               [↗](https://github.com/homebridge/plugins/issues/706)                                |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform)                                                 |               |                                                                                                                    |
