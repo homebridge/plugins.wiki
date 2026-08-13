@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **651** verified plugins.
+There are currently **653** verified plugins.
 
 ## Current Requirements
 
@@ -138,6 +138,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-airmega-iocare](https://www.npmjs.com/package/homebridge-airmega-iocare)                                                       |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1100)                                |
 | [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected)                                 |               |                                                                                                                    |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings)                                                                 |               |                                                                                                                    |
+| [homebridge-airtouch2plus](https://www.npmjs.com/package/homebridge-airtouch2plus)                                                         |  2026-08-13   |                               [↗](https://github.com/homebridge/plugins/issues/1168)                               |
 | [homebridge-airtouch5-platform](https://www.npmjs.com/package/homebridge-airtouch5-platform)                                               |  2023-10-01   |                               [↗](https://github.com/homebridge/plugins/issues/580)                                |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud)                                                         |               |                                                                                                                    |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa)                                                                         |               |                                                                                                                    |
@@ -341,6 +342,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-icloud-smtp](https://www.npmjs.com/package/homebridge-icloud-smtp)                                                             |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1051)                                |
 | [homebridge-ies-heatpump](https://www.npmjs.com/package/homebridge-ies-heatpump)                                                           |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/898)                                |
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2)                                                         |               |                                                                                                                    |
+| [homebridge-insnrg-pool](https://www.npmjs.com/package/homebridge-insnrg-pool)                                                             |  2026-08-13   |                               [↗](https://github.com/homebridge/plugins/issues/1170)                               |
 | [homebridge-intelliclima](https://www.npmjs.com/package/homebridge-intelliclima)                                                           |  2023-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/663)                                |
 | [homebridge-inteo-somfy-blinds](https://www.npmjs.com/package/homebridge-inteo-somfy-blinds)                                               |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/904)                                |
 | [homebridge-intercom](https://www.npmjs.com/package/homebridge-intercom)                                                                   |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/733)                                |
