@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **653** verified plugins.
+There are currently **655** verified plugins.
 
 ## Current Requirements
 
@@ -308,6 +308,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh)                                                                             |               |                                                                                                                    |
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform)                                       |               |                                                                                                                    |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony)                                                                     |               |                                                                                                                    |
+| [homebridge-harvia-sauna](https://www.npmjs.com/package/homebridge-harvia-sauna)                                                           |               |                                                                                                                    |
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest)                                                     |               |                                                                                                                    |
 | [homebridge-heurespleines-heurescreuses](https://www.npmjs.com/package/homebridge-heurespleines-heurescreuses)                             |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/888)                                |
 | [homebridge-hikconnect](https://www.npmjs.com/package/homebridge-hikconnect)                                                               |               |                                                                                                                    |
@@ -517,6 +518,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-purpleair](https://www.npmjs.com/package/homebridge-purpleair)                                                                 |  2023-09-03   |                               [↗](https://github.com/homebridge/plugins/issues/564)                                |
 | [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor)                                                   |               |                                                                                                                    |
 | [homebridge-pushover-notification](https://www.npmjs.com/package/homebridge-pushover-notification)                                         |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/895)                                |
+| [homebridge-qbittorrent-plugin](https://www.npmjs.com/package/homebridge-qbittorrent-plugin)                                               |               |                                                                                                                    |
 | [homebridge-qolsys](https://www.npmjs.com/package/homebridge-qolsys)                                                                       |               |                                                                                                                    |
 | [homebridge-ra2-select](https://www.npmjs.com/package/homebridge-ra2-select)                                                               |  2024-03-16   |                               [↗](https://github.com/homebridge/plugins/issues/689)                                |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation)                                                 |               |                                                                                                                    |
