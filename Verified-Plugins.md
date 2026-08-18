@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **655** verified plugins.
+There are currently **656** verified plugins.
 
 ## Current Requirements
 
@@ -568,6 +568,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sleepme](https://www.npmjs.com/package/homebridge-sleepme)                                                                     |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/788)                                |
 | [homebridge-sleepme-dockpro](https://www.npmjs.com/package/homebridge-sleepme-dockpro)                                                     |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/812)                                |
 | [homebridge-sleeptracker-bed](https://www.npmjs.com/package/homebridge-sleeptracker-bed)                                                   |  2026-02-10   |                               [↗](https://github.com/homebridge/plugins/issues/937)                                |
+| [homebridge-sleepys-elite](https://www.npmjs.com/package/homebridge-sleepys-elite)                                                         |  2026-08-16   |                               [↗](https://github.com/homebridge/plugins/issues/1173)                               |
 | [homebridge-sma-home-manager](https://www.npmjs.com/package/homebridge-sma-home-manager)                                                   |  2023-10-12   |                               [↗](https://github.com/homebridge/plugins/issues/527)                                |
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation)                                                   |               |                                                                                                                    |
 | [homebridge-smart-occupancy](https://www.npmjs.com/package/homebridge-smart-occupancy)                                                     |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/855)                                |
