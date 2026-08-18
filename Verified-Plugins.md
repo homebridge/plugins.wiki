@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **656** verified plugins.
+There are currently **657** verified plugins.
 
 ## Current Requirements
 
@@ -179,6 +179,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd)                                                               |               |                                                                                                                    |
 | [homebridge-blink-for-home-new](https://www.npmjs.com/package/homebridge-blink-for-home-new)                                               |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/861)                                |
 | [homebridge-blueair-purifier](https://www.npmjs.com/package/homebridge-blueair-purifier)                                                   |  2024-05-26   |                               [↗](https://github.com/homebridge/plugins/issues/728)                                |
+| [homebridge-bluos](https://www.npmjs.com/package/homebridge-bluos)                                                                         |  2026-08-18   |                               [↗](https://github.com/homebridge/plugins/issues/1174)                               |
 | [homebridge-bocco-notification](https://www.npmjs.com/package/homebridge-bocco-notification)                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1077)                                |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold)                                                                           |               |                                                                                                                    |
 | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble)                                                                   |               |                                                                                                                    |
