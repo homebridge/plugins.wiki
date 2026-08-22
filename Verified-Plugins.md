@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **657** verified plugins.
+There are currently **659** verified plugins.
 
 ## Current Requirements
 
@@ -349,6 +349,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-inteo-somfy-blinds](https://www.npmjs.com/package/homebridge-inteo-somfy-blinds)                                               |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/904)                                |
 | [homebridge-intercom](https://www.npmjs.com/package/homebridge-intercom)                                                                   |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/733)                                |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat)                                     |               |                                                                                                                    |
+| [homebridge-intesis-accloud](https://www.npmjs.com/package/homebridge-intesis-accloud)                                                     |  2026-08-22   |                               [↗](https://github.com/homebridge/plugins/issues/1175)                               |
 | [homebridge-iotas-v2](https://www.npmjs.com/package/homebridge-iotas-v2)                                                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/998)                                |
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/738)                                |
 | [homebridge-itho-daalderop-hue](https://www.npmjs.com/package/homebridge-itho-daalderop-hue)                                               |   2026-07-26  |                               [↗](https://github.com/homebridge/plugins/issues/1087)                               |
@@ -527,6 +528,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2)                                                                   |               |                                                                                                                    |
 | [homebridge-rainsoft-remind](https://www.npmjs.com/package/homebridge-rainsoft-remind)                                                     |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/901)                                |
 | [homebridge-ratgdo](https://www.npmjs.com/package/homebridge-ratgdo)                                                                       |               |                                                                                                                    |
+| [homebridge-read-your-meter-pro](https://www.npmjs.com/package/homebridge-read-your-meter-pro)                                             |  2026-08-22   |                               [↗](https://github.com/homebridge/plugins/issues/1176)                               |
 | [homebridge-red-alert-via-kumta](https://www.npmjs.com/package/homebridge-red-alert-via-kumta)                                             |  2023-10-16   |                               [↗](https://github.com/homebridge/plugins/issues/577)                                |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio)                                                                   |               |                                                                                                                    |
 | [homebridge-renson-healthbox3](https://www.npmjs.com/package/homebridge-renson-healthbox3)                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1106)                                |
