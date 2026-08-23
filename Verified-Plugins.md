@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **659** verified plugins.
+There are currently **660** verified plugins.
 
 ## Current Requirements
 
@@ -419,6 +419,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo)                                                                         |               |                                                                                                                    |
 | [homebridge-moonraker](https://www.npmjs.com/package/homebridge-moonraker)                                                                 |  2024-04-13   |                               [↗](https://github.com/homebridge/plugins/issues/719)                                |
 | [homebridge-moonside](https://www.npmjs.com/package/homebridge-moonside)                                                                   |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/915)                                |
+| [homebridge-mova](https://www.npmjs.com/package/homebridge-mova)                                                                           |  2026-08-23   |                               [↗](https://github.com/homebridge/plugins/issues/1177)                               |
 | [homebridge-mqtt-ceiling-fan-remote](https://www.npmjs.com/package/homebridge-mqtt-ceiling-fan-remote)                                     |  2024-04-01   |                               [↗](https://github.com/homebridge/plugins/issues/707)                                |
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota)                                                           |               |                                                                                                                    |
 | [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor)                                                     |  2023-09-11   |                               [↗](https://github.com/homebridge/plugins/issues/573)                                |
