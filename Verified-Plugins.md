@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **660** verified plugins.
+There are currently **661** verified plugins.
 
 ## Current Requirements
 
@@ -304,6 +304,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip)                                               |               |                                                                                                                    |
 | [homebridge-gree-ac](https://www.npmjs.com/package/homebridge-gree-ac)                                                                     |  2023-09-30   |                               [↗](https://github.com/homebridge/plugins/issues/575)                                |
 | [homebridge-green-mountain-grills](https://www.npmjs.com/package/homebridge-green-mountain-grills)                                         |               |                                                                                                                    |
+| [homebridge-grizzl-e](https://www.npmjs.com/package/homebridge-grizzl-e)                                                                   |   2026-08-25  | [↗](https://github.com/homebridge/plugins/issues/1180)                                                             |
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense)                                                             |               |                                                                                                                    |
 | [homebridge-grumptech-timetriggers](https://www.npmjs.com/package/homebridge-grumptech-timetriggers)                                       |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/791)                                |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh)                                                                             |               |                                                                                                                    |
