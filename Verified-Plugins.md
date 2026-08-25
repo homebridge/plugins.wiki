@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **661** verified plugins.
+There are currently **663** verified plugins.
 
 ## Current Requirements
 
@@ -445,6 +445,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest)                                                                           |               |                                                                                                                    |
 | [homebridge-nest-accfactory](https://www.npmjs.com/package/homebridge-nest-accfactory)                                                     |  2025-07-11   |                               [↗](https://github.com/homebridge/plugins/issues/808)                                |
 | [homebridge-netatmo-home-control](https://www.npmjs.com/package/homebridge-netatmo-home-control)                                           |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1107)                               |
+| [homebridge-netro](https://www.npmjs.com/package/homebridge-netro)                                                                         |   2026-08-25  | [↗](https://github.com/homebridge/plugins/issues/1178)                                                             |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence)                                                   |               |                                                                                                                    |
 | [homebridge-nextdns](https://www.npmjs.com/package/homebridge-nextdns)                                                                     |  2025-09-16   |                               [↗](https://github.com/homebridge/plugins/issues/871)                                |
 | [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat)                                           |  2023-11-11   |                               [↗](https://github.com/homebridge/plugins/issues/581)                                |
@@ -583,6 +584,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-smartthings-oauth](https://www.npmjs.com/package/homebridge-smartthings-oauth)                                                 |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/825)                                |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion)                                                             |               |                                                                                                                    |
 | [homebridge-snowsense](https://www.npmjs.com/package/homebridge-snowsense)                                                                 |               |                                                                                                                    |
+| [homebridge-solaredge-modbus-tcp](https://www.npmjs.com/package/homebridge-solaredge-modbus-tcp)                                           |   2026-08-25  | [↗](https://github.com/homebridge/plugins/issues/1179)                                                             |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api)                                                       |               |                                                                                                                    |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery)                                                     |               |                                                                                                                    |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired)                                                       |               |                                                                                                                    |
