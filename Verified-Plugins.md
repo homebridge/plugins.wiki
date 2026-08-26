@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **663** verified plugins.
+There are currently **662** verified plugins.
 
 ## Current Requirements
 
@@ -513,7 +513,6 @@ The Homebridge team has verified these plugins:
 | [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan)                                                       |               |                                                                                                                    |
 | [homebridge-powershades](https://www.npmjs.com/package/homebridge-powershades)                                                             |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/902)                                |
 | [homebridge-prayer-times](https://www.npmjs.com/package/homebridge-prayer-times)                                                           |  2026-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/973)                                |
-| [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph)                                     |               |                                                                                                                    |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack)                                         |               |                                                                                                                    |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer)                                                                     |               |                                                                                                                    |
 | [homebridge-programmable-http-switch](https://www.npmjs.com/package/homebridge-programmable-http-switch)                                   |               |                                                                                                                    |
