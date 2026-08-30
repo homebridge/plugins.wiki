@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **662** verified plugins.
+There are currently **663** verified plugins.
 
 ## Current Requirements
 
@@ -674,6 +674,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-virtual-accessories](https://www.npmjs.com/package/homebridge-virtual-accessories)                                             |  2024-12-22   |                               [↗](https://github.com/homebridge/plugins/issues/782)                                |
 | [homebridge-voltie-charger](https://www.npmjs.com/package/homebridge-voltie-charger)                                                       |   2026-08-10  |                               [↗](https://github.com/homebridge/plugins/issues/1166)                               |
 | [homebridge-volvo-xc90](https://www.npmjs.com/package/homebridge-volvo-xc90)                                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1074)                                |
+| [homebridge-warmup4ie-v2](https://www.npmjs.com/package/homebridge-warmup4ie-v2)                                                           |   2026-08-30  |                               [↗](https://github.com/homebridge/plugins/issues/1195)                               |
 | [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow)                                               |               |                                                                                                                    |
 | [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox)                                                                     |               |                                                                                                                    |
 | [homebridge-wattbox-ip](https://www.npmjs.com/package/homebridge-wattbox-ip)                                                               |               |                                                                                                                    |
