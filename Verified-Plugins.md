@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **663** verified plugins.
+There are currently **666** verified plugins.
 
 ## Current Requirements
 
@@ -100,6 +100,7 @@ The Homebridge team has verified these plugins:
 | [@ncovercash/homebridge-wled-presets](https://www.npmjs.com/package/@ncovercash/homebridge-wled-presets)                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1007)                               |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                                                                                    |
 | [@oblongmedulla/homebridge-pawport](https://www.npmjs.com/package/@oblongmedulla/homebridge-pawport)                                       |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1076)                               |
+| [@omarshahine/homebridge-eight-sleep](https://www.npmjs.com/package/@omarshahine/homebridge-eight-sleep)                                   |   2026-09-02  |                               [↗](https://github.com/homebridge/plugins/issues/1202)                               |
 | [@pietrolubini/homebridge-ecoflow](https://www.npmjs.com/package/@pietrolubini/homebridge-ecoflow)                                         |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/742)                                |
 | [@prasad-edlabadkar/homebridge-wiser](https://www.npmjs.com/package/@prasad-edlabadkar/homebridge-wiser)                                   |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1131)                                |
 | [@prasad.edlabadkar/homebridge-smarteefi](https://www.npmjs.com/package/@prasad.edlabadkar/homebridge-smarteefi)                           |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1132)                                |
@@ -229,6 +230,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac)                                                     |               |                                                                                                                    |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud)                                 |               |                                                                                                                    |
 | [homebridge-davis-2](https://www.npmjs.com/package/homebridge-davis-2)                                                                     |   2026-07-26  |                               [↗](https://github.com/homebridge/plugins/issues/1078)                               |
+| [homebridge-decaid](https://www.npmjs.com/package/homebridge-decaid)                                                                       |   2026-09-02  |                               [↗](https://github.com/homebridge/plugins/issues/1203)                               |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz)                                                                       |               |                                                                                                                    |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs)                                                         |               |                                                                                                                    |
 | [homebridge-delay-countdown-switch](https://www.npmjs.com/package/homebridge-delay-countdown-switch)                                       |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/817)                                |
@@ -287,6 +289,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-foscam-controls](https://www.npmjs.com/package/homebridge-foscam-controls)                                                     |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1013)                               |
 | [homebridge-fp2](https://www.npmjs.com/package/homebridge-fp2)                                                                             |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1122)                               |
 | [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api)                                           |               |                                                                                                                    |
+| [homebridge-freebox-player-delta-hb2](https://www.npmjs.com/package/homebridge-freebox-player-delta-hb2)                                   |   2026-09-02  |                               [↗](https://github.com/homebridge/plugins/issues/1199)                               |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform)                                                       |               |                                                                                                                    |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion)                                                               |               |                                                                                                                    |
 | [homebridge-fujitsu-airstage](https://www.npmjs.com/package/homebridge-fujitsu-airstage)                                                   |  2024-07-14   |                               [↗](https://github.com/homebridge/plugins/issues/732)                                |
