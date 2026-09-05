@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **666** verified plugins.
+There are currently **667** verified plugins.
 
 ## Current Requirements
 
@@ -398,6 +398,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-loxone-proxy](https://www.npmjs.com/package/homebridge-loxone-proxy)                                                           |               |                                                                                                                    |
 | [homebridge-luftdaten](https://www.npmjs.com/package/homebridge-luftdaten)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1099)                                |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2)                                                               |               |                                                                                                                    |
+| [homebridge-m2m](https://www.npmjs.com/package/homebridge-m2m)                                                                             |   2026-09-05  |                               [↗](https://github.com/homebridge/plugins/issues/1211)                               |
 | [homebridge-magic-home-pro](https://www.npmjs.com/package/homebridge-magic-home-pro)                                                       |   2026-08-27  |                               [↗](https://github.com/homebridge/plugins/issues/1192)                               |
 | [homebridge-magic-occupancy](https://www.npmjs.com/package/homebridge-magic-occupancy)                                                     |               |                                                                                                                    |
 | [homebridge-melcloud-control](https://www.npmjs.com/package/homebridge-melcloud-control)                                                   |               |                                                                                                                    |
