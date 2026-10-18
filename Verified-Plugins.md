@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **692** verified plugins.
+There are currently **694** verified plugins.
 
 ## Current Requirements
 
@@ -58,6 +58,7 @@ The Homebridge team has verified these plugins:
 | [@dppeak/homebridge-sleepiq](https://www.npmjs.com/package/@dppeak/homebridge-sleepiq)                                                     |  2026-03-24   |                               [↗](https://github.com/homebridge/plugins/issues/976)                                |
 | [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings)                                               |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/806)                                |
 | [@elshaer/homebridge-hdl-buspro-enhanced](https://www.npmjs.com/package/@elshaer/homebridge-hdl-buspro-enhanced)                           |  2025-03-24   |                               [↗](https://github.com/homebridge/plugins/issues/809)                                |
+| [@flipped-energy/homebridge-flipped-energy](https://www.npmjs.com/package/@flipped-energy/homebridge-flipped-energy)                       |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1252)                               |
 | [@george.talusan/homebridge-eufy-robovac](https://www.npmjs.com/package/@george.talusan/homebridge-eufy-robovac)                           |  2025-10-20   |                               [↗](https://github.com/homebridge/plugins/issues/879)                                |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser)                             |               |                                                                                                                    |
 | [@hernas/homebridge-panasonic-heat-pump](https://www.npmjs.com/package/@hernas/homebridge-panasonic-heat-pump)                             |               |                                                                                                                    |
@@ -389,6 +390,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-lametric-time-messenger](https://www.npmjs.com/package/homebridge-lametric-time-messenger)                                     |   2026-07-17  |                               [↗](https://github.com/homebridge/plugins/issues/1125)                               |
 | [homebridge-landroid-v2](https://www.npmjs.com/package/homebridge-landroid-v2)                                                             |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1148)                               |
 | [homebridge-lanternic](https://www.npmjs.com/package/homebridge-lanternic)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1088)                                |
+| [homebridge-laskomex-doorbell](https://www.npmjs.com/package/homebridge-laskomex-doorbell)                                                 |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1243)                               |
 | [homebridge-legrand-radiant](https://www.npmjs.com/package/homebridge-legrand-radiant)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/922)                                |
 | [homebridge-lennox](https://www.npmjs.com/package/homebridge-lennox)                                                                       |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/910)                                |
 | [homebridge-lennox-icomfort-cloud](https://www.npmjs.com/package/homebridge-lennox-icomfort-cloud)                                         |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/931)                                |
