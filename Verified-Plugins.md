@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **702** verified plugins.
+There are currently **703** verified plugins.
 
 ## Current Requirements
 
@@ -513,6 +513,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-panasonic-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-ac-platform)                                         |               |                                                                                                                    |
 | [homebridge-panasonic-miraie-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-miraie-ac-platform)                           |               |                                                                                                                    |
 | [homebridge-panasonic-smart-app](https://www.npmjs.com/package/homebridge-panasonic-smart-app)                                             |  2026-07-19   |                                [↗](https://github.com/homebridge/plugins/issues/1130)                                |
+| [homebridge-pax-calima](https://www.npmjs.com/package/homebridge-pax-calima)                                                               |   2026-10-28  |                               [↗](https://github.com/homebridge/plugins/issues/1302)                               |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume)                                                                 |               |                                                                                                                    |
 | [homebridge-peloton](https://www.npmjs.com/package/homebridge-peloton)                                                                     |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1239)                               |
 | [homebridge-pentair-cloud](https://www.npmjs.com/package/homebridge-pentair-cloud)                                                         |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1059)                                |
