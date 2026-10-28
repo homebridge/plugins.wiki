@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **701** verified plugins.
+There are currently **702** verified plugins.
 
 ## Current Requirements
 
@@ -644,6 +644,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-ssh-platform](https://www.npmjs.com/package/homebridge-ssh-platform)                                                           |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1019)                               |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit)                                                                   |               |                                                                                                                    |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus)                                                       |               |                                                                                                                    |
+| [homebridge-stagg-ekg-pro](https://www.npmjs.com/package/homebridge-stagg-ekg-pro)                                                         |   2026-10-28  |                               [↗](https://github.com/homebridge/plugins/issues/1307)                               |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector)                                                       |               |                                                                                                                    |
 | [homebridge-sternet-smart-lan](https://www.npmjs.com/package/homebridge-sternet-smart-lan)                                                 |  2024-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/778)                                |
 | [homebridge-stormaudio-isp](https://www.npmjs.com/package/homebridge-stormaudio-isp)                                                       |  2026-03-30   |                               [↗](https://github.com/homebridge/plugins/issues/983)                                |
