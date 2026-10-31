@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **703** verified plugins.
+There are currently **706** verified plugins.
 
 ## Current Requirements
 
@@ -180,6 +180,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control)                                                             |               |                                                                                                                    |
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay)                                                                     |               |                                                                                                                    |
 | [homebridge-bewave-mqtt](https://www.npmjs.com/package/homebridge-bewave-mqtt)                                                             |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1277)                               |
+| [homebridge-bgh-smartcontrol](https://www.npmjs.com/package/homebridge-bgh-smartcontrol)                                                   |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1282)                               |
 | [homebridge-bigassfans-2](https://www.npmjs.com/package/homebridge-bigassfans-2)                                                           |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1000)                               |
 | [homebridge-biocat](https://www.npmjs.com/package/homebridge-biocat)                                                                       |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1084)                                |
 | [homebridge-blaq](https://www.npmjs.com/package/homebridge-blaq)                                                                           |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/740)                                |
@@ -212,6 +213,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-centri-mypropane](https://www.npmjs.com/package/homebridge-centri-mypropane)                                                   |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1036)                               |
 | [homebridge-centsys](https://www.npmjs.com/package/homebridge-centsys)                                                                     |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1224)                               |
 | [homebridge-cgd-garage-door](https://www.npmjs.com/package/homebridge-cgd-garage-door)                                                     |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/745)                                |
+| [homebridge-chargecore](https://www.npmjs.com/package/homebridge-chargecore)                                                               |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1311)                               |
 | [homebridge-clearlight-sauna](https://www.npmjs.com/package/homebridge-clearlight-sauna)                                                   |  2026-05-06   |                               [↗](https://github.com/homebridge/plugins/issues/981)                                |
 | [homebridge-comed-hourlypricing](https://www.npmjs.com/package/homebridge-comed-hourlypricing)                                             |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/761)                                |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform)                                                   |               |                                                                                                                    |
@@ -308,6 +310,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api)                                           |               |                                                                                                                    |
 | [homebridge-freebox-player-delta-hb2](https://www.npmjs.com/package/homebridge-freebox-player-delta-hb2)                                   |   2026-09-02  |                               [↗](https://github.com/homebridge/plugins/issues/1199)                               |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform)                                                       |               |                                                                                                                    |
+| [homebridge-fronius-ohmpilot](https://www.npmjs.com/package/homebridge-fronius-ohmpilot)                                                   |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1312)                               |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion)                                                               |               |                                                                                                                    |
 | [homebridge-fujitsu-airstage](https://www.npmjs.com/package/homebridge-fujitsu-airstage)                                                   |  2024-07-14   |                               [↗](https://github.com/homebridge/plugins/issues/732)                                |
 | [homebridge-futurehome](https://www.npmjs.com/package/homebridge-futurehome)                                                               |  2024-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/680)                                |
