@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **706** verified plugins.
+There are currently **707** verified plugins.
 
 ## Current Requirements
 
@@ -114,6 +114,7 @@ The Homebridge team has verified these plugins:
 | [@qandnotu/homebridge-molekule](https://www.npmjs.com/package/@qandnotu/homebridge-molekule)                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1102)                                |
 | [@qandnotu/homebridge-pura](https://www.npmjs.com/package/@qandnotu/homebridge-pura)                                                       |  2026-02-12   |                               [↗](https://github.com/homebridge/plugins/issues/941)                                |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom)                                                     |               |                                                                                                                    |
+| [@rygine/homebridge-omnilogic-local](https://www.npmjs.com/package/@rygine/homebridge-omnilogic-local)                                     |   2026-11-01  |                               [↗](https://github.com/homebridge/plugins/issues/1248)                               |
 | [@smarterhomeapp/homebridge-vantage](https://www.npmjs.com/package/@smarterhomeapp/homebridge-vantage)                                     |  2026-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/940)                                |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser)                               |               |                                                                                                                    |
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot)                                           |               |                                                                                                                    |
