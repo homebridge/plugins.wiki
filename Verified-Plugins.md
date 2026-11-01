@@ -18,7 +18,7 @@ There are currently **706** verified plugins.
 ## Current Requirements
 
 - **General**
-  - The plugin must be of type [dynamic platform](https://developers.homebridge.io/#/#dynamic-platform-template).
+  - The plugin must be of type [dynamic platform](https://developers.homebridge.io/#/api/platform-plugins).
   - The plugin must not offer the same nor less functionality than that of any existing **verified** plugin.
 - **Repo**
   - The plugin must be published to NPM and the source code available on a GitHub repository, with issues enabled.
@@ -89,6 +89,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-tado](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tado)                                   |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-tuya](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya)                                   |  2025-09-27   |                               [↗](https://github.com/homebridge/plugins/issues/875)                                |
+| [@homebridge-plugins/homebridge-tuya-web](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya-web)                           |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-unifi-smartpower](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-smartpower)           |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-updater](https://www.npmjs.com/package/@homebridge-plugins/homebridge-updater)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                             |               |                                                                                                                    |
@@ -100,7 +101,6 @@ The Homebridge team has verified these plugins:
 | [@jerome71/homebridge-heatzy-platform](https://www.npmjs.com/package/@jerome71/homebridge-heatzy-platform)                                 |   2026-10-24  |                               [↗](https://github.com/homebridge/plugins/issues/1281)                               |
 | [@mdjhnson/homebridge-yoto](https://www.npmjs.com/package/@mdjhnson/homebridge-yoto)                                                       |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1237)                               |
 | [@mikezucker/homebridge-kohler-generator](https://www.npmjs.com/package/@mikezucker/homebridge-kohler-generator)                           |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/963)                                |
-| [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                                                 |               |                                                                                                                    |
 | [@ncovercash/homebridge-wled-presets](https://www.npmjs.com/package/@ncovercash/homebridge-wled-presets)                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1007)                               |
 | [@o-lukas/homebridge-smartthings-tv](https://www.npmjs.com/package/@o-lukas/homebridge-smartthings-tv)                                     |               |                                                                                                                    |
 | [@oblongmedulla/homebridge-pawport](https://www.npmjs.com/package/@oblongmedulla/homebridge-pawport)                                       |   2026-07-15  |                               [↗](https://github.com/homebridge/plugins/issues/1076)                               |
