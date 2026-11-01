@@ -6,14 +6,14 @@ Despite these efforts, there have been instances where plugin maintainers became
 
 ## Scoped Plugins
 
-To improve plugin management and streamline the user experience, the Homebridge team is introducing scoped plugins with the NPM organization `@homebridge-plugins/`. For example, the plugin `homebridge-govee` will now be re-published as `@homebridge-plugins/homebridge-govee`.
+To improve plugin management and streamline the user experience, the Homebridge team introduced scoped plugins with the NPM organization `@homebridge-plugins/`. For example, the plugin `homebridge-govee` was re-published as `@homebridge-plugins/homebridge-govee`.
 
 > [!NOTE]
 > Homebridge refers to any plugin with an NPM `@homebridge-plugins/` prefix as a scoped plugin.
 
 Only a member of the Homebridge collaborators team can initially publish a plugin with the `@homebridge-plugins/` prefix.
 
-These scoped plugins will be managed within GitHub repositories under the Homebridge Plugins organization and the `@homebridge-plugins` npm organization. The original maintainer of the plugin will continue to oversee and manage the new scoped version, ensuring continuity and familiarity for users. Additionally, the Homebridge team will have access to the repositories, allowing them to transfer maintenance if the original maintainer becomes unavailable. This approach reduces confusion and ensures plugins remain reliable and well-maintained in the long term.
+These scoped plugins are managed within GitHub repositories under the Homebridge Plugins organization and the `@homebridge-plugins` npm organization. The original maintainer of the plugin continues to oversee and manage the new scoped version, ensuring continuity and familiarity for users. Additionally, the Homebridge team has access to the repositories, allowing them to transfer maintenance if the original maintainer becomes unavailable. This approach reduces confusion and ensures plugins remain reliable and well-maintained in the long term.
 
 All scoped plugins also pass the criteria for the Homebridge Verified scheme.
 
@@ -59,6 +59,7 @@ By adopting scoped plugins and enhancing plugin management, Homebridge aims to c
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-smarthq.png" width="50">             |                                                                                                                    | [@homebridge-plugins/homebridge-smarthq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-smarthq)                       |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-tado.png" width="50">                | [homebridge-tado-platform](https://www.npmjs.com/package/homebridge-tado-platform)                                 | [@homebridge-plugins/homebridge-tado](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tado)                             |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-tuya.png" width="50">                | [@tassy-h/homebridge-tuya-platform](https://www.npmjs.com/package/@tassy-h/homebridge-tuya-platform)               | [@homebridge-plugins/homebridge-tuya](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya)                             |
+| <img src="https://raw.githubusercontent.com/homebridge/homebridge-config-ui-x/refs/heads/latest/ui/src/assets/hb-icon.png" width="50"> | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web)                         | [@homebridge-plugins/homebridge-tuya-web](https://www.npmjs.com/package/@homebridge-plugins/homebridge-tuya-web)                     |
 | <img src="https://raw.githubusercontent.com/homebridge/homebridge-config-ui-x/refs/heads/latest/ui/src/assets/hb-icon.png" width="50"> | [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower)                           | [@homebridge-plugins/homebridge-unifi-smartpower](https://www.npmjs.com/package/@homebridge-plugins/homebridge-unifi-smartpower)     |
 | <img src="https://raw.githubusercontent.com/homebridge/homebridge-config-ui-x/refs/heads/latest/ui/src/assets/hb-icon.png" width="50"> | [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox)                                             | [@homebridge-plugins/homebridge-wattbox](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wattbox)                       |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-wemo.png" width="50">                | [homebridge-wemo](https://www.npmjs.com/package/homebridge-wemo)                                                   | [@homebridge-plugins/homebridge-wemo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-wemo)                             |
