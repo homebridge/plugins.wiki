@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **718** verified plugins.
+There are currently **719** verified plugins.
 
 ## Current Requirements
 
@@ -315,6 +315,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-fp2](https://www.npmjs.com/package/homebridge-fp2)                                                                             |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1122)                               |
 | [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api)                                           |               |                                                                                                                    |
 | [homebridge-freebox-player-delta-hb2](https://www.npmjs.com/package/homebridge-freebox-player-delta-hb2)                                   |   2026-09-02  |                               [↗](https://github.com/homebridge/plugins/issues/1199)                               |
+| [homebridge-freebox-player-pop](https://www.npmjs.com/package/homebridge-freebox-player-pop)                                               |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1340)                               |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform)                                                       |               |                                                                                                                    |
 | [homebridge-fronius-ohmpilot](https://www.npmjs.com/package/homebridge-fronius-ohmpilot)                                                   |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1312)                               |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion)                                                               |               |                                                                                                                    |
