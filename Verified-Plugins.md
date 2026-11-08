@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **716** verified plugins.
+There are currently **718** verified plugins.
 
 ## Current Requirements
 
@@ -207,6 +207,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-bravia-enhanced](https://www.npmjs.com/package/homebridge-bravia-enhanced)                                                     |  2026-03-05   |                               [↗](https://github.com/homebridge/plugins/issues/953)                                |
 | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer)                                                                       |               |                                                                                                                    |
 | [homebridge-brink-flair](https://www.npmjs.com/package/homebridge-brink-flair)                                                             |   2026-10-24  |                               [↗](https://github.com/homebridge/plugins/issues/1262)                               |
+| [homebridge-brother-printer](https://www.npmjs.com/package/homebridge-brother-printer)                                                     |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1323)                               |
 | [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam)                                                               |               |                                                                                                                    |
 | [homebridge-bthome](https://www.npmjs.com/package/homebridge-bthome)                                                                       |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/796)                                |
 | [homebridge-caddx-interlogix](https://www.npmjs.com/package/homebridge-caddx-interlogix)                                                   |               |                                                                                                                    |
@@ -461,6 +462,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-mqtt-ceiling-fan-remote](https://www.npmjs.com/package/homebridge-mqtt-ceiling-fan-remote)                                     |  2024-04-01   |                               [↗](https://github.com/homebridge/plugins/issues/707)                                |
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota)                                                           |               |                                                                                                                    |
 | [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor)                                                     |  2023-09-11   |                               [↗](https://github.com/homebridge/plugins/issues/573)                                |
+| [homebridge-much-smarther](https://www.npmjs.com/package/homebridge-much-smarther)                                                         |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1324)                               |
 | [homebridge-multiple-switch](https://www.npmjs.com/package/homebridge-multiple-switch)                                                     |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/845)                                |
 | [homebridge-multiswitcheroo](https://www.npmjs.com/package/homebridge-multiswitcheroo)                                                     |               |                                                                                                                    |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music)                                                                         |               |                                                                                                                    |
