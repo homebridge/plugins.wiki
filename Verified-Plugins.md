@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **719** verified plugins.
+There are currently **720** verified plugins.
 
 ## Current Requirements
 
@@ -291,6 +291,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1)                                                                         |               |                                                                                                                    |
 | [homebridge-eltako-minisafe2](https://www.npmjs.com/package/homebridge-eltako-minisafe2)                                                   |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/736)                                |
 | [homebridge-emerald-hws](https://www.npmjs.com/package/homebridge-emerald-hws)                                                             |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/892)                                |
+| [homebridge-emporia](https://www.npmjs.com/package/homebridge-emporia)                                                                     |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1318)                               |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy)                                                         |               |                                                                                                                    |
 | [homebridge-enviroindoor](https://www.npmjs.com/package/homebridge-enviroindoor)                                                           |               |                                                                                                                    |
 | [homebridge-enviroplus](https://www.npmjs.com/package/homebridge-enviroplus)                                                               |               |                                                                                                                    |
