@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **720** verified plugins.
+There are currently **723** verified plugins.
 
 ## Current Requirements
 
@@ -154,6 +154,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa)                                                                         |               |                                                                                                                    |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player)                                                           |               |                                                                                                                    |
 | [homebridge-alexa-smarthome](https://www.npmjs.com/package/homebridge-alexa-smarthome)                                                     |               |                                                                                                                    |
+| [homebridge-alorair-lite](https://www.npmjs.com/package/homebridge-alorair-lite)                                                           |   2026-11-11  |                               [↗](https://github.com/homebridge/plugins/issues/1349)                               |
 | [homebridge-alphaess](https://www.npmjs.com/package/homebridge-alphaess)                                                                   |  2024-04-07   |                               [↗](https://github.com/homebridge/plugins/issues/720)                                |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac)                                                       |               |                                                                                                                    |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback)                                                                   |               |                                                                                                                    |
@@ -305,6 +306,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome)                                                                     |               |                                                                                                                    |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo)                                                                         |               |                                                                                                                    |
 | [homebridge-faber-range-hood](https://www.npmjs.com/package/homebridge-faber-range-hood)                                                   |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/899)                                |
+| [homebridge-fake-homekey](https://www.npmjs.com/package/homebridge-fake-homekey)                                                           |   2026-11-11  |                               [↗](https://github.com/homebridge/plugins/issues/1348)                               |
 | [homebridge-fhem](https://www.npmjs.com/package/homebridge-fhem)                                                                           |               |                                                                                                                    |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3)                                                               |               |                                                                                                                    |
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center)                                               |               |                                                                                                                    |
@@ -328,6 +330,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances)                                                                     |               |                                                                                                                    |
 | [homebridge-godox-tl](https://www.npmjs.com/package/homebridge-godox-tl)                                                                   |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1047)                               |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2)                                                                 |               |                                                                                                                    |
+| [homebridge-goodwe-es](https://www.npmjs.com/package/homebridge-goodwe-es)                                                                 |   2026-11-11  |                               [↗](https://github.com/homebridge/plugins/issues/1350)                               |
 | [homebridge-google-nest-sdm](https://www.npmjs.com/package/homebridge-google-nest-sdm)                                                     |               |                                                                                                                    |
 | [homebridge-gouly](https://www.npmjs.com/package/homebridge-gouly)                                                                         |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1272)                               |
 | [homebridge-gpio-doorbell](https://www.npmjs.com/package/homebridge-gpio-doorbell)                                                         |               |                                                                                                                    |
