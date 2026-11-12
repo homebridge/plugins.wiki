@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **723** verified plugins.
+There are currently **724** verified plugins.
 
 ## Current Requirements
 
@@ -223,6 +223,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-chargecore](https://www.npmjs.com/package/homebridge-chargecore)                                                               |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1311)                               |
 | [homebridge-clearlight-sauna](https://www.npmjs.com/package/homebridge-clearlight-sauna)                                                   |  2026-05-06   |                               [↗](https://github.com/homebridge/plugins/issues/981)                                |
 | [homebridge-comed-hourlypricing](https://www.npmjs.com/package/homebridge-comed-hourlypricing)                                             |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/761)                                |
+| [homebridge-comelit-doorbell](https://www.npmjs.com/package/homebridge-comelit-doorbell)                                                   |   2026-11-12  |                               [↗](https://github.com/homebridge/plugins/issues/1352)                               |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform)                                                   |               |                                                                                                                    |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform)                                             |               |                                                                                                                    |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform)                                         |               |                                                                                                                    |
