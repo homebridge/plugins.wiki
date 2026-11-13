@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **726** verified plugins.
+There are currently **729** verified plugins.
 
 ## Current Requirements
 
@@ -389,6 +389,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-intercom](https://www.npmjs.com/package/homebridge-intercom)                                                                   |  2025-07-19   |                               [↗](https://github.com/homebridge/plugins/issues/733)                                |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat)                                     |               |                                                                                                                    |
 | [homebridge-intesis-accloud](https://www.npmjs.com/package/homebridge-intesis-accloud)                                                     |  2026-08-22   |                               [↗](https://github.com/homebridge/plugins/issues/1175)                               |
+| [homebridge-intratone](https://www.npmjs.com/package/homebridge-intratone)                                                                 |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1361)                               |
 | [homebridge-iotas-v2](https://www.npmjs.com/package/homebridge-iotas-v2)                                                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/998)                                |
 | [homebridge-ir-patio-heater](https://www.npmjs.com/package/homebridge-ir-patio-heater)                                                     |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1319)                               |
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/738)                                |
@@ -423,6 +424,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers)                                               |               |                                                                                                                    |
 | [homebridge-lg-enervu](https://www.npmjs.com/package/homebridge-lg-enervu)                                                                 |  2023-12-14   |                               [↗](https://github.com/homebridge/plugins/issues/645)                                |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq)                                                                   |               |                                                                                                                    |
+| [homebridge-lg-thinq-system-boiler](https://www.npmjs.com/package/homebridge-lg-thinq-system-boiler)                                       |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1360)                               |
 | [homebridge-lg-thinqconnect-ac](https://www.npmjs.com/package/homebridge-lg-thinqconnect-ac)                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1097)                                |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv)                                                               |               |                                                                                                                    |
 | [homebridge-lifx-plugin](https://www.npmjs.com/package/homebridge-lifx-plugin)                                                             |               |                                                                                                                    |
@@ -567,6 +569,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-powerpetdoor](https://www.npmjs.com/package/homebridge-powerpetdoor)                                                           |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1270)                               |
 | [homebridge-powershades](https://www.npmjs.com/package/homebridge-powershades)                                                             |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/902)                                |
 | [homebridge-powerview-gen1-gen2](https://www.npmjs.com/package/homebridge-powerview-gen1-gen2)                                             |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1253)                               |
+| [homebridge-prana-local](https://www.npmjs.com/package/homebridge-prana-local)                                                             |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1359)                               |
 | [homebridge-prayer-times](https://www.npmjs.com/package/homebridge-prayer-times)                                                           |  2026-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/973)                                |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack)                                         |               |                                                                                                                    |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer)                                                                     |               |                                                                                                                    |
