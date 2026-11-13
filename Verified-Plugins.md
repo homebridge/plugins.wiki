@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **724** verified plugins.
+There are currently **726** verified plugins.
 
 ## Current Requirements
 
@@ -628,6 +628,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-simpler-wled](https://www.npmjs.com/package/homebridge-simpler-wled)                                                           |  2026-03-05   |                               [↗](https://github.com/homebridge/plugins/issues/947)                                |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3)                                                             |               |                                                                                                                    |
 | [homebridge-sinricpro](https://www.npmjs.com/package/homebridge-sinricpro)                                                                 |  2023-12-10   |                               [↗](https://github.com/homebridge/plugins/issues/618)                                |
+| [homebridge-skyworth-airton](https://www.npmjs.com/package/homebridge-skyworth-airton)                                                     |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1353)                               |
 | [homebridge-sleepme](https://www.npmjs.com/package/homebridge-sleepme)                                                                     |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/788)                                |
 | [homebridge-sleepme-dockpro](https://www.npmjs.com/package/homebridge-sleepme-dockpro)                                                     |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/812)                                |
 | [homebridge-sleeptracker-bed](https://www.npmjs.com/package/homebridge-sleeptracker-bed)                                                   |  2026-02-10   |                               [↗](https://github.com/homebridge/plugins/issues/937)                                |
@@ -765,6 +766,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-yet-another-ping](https://www.npmjs.com/package/homebridge-yet-another-ping)                                                   |               |                                                                                                                    |
 | [homebridge-yindl](https://www.npmjs.com/package/homebridge-yindl)                                                                         |               |                                                                                                                    |
 | [homebridge-yolink](https://www.npmjs.com/package/homebridge-yolink)                                                                       |               |                                                                                                                    |
+| [homebridge-ysa2](https://www.npmjs.com/package/homebridge-ysa2)                                                                           |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1354)                               |
 | [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m)                                                                             |               |                                                                                                                    |
 | [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv)                                                     |               |                                                                                                                    |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt)                                                                 |               |                                                                                                                    |
