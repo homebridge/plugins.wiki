@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **729** verified plugins.
+There are currently **732** verified plugins.
 
 ## Current Requirements
 
@@ -76,12 +76,15 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-hdhomerun](https://www.npmjs.com/package/@homebridge-plugins/homebridge-hdhomerun)                         |   2026-11-14  |                                                                                                                    |
 | [@homebridge-plugins/homebridge-homepod-radio](https://www.npmjs.com/package/@homebridge-plugins/homebridge-homepod-radio)                 |  2025-04-13   |                               [↗](https://github.com/homebridge/plugins/issues/821)                                |
 | [@homebridge-plugins/homebridge-lutron](https://www.npmjs.com/package/@homebridge-plugins/homebridge-lutron)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-matter](https://www.npmjs.com/package/@homebridge-plugins/homebridge-matter)                               |  2025-10-20   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-meater](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meater)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-meross](https://www.npmjs.com/package/@homebridge-plugins/homebridge-meross)                               |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-noip](https://www.npmjs.com/package/@homebridge-plugins/homebridge-noip)                                   |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-openeo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-openeo)                               |   2026-11-14  |                                                                                                                    |
+| [@homebridge-plugins/homebridge-printer](https://www.npmjs.com/package/@homebridge-plugins/homebridge-printer)                             |   2026-11-14  |                                                                                                                    |
 | [@homebridge-plugins/homebridge-pura](https://www.npmjs.com/package/@homebridge-plugins/homebridge-pura)                                   |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-rainbird](https://www.npmjs.com/package/@homebridge-plugins/homebridge-rainbird)                           |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo)                             |               |                                                                                                                    |
