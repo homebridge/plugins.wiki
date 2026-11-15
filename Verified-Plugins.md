@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **734** verified plugins.
+There are currently **735** verified plugins.
 
 ## Current Requirements
 
@@ -73,6 +73,7 @@ The Homebridge team has verified these plugins:
 | [@homebridge-plugins/homebridge-controlmyspa](https://www.npmjs.com/package/@homebridge-plugins/homebridge-controlmyspa)                   |  2026-07-17   |                               [↗](https://github.com/homebridge/plugins/issues/1127)                               |
 | [@homebridge-plugins/homebridge-ecoplugs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecoplugs)                           |  2026-03-06   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ecovacs](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ecovacs)                             |               |                                                                                                                    |
+| [@homebridge-plugins/homebridge-eufy](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy)                                   |  2026-11-15   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-eufy-security](https://www.npmjs.com/package/@homebridge-plugins/homebridge-eufy-security)                 |  2026-02-21   |                                                                                                                    |
 | [@homebridge-plugins/homebridge-ewelink](https://www.npmjs.com/package/@homebridge-plugins/homebridge-ewelink)                             |               |                                                                                                                    |
 | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                 |               |                                                                                                                    |
@@ -348,7 +349,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-grumptech-timetriggers](https://www.npmjs.com/package/homebridge-grumptech-timetriggers)                                       |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/791)                                |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh)                                                                             |               |                                                                                                                    |
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform)                                       |               |                                                                                                                    |
-| [homebridge-hap-homematic](https://www.npmjs.com/package/homebridge-hap-homematic)                                                         |   2026-11-15  |                               [↗](https://github.com/homebridge/plugins/issues/1368)                               |
+| [homebridge-hap-homematic](https://www.npmjs.com/package/homebridge-hap-homematic)                                                         |  2026-11-15   |                               [↗](https://github.com/homebridge/plugins/issues/1368)                               |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony)                                                                     |               |                                                                                                                    |
 | [homebridge-harmony-home-control](https://www.npmjs.com/package/homebridge-harmony-home-control)                                           |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1333)                               |
 | [homebridge-harvia-sauna](https://www.npmjs.com/package/homebridge-harvia-sauna)                                                           |               |                                                                                                                    |
@@ -631,7 +632,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                                                                                    |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   |                               [↗](https://github.com/homebridge/plugins/issues/723)                                |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x)                                                                         |               |                                                                                                                    |
-| [homebridge-siemens-rds](https://www.npmjs.com/package/homebridge-siemens-rds)                                                             |   2026-11-15  |                               [↗](https://github.com/homebridge/plugins/issues/1366)                               |
+| [homebridge-siemens-rds](https://www.npmjs.com/package/homebridge-siemens-rds)                                                             |  2026-11-15   |                               [↗](https://github.com/homebridge/plugins/issues/1366)                               |
 | [homebridge-signalk](https://www.npmjs.com/package/homebridge-signalk)                                                                     |               |                                                                                                                    |
 | [homebridge-simpler-wled](https://www.npmjs.com/package/homebridge-simpler-wled)                                                           |  2026-03-05   |                               [↗](https://github.com/homebridge/plugins/issues/947)                                |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3)                                                             |               |                                                                                                                    |
