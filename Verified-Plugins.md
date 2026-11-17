@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **736** verified plugins.
+There are currently **737** verified plugins.
 
 ## Current Requirements
 
@@ -655,6 +655,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-sofabaton-x1s](https://www.npmjs.com/package/homebridge-sofabaton-x1s)                                                         |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1230)                               |
 | [homebridge-solaredge-modbus-tcp](https://www.npmjs.com/package/homebridge-solaredge-modbus-tcp)                                           |   2026-08-25  | [↗](https://github.com/homebridge/plugins/issues/1179)                                                             |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api)                                                       |               |                                                                                                                    |
+| [homebridge-solis-cloud-api](https://www.npmjs.com/package/homebridge-solis-cloud-api)                                                     |  2026-11-17   |                               [↗](https://github.com/homebridge/plugins/issues/1373)                               |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery)                                                     |               |                                                                                                                    |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired)                                                       |               |                                                                                                                    |
 | [homebridge-somfy-rfxcom](https://www.npmjs.com/package/homebridge-somfy-rfxcom)                                                           |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1032)                               |
