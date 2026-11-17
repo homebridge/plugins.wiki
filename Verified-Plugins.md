@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **735** verified plugins.
+There are currently **736** verified plugins.
 
 ## Current Requirements
 
@@ -284,6 +284,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-easee](https://www.npmjs.com/package/homebridge-easee)                                                                         |               |                                                                                                                    |
 | [homebridge-easy-mqtt](https://www.npmjs.com/package/homebridge-easy-mqtt)                                                                 |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/851)                                |
 | [homebridge-ecobee-status](https://www.npmjs.com/package/homebridge-ecobee-status)                                                         |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/792)                                |
+| [homebridge-ecoflow-river-3-plus](https://www.npmjs.com/package/homebridge-ecoflow-river-3-plus)                                           |  2026-11-17   |                               [↗](https://github.com/homebridge/plugins/issues/1372)                               |
 | [homebridge-ecoforest-thermostat](https://www.npmjs.com/package/homebridge-ecoforest-thermostat)                                           |  2023-12-14   |                               [↗](https://github.com/homebridge/plugins/issues/616)                                |
 | [homebridge-econet-rheem](https://www.npmjs.com/package/homebridge-econet-rheem)                                                           |  2025-04-19   |                               [↗](https://github.com/homebridge/plugins/issues/818)                                |
 | [homebridge-ecowitt-weather-sensors](https://www.npmjs.com/package/homebridge-ecowitt-weather-sensors)                                     |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/758)                                |
