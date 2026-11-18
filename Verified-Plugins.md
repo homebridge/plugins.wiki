@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **737** verified plugins.
+There are currently **738** verified plugins.
 
 ## Current Requirements
 
@@ -570,6 +570,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)                                                           |               |                                                                                                                    |
 | [homebridge-plugin-homewhiz](https://www.npmjs.com/package/homebridge-plugin-homewhiz)                                                     |  2026-03-05   |                               [↗](https://github.com/homebridge/plugins/issues/957)                                |
 | [homebridge-plugin-klares4](https://www.npmjs.com/package/homebridge-plugin-klares4)                                                       |  2025-09-21   |                               [↗](https://github.com/homebridge/plugins/issues/874)                                |
+| [homebridge-polestar-c3](https://www.npmjs.com/package/homebridge-polestar-c3)                                                             |   2026-11-18  |                               [↗](https://github.com/homebridge/plugins/issues/1375)                               |
 | [homebridge-pollen](https://www.npmjs.com/package/homebridge-pollen)                                                                       |  2026-02-17   |                               [↗](https://github.com/homebridge/plugins/issues/948)                                |
 | [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan)                                                       |               |                                                                                                                    |
 | [homebridge-powerpetdoor](https://www.npmjs.com/package/homebridge-powerpetdoor)                                                           |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1270)                               |
