@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **738** verified plugins.
+There are currently **739** verified plugins.
 
 ## Current Requirements
 
@@ -632,6 +632,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-shelly-3em](https://www.npmjs.com/package/homebridge-shelly-3em)                                                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/930)                                |
 | [homebridge-shelly-matter](https://www.npmjs.com/package/homebridge-shelly-matter)                                                         |  2026-08-08   |                               [↗](https://github.com/homebridge/plugins/issues/1163)                               |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                                                                                    |
+| [homebridge-shelly-zepra](https://www.npmjs.com/package/homebridge-shelly-zepra)                                                           |   2026-11-20  |                               [↗](https://github.com/homebridge/plugins/issues/1377)                               |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   |                               [↗](https://github.com/homebridge/plugins/issues/723)                                |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x)                                                                         |               |                                                                                                                    |
 | [homebridge-siemens-rds](https://www.npmjs.com/package/homebridge-siemens-rds)                                                             |  2026-11-15   |                               [↗](https://github.com/homebridge/plugins/issues/1366)                               |
