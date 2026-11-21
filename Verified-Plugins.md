@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **739** verified plugins.
+There are currently **742** verified plugins.
 
 ## Current Requirements
 
@@ -407,6 +407,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kasa-hub](https://www.npmjs.com/package/homebridge-kasa-hub)                                                                   |  2023-12-03   |                               [↗](https://github.com/homebridge/plugins/issues/603)                                |
 | [homebridge-kasa-python](https://www.npmjs.com/package/homebridge-kasa-python)                                                             |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/746)                                |
 | [homebridge-kdk-plugin](https://www.npmjs.com/package/homebridge-kdk-plugin)                                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1120)                                |
+| [homebridge-keurig](https://www.npmjs.com/package/homebridge-keurig)                                                                       |   2026-11-21  |                               [↗](https://github.com/homebridge/plugins/issues/1378)                               |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights)                                                                 |               |                                                                                                                    |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid)                                                                   |               |                                                                                                                    |
 | [homebridge-klereo-connect](https://www.npmjs.com/package/homebridge-klereo-connect)                                                       |  2026-02-12   |                               [↗](https://github.com/homebridge/plugins/issues/935)                                |
@@ -513,6 +514,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-notify-alerts](https://www.npmjs.com/package/homebridge-notify-alerts)                                                         |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/885)                                |
 | [homebridge-notify-switch](https://www.npmjs.com/package/homebridge-notify-switch)                                                         |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1216)                               |
 | [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents)                                                           |               |                                                                                                                    |
+| [homebridge-notion-honey](https://www.npmjs.com/package/homebridge-notion-honey)                                                           |   2026-11-21  |                               [↗](https://github.com/homebridge/plugins/issues/1379)                               |
 | [homebridge-nuheat2](https://www.npmjs.com/package/homebridge-nuheat2)                                                                     |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/1001)                               |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio)                                                                       |               |                                                                                                                    |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo)                                                                           |               |                                                                                                                    |
@@ -686,6 +688,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-stream-sensors](https://www.npmjs.com/package/homebridge-stream-sensors)                                                       |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1071)                                |
 | [homebridge-sunsa](https://www.npmjs.com/package/homebridge-sunsa)                                                                         |               |                                                                                                                    |
 | [homebridge-sunsynk](https://www.npmjs.com/package/homebridge-sunsynk)                                                                     |  2025-07-26   |                               [↗](https://github.com/homebridge/plugins/issues/779)                                |
+| [homebridge-superfan](https://www.npmjs.com/package/homebridge-superfan)                                                                   |   2026-11-21  |                               [↗](https://github.com/homebridge/plugins/issues/1380)                               |
 | [homebridge-swidget-fans](https://www.npmjs.com/package/homebridge-swidget-fans)                                                           |  2026-03-21   |                               [↗](https://github.com/homebridge/plugins/issues/965)                                |
 | [homebridge-switch-button](https://www.npmjs.com/package/homebridge-switch-button)                                                         |               |                                                                                                                    |
 | [homebridge-switchbot-bluetooth-platform](https://www.npmjs.com/package/homebridge-switchbot-bluetooth-platform)                           |               |                                                                                                                    |
