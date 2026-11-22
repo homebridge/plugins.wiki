@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **743** verified plugins.
+There are currently **744** verified plugins.
 
 ## Current Requirements
 
@@ -613,6 +613,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi)                                                                             |               |                                                                                                                    |
 | [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch)                                                         |               |                                                                                                                    |
 | [homebridge-rti-inovattive](https://www.npmjs.com/package/homebridge-rti-inovattive)                                                       |   2026-10-24  |                               [↗](https://github.com/homebridge/plugins/issues/1286)                               |
+| [homebridge-samsung-local](https://www.npmjs.com/package/homebridge-samsung-local)                                                         |  2026-11-22   |                               [↗](https://github.com/homebridge/plugins/issues/1381)                               |
 | [homebridge-samsung-tizen](https://www.npmjs.com/package/homebridge-samsung-tizen)                                                         |               |                                                                                                                    |
 | [homebridge-samsung-windfree-ac](https://www.npmjs.com/package/homebridge-samsung-windfree-ac)                                             |  2025-09-26   |                               [↗](https://github.com/homebridge/plugins/issues/743)                                |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014)                                                       |               |                                                                                                                    |
