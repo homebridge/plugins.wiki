@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **742** verified plugins.
+There are currently **743** verified plugins.
 
 ## Current Requirements
 
@@ -714,6 +714,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect)                                                     |               |                                                                                                                    |
 | [homebridge-texecom-full](https://www.npmjs.com/package/homebridge-texecom-full)                                                           |  2025-07-26   |                               [↗](https://github.com/homebridge/plugins/issues/767)                                |
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit)                                                                 |               |                                                                                                                    |
+| [homebridge-thermoworks](https://www.npmjs.com/package/homebridge-thermoworks)                                                             |  2026-11-22   |                               [↗](https://github.com/homebridge/plugins/issues/1382)                               |
 | [homebridge-tibber-price](https://www.npmjs.com/package/homebridge-tibber-price)                                                           |               |                                                                                                                    |
 | [homebridge-tibberswitch](https://www.npmjs.com/package/homebridge-tibberswitch)                                                           |               |                                                                                                                    |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt)                                                                       |               |                                                                                                                    |
