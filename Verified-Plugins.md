@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **748** verified plugins.
+There are currently **749** verified plugins.
 
 ## Current Requirements
 
@@ -733,6 +733,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-ttlock](https://www.npmjs.com/package/homebridge-ttlock)                                                                       |               |                                                                                                                    |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya)                                                                           |               |                                                                                                                    |
 | [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir)                                                                     |               |                                                                                                                    |
+| [homebridge-tuya-ir-hub](https://www.npmjs.com/package/homebridge-tuya-ir-hub)                                                             |   2026-11-26  |                               [↗](https://github.com/homebridge/plugins/issues/1395)                               |
 | [homebridge-tuya-matter](https://www.npmjs.com/package/homebridge-tuya-matter)                                                             |  2026-03-31   |                               [↗](https://github.com/homebridge/plugins/issues/986)                                |
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform)                                                         |               |                                                                                                                    |
 | [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork)                                   |               |                                                                                                                    |
