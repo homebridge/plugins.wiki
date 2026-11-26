@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **747** verified plugins.
+There are currently **748** verified plugins.
 
 ## Current Requirements
 
@@ -412,6 +412,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kdk-plugin](https://www.npmjs.com/package/homebridge-kdk-plugin)                                                               |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1120)                                |
 | [homebridge-keurig](https://www.npmjs.com/package/homebridge-keurig)                                                                       |   2026-11-21  |                               [↗](https://github.com/homebridge/plugins/issues/1378)                               |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights)                                                                 |               |                                                                                                                    |
+| [homebridge-kidde-smoke-detectors](https://www.npmjs.com/package/homebridge-kidde-smoke-detectors)                                         |   2026-11-26  |                               [↗](https://github.com/homebridge/plugins/issues/1394)                               |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid)                                                                   |               |                                                                                                                    |
 | [homebridge-klereo-connect](https://www.npmjs.com/package/homebridge-klereo-connect)                                                       |  2026-02-12   |                               [↗](https://github.com/homebridge/plugins/issues/935)                                |
 | [homebridge-kobold](https://www.npmjs.com/package/homebridge-kobold)                                                                       |  2025-10-26   |                               [↗](https://github.com/homebridge/plugins/issues/883)                                |
