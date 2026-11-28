@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **749** verified plugins.
+There are currently **751** verified plugins.
 
 ## Current Requirements
 
@@ -639,6 +639,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-shelly-3em](https://www.npmjs.com/package/homebridge-shelly-3em)                                                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/930)                                |
 | [homebridge-shelly-matter](https://www.npmjs.com/package/homebridge-shelly-matter)                                                         |  2026-08-08   |                               [↗](https://github.com/homebridge/plugins/issues/1163)                               |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng)                                                                 |               |                                                                                                                    |
+| [homebridge-shelly-pulse](https://www.npmjs.com/package/homebridge-shelly-pulse)                                                           |   2026-11-28  |                               [↗](https://github.com/homebridge/plugins/issues/1400)                               |
 | [homebridge-shelly-zepra](https://www.npmjs.com/package/homebridge-shelly-zepra)                                                           |   2026-11-20  |                               [↗](https://github.com/homebridge/plugins/issues/1377)                               |
 | [homebridge-shortcuts-buttons](https://www.npmjs.com/package/homebridge-shortcuts-buttons)                                                 |  2024-05-04   |                               [↗](https://github.com/homebridge/plugins/issues/723)                                |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x)                                                                         |               |                                                                                                                    |
@@ -749,6 +750,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower)                                                   |               |                                                                                                                    |
 | [homebridge-universal-tasmota-irhvac](https://www.npmjs.com/package/homebridge-universal-tasmota-irhvac)                                   |   2026-05-16  |                               [↗](https://github.com/homebridge/plugins/issues/1039)                               |
 | [homebridge-ups](https://www.npmjs.com/package/homebridge-ups)                                                                             |               |                                                                                                                    |
+| [homebridge-v2c-trydan](https://www.npmjs.com/package/homebridge-v2c-trydan)                                                               |   2026-11-28  |                               [↗](https://github.com/homebridge/plugins/issues/1403)                               |
 | [homebridge-valor-fireplace](https://www.npmjs.com/package/homebridge-valor-fireplace)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/920)                                |
 | [homebridge-velux](https://www.npmjs.com/package/homebridge-velux)                                                                         |               |                                                                                                                    |
 | [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active)                                                           |               |                                                                                                                    |
