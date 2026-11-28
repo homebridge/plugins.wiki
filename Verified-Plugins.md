@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **751** verified plugins.
+There are currently **752** verified plugins.
 
 ## Current Requirements
 
@@ -59,6 +59,7 @@ The Homebridge team has verified these plugins:
 | [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger)                                   |               |                                                                                                                    |
 | [@dppeak/homebridge-sleepiq](https://www.npmjs.com/package/@dppeak/homebridge-sleepiq)                                                     |  2026-03-24   |                               [↗](https://github.com/homebridge/plugins/issues/976)                                |
 | [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings)                                               |  2025-03-23   |                               [↗](https://github.com/homebridge/plugins/issues/806)                                |
+| [@dylannlaw/homebridge-daikin-air-purifier](https://www.npmjs.com/package/@dylannlaw/homebridge-daikin-air-purifier)                       |   2026-11-28  |                               [↗](https://github.com/homebridge/plugins/issues/1401)                               |
 | [@elshaer/homebridge-hdl-buspro-enhanced](https://www.npmjs.com/package/@elshaer/homebridge-hdl-buspro-enhanced)                           |  2025-03-24   |                               [↗](https://github.com/homebridge/plugins/issues/809)                                |
 | [@flipped-energy/homebridge-flipped-energy](https://www.npmjs.com/package/@flipped-energy/homebridge-flipped-energy)                       |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1252)                               |
 | [@george.talusan/homebridge-eufy-robovac](https://www.npmjs.com/package/@george.talusan/homebridge-eufy-robovac)                           |  2025-10-20   |                               [↗](https://github.com/homebridge/plugins/issues/879)                                |
