@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **752** verified plugins.
+There are currently **753** verified plugins.
 
 ## Current Requirements
 
@@ -704,6 +704,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform)                                                 |               |                                                                                                                    |
 | [homebridge-synology-monitor](https://www.npmjs.com/package/homebridge-synology-monitor)                                                   |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1321)                               |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac)                                                               |               |                                                                                                                    |
+| [homebridge-tapo-alarm-buttons](https://www.npmjs.com/package/homebridge-tapo-alarm-buttons)                                               |   2026-12-01  |                               [↗](https://github.com/homebridge/plugins/issues/1408)                               |
 | [homebridge-tapo-camera](https://www.npmjs.com/package/homebridge-tapo-camera)                                                             |               |                                                                                                                    |
 | [homebridge-tasmota](https://www.npmjs.com/package/homebridge-tasmota)                                                                     |               |                                                                                                                    |
 | [homebridge-tasmota-control](https://www.npmjs.com/package/homebridge-tasmota-control)                                                     |               |                                                                                                                    |
