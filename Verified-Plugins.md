@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **754** verified plugins.
+There are currently **755** verified plugins.
 
 ## Current Requirements
 
@@ -631,6 +631,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-script2](https://www.npmjs.com/package/homebridge-script2)                                                                     |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1218)                               |
 | [homebridge-seasons](https://www.npmjs.com/package/homebridge-seasons)                                                                     |  2026-02-18   |                               [↗](https://github.com/homebridge/plugins/issues/950)                                |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem)                                                       |               |                                                                                                                    |
+| [homebridge-securlan](https://www.npmjs.com/package/homebridge-securlan)                                                                   |   2026-12-03  |                               [↗](https://github.com/homebridge/plugins/issues/1411)                               |
 | [homebridge-sense-energy-monitor](https://www.npmjs.com/package/homebridge-sense-energy-monitor)                                           |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/859)                                |
 | [homebridge-sensi](https://www.npmjs.com/package/homebridge-sensi)                                                                         |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/903)                                |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac)                                                               |               |                                                                                                                    |
