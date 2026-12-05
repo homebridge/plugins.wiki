@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **755** verified plugins.
+There are currently **756** verified plugins.
 
 ## Current Requirements
 
@@ -359,6 +359,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-harmony-home-control](https://www.npmjs.com/package/homebridge-harmony-home-control)                                           |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1333)                               |
 | [homebridge-harvia-sauna](https://www.npmjs.com/package/homebridge-harvia-sauna)                                                           |               |                                                                                                                    |
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest)                                                     |               |                                                                                                                    |
+| [homebridge-health-monitor](https://www.npmjs.com/package/homebridge-health-monitor)                                                       |   2026-12-05  |                               [↗](https://github.com/homebridge/plugins/issues/1420)                               |
 | [homebridge-heurespleines-heurescreuses](https://www.npmjs.com/package/homebridge-heurespleines-heurescreuses)                             |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/888)                                |
 | [homebridge-hikconnect](https://www.npmjs.com/package/homebridge-hikconnect)                                                               |               |                                                                                                                    |
 | [homebridge-hikvision-ultimate](https://www.npmjs.com/package/homebridge-hikvision-ultimate)                                               |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/932)                                |
