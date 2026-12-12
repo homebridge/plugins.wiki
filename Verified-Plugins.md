@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **761** verified plugins.
+There are currently **763** verified plugins.
 
 ## Current Requirements
 
@@ -429,6 +429,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-landroid-v2](https://www.npmjs.com/package/homebridge-landroid-v2)                                                             |   2026-08-04  |                               [↗](https://github.com/homebridge/plugins/issues/1148)                               |
 | [homebridge-lanternic](https://www.npmjs.com/package/homebridge-lanternic)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1088)                                |
 | [homebridge-laskomex-doorbell](https://www.npmjs.com/package/homebridge-laskomex-doorbell)                                                 |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1243)                               |
+| [homebridge-ledup](https://www.npmjs.com/package/homebridge-ledup)                                                                         |   2026-12-12  |                               [↗](https://github.com/homebridge/plugins/issues/1424)                               |
 | [homebridge-legrand-radiant](https://www.npmjs.com/package/homebridge-legrand-radiant)                                                     |  2026-02-01   |                               [↗](https://github.com/homebridge/plugins/issues/922)                                |
 | [homebridge-lennox](https://www.npmjs.com/package/homebridge-lennox)                                                                       |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/910)                                |
 | [homebridge-lennox-icomfort-cloud](https://www.npmjs.com/package/homebridge-lennox-icomfort-cloud)                                         |  2026-02-09   |                               [↗](https://github.com/homebridge/plugins/issues/931)                                |
@@ -781,6 +782,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-weatherxm](https://www.npmjs.com/package/homebridge-weatherxm)                                                                 |  2025-12-01   |                               [↗](https://github.com/homebridge/plugins/issues/887)                                |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv)                                                                   |               |                                                                                                                    |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check)                                           |               |                                                                                                                    |
+| [homebridge-whatsapp-israel-hebrew](https://www.npmjs.com/package/homebridge-whatsapp-israel-hebrew)                                       |   2026-12-12  |                               [↗](https://github.com/homebridge/plugins/issues/1440)                               |
 | [homebridge-winix-purifiers](https://www.npmjs.com/package/homebridge-winix-purifiers)                                                     |  2023-12-27   |                               [↗](https://github.com/homebridge/plugins/issues/648)                                |
 | [homebridge-wiz-lan](https://www.npmjs.com/package/homebridge-wiz-lan)                                                                     |  2024-12-29   |                               [↗](https://github.com/homebridge/plugins/issues/776)                                |
 | [homebridge-wled-ws](https://www.npmjs.com/package/homebridge-wled-ws)                                                                     |  2024-03-17   |                               [↗](https://github.com/homebridge/plugins/issues/696)                                |
