@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **772** verified plugins.
+There are currently **774** verified plugins.
 
 ## Current Requirements
 
@@ -371,6 +371,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-homeassistant-things](https://www.npmjs.com/package/homebridge-homeassistant-things)                                           |  2026-04-03   |                               [↗](https://github.com/homebridge/plugins/issues/992)                                |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect)                                                             |               |                                                                                                                    |
 | [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control)                                                     |               |                                                                                                                    |
+| [homebridge-homepod-israel-hebrew](https://www.npmjs.com/package/homebridge-homepod-israel-hebrew)                                         |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1456)                               |
 | [homebridge-homepod-mini-music-sensor](https://www.npmjs.com/package/homebridge-homepod-mini-music-sensor)                                 |  2026-02-11   |                               [↗](https://github.com/homebridge/plugins/issues/938)                                |
 | [homebridge-homewizard-energy-socket](https://www.npmjs.com/package/homebridge-homewizard-energy-socket)                                   |               |                                                                                                                    |
 | [homebridge-homewizard-power-consumption](https://www.npmjs.com/package/homebridge-homewizard-power-consumption)                           |  2024-03-17   |                               [↗](https://github.com/homebridge/plugins/issues/697)                                |
@@ -725,6 +726,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-tasmota-zbbridge](https://www.npmjs.com/package/homebridge-tasmota-zbbridge)                                                   |               |                                                                                                                    |
 | [homebridge-tcc](https://www.npmjs.com/package/homebridge-tcc)                                                                             |               |                                                                                                                    |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control)                           |               |                                                                                                                    |
+| [homebridge-teltocharge](https://www.npmjs.com/package/homebridge-teltocharge)                                                             |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1465)                               |
 | [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht)                                       |               |                                                                                                                    |
 | [homebridge-tempo](https://www.npmjs.com/package/homebridge-tempo)                                                                         |  2024-12-30   |                               [↗](https://github.com/homebridge/plugins/issues/787)                                |
 | [homebridge-tempstick](https://www.npmjs.com/package/homebridge-tempstick)                                                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/751)                                |
