@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **774** verified plugins.
+There are currently **775** verified plugins.
 
 ## Current Requirements
 
@@ -425,6 +425,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-kobold](https://www.npmjs.com/package/homebridge-kobold)                                                                       |  2025-10-26   |                               [↗](https://github.com/homebridge/plugins/issues/883)                                |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi)                                                                           |               |                                                                                                                    |
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected)                                                                 |               |                                                                                                                    |
+| [homebridge-koolnova](https://www.npmjs.com/package/homebridge-koolnova)                                                                   |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1463)                               |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo)                                                                           |               |                                                                                                                    |
 | [homebridge-la-marzocco](https://www.npmjs.com/package/homebridge-la-marzocco)                                                             |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/913)                                |
 | [homebridge-lametric](https://www.npmjs.com/package/homebridge-lametric)                                                                   |   2026-07-13  |                               [↗](https://github.com/homebridge/plugins/issues/1060)                               |
