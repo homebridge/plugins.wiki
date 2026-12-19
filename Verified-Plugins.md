@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **771** verified plugins.
+There are currently **772** verified plugins.
 
 ## Current Requirements
 
@@ -403,6 +403,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat)                                     |               |                                                                                                                    |
 | [homebridge-intesis-accloud](https://www.npmjs.com/package/homebridge-intesis-accloud)                                                     |  2026-08-22   |                               [↗](https://github.com/homebridge/plugins/issues/1175)                               |
 | [homebridge-intratone](https://www.npmjs.com/package/homebridge-intratone)                                                                 |   2026-11-13  |                               [↗](https://github.com/homebridge/plugins/issues/1361)                               |
+| [homebridge-intuis-energy](https://www.npmjs.com/package/homebridge-intuis-energy)                                                         |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1452)                               |
 | [homebridge-iotas-v2](https://www.npmjs.com/package/homebridge-iotas-v2)                                                                   |  2026-05-12   |                               [↗](https://github.com/homebridge/plugins/issues/998)                                |
 | [homebridge-ir-patio-heater](https://www.npmjs.com/package/homebridge-ir-patio-heater)                                                     |   2026-11-08  |                               [↗](https://github.com/homebridge/plugins/issues/1319)                               |
 | [homebridge-irobot-v2](https://www.npmjs.com/package/homebridge-irobot-v2)                                                                 |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/738)                                |
