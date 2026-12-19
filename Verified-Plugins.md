@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **775** verified plugins.
+There are currently **777** verified plugins.
 
 ## Current Requirements
 
@@ -231,6 +231,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-centsys](https://www.npmjs.com/package/homebridge-centsys)                                                                     |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1224)                               |
 | [homebridge-cgd-garage-door](https://www.npmjs.com/package/homebridge-cgd-garage-door)                                                     |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/745)                                |
 | [homebridge-chargecore](https://www.npmjs.com/package/homebridge-chargecore)                                                               |   2026-10-31  |                               [↗](https://github.com/homebridge/plugins/issues/1311)                               |
+| [homebridge-christie-projector](https://www.npmjs.com/package/homebridge-christie-projector)                                               |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1444)                               |
 | [homebridge-clearlight-sauna](https://www.npmjs.com/package/homebridge-clearlight-sauna)                                                   |  2026-05-06   |                               [↗](https://github.com/homebridge/plugins/issues/981)                                |
 | [homebridge-comed-hourlypricing](https://www.npmjs.com/package/homebridge-comed-hourlypricing)                                             |  2024-09-22   |                               [↗](https://github.com/homebridge/plugins/issues/761)                                |
 | [homebridge-comelit-doorbell](https://www.npmjs.com/package/homebridge-comelit-doorbell)                                                   |   2026-11-12  |                               [↗](https://github.com/homebridge/plugins/issues/1352)                               |
@@ -458,6 +459,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-loxone-control](https://www.npmjs.com/package/homebridge-loxone-control)                                                       |  2024-04-19   |                               [↗](https://github.com/homebridge/plugins/issues/683)                                |
 | [homebridge-loxone-proxy](https://www.npmjs.com/package/homebridge-loxone-proxy)                                                           |               |                                                                                                                    |
 | [homebridge-luftdaten](https://www.npmjs.com/package/homebridge-luftdaten)                                                                 |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1099)                                |
+| [homebridge-lutron-homeworks-qs](https://www.npmjs.com/package/homebridge-lutron-homeworks-qs)                                             |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1445)                               |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2)                                                               |               |                                                                                                                    |
 | [homebridge-m2m](https://www.npmjs.com/package/homebridge-m2m)                                                                             |   2026-09-05  |                               [↗](https://github.com/homebridge/plugins/issues/1211)                               |
 | [homebridge-magic-home-pro](https://www.npmjs.com/package/homebridge-magic-home-pro)                                                       |   2026-08-27  |                               [↗](https://github.com/homebridge/plugins/issues/1192)                               |
