@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **785** verified plugins.
+There are currently **787** verified plugins.
 
 ## Current Requirements
 
@@ -52,6 +52,7 @@ The Homebridge team has verified these plugins:
 | [@atdr/homebridge-philipsair-platform](https://www.npmjs.com/package/@atdr/homebridge-philipsair-platform)                                 |   2026-10-25  |                               [↗](https://github.com/homebridge/plugins/issues/1298)                               |
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint)                                                   |               |                                                                                                                    |
 | [@blckdvc/homebridge-diagral-eone](https://www.npmjs.com/package/@blckdvc/homebridge-diagral-eone)                                         |   2026-12-19  |                               [↗](https://github.com/homebridge/plugins/issues/1464)                               |
+| [@blckdvc/homebridge-tahoma](https://www.npmjs.com/package/@blckdvc/homebridge-tahoma)                                                     |   2026-12-24  |                               [↗](https://github.com/homebridge/plugins/issues/1457)                               |
 | [@boozilla/homebridge-shome](https://www.npmjs.com/package/@boozilla/homebridge-shome)                                                     |  2025-10-02   |                               [↗](https://github.com/homebridge/plugins/issues/877)                                |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit)                                                       |               |                                                                                                                    |
 | [@cecnic1989/homebridge-frigidaire-dehumidifier](https://www.npmjs.com/package/@cecnic1989/homebridge-frigidaire-dehumidifier)             |   2026-07-26  |                               [↗](https://github.com/homebridge/plugins/issues/1006)                               |
@@ -621,6 +622,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-rademacher-homepilot](https://www.npmjs.com/package/homebridge-rademacher-homepilot)                                           |  2023-09-14   |                               [↗](https://github.com/homebridge/plugins/issues/569)                                |
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2)                                                                   |               |                                                                                                                    |
 | [homebridge-rainsoft-remind](https://www.npmjs.com/package/homebridge-rainsoft-remind)                                                     |  2026-01-01   |                               [↗](https://github.com/homebridge/plugins/issues/901)                                |
+| [homebridge-raspberry-monitor](https://www.npmjs.com/package/homebridge-raspberry-monitor)                                                 |   2026-12-24  |                               [↗](https://github.com/homebridge/plugins/issues/1480)                               |
 | [homebridge-ratgdo](https://www.npmjs.com/package/homebridge-ratgdo)                                                                       |               |                                                                                                                    |
 | [homebridge-read-your-meter-pro](https://www.npmjs.com/package/homebridge-read-your-meter-pro)                                             |  2026-08-22   |                               [↗](https://github.com/homebridge/plugins/issues/1176)                               |
 | [homebridge-red-alert-via-kumta](https://www.npmjs.com/package/homebridge-red-alert-via-kumta)                                             |  2023-10-16   |                               [↗](https://github.com/homebridge/plugins/issues/577)                                |
