@@ -13,7 +13,7 @@
 
 Homebridge plugins marked as **verified** have been reviewed by the Homebridge project team to ensure they meet various requirements that encourage best practices and a trouble-free user experience.
 
-There are currently **787** verified plugins.
+There are currently **789** verified plugins.
 
 ## Current Requirements
 
@@ -292,6 +292,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-dyson-bp01](https://www.npmjs.com/package/homebridge-dyson-bp01)                                                               |               |                                                                                                                    |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool)                                                     |               |                                                                                                                    |
 | [homebridge-dyson-solarcycle-morph](https://www.npmjs.com/package/homebridge-dyson-solarcycle-morph)                                       |   2026-10-18  |                               [↗](https://github.com/homebridge/plugins/issues/1234)                               |
+| [homebridge-e-note-ion](https://www.npmjs.com/package/homebridge-e-note-ion)                                                               |   2026-12-25  |                               [↗](https://github.com/homebridge/plugins/issues/1481)                               |
 | [homebridge-easee](https://www.npmjs.com/package/homebridge-easee)                                                                         |               |                                                                                                                    |
 | [homebridge-easy-mqtt](https://www.npmjs.com/package/homebridge-easy-mqtt)                                                                 |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/851)                                |
 | [homebridge-ecobee-status](https://www.npmjs.com/package/homebridge-ecobee-status)                                                         |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/792)                                |
@@ -490,6 +491,7 @@ The Homebridge team has verified these plugins:
 | [homebridge-mitsubishi-wfrac](https://www.npmjs.com/package/homebridge-mitsubishi-wfrac)                                                   |  2025-08-30   |                               [↗](https://github.com/homebridge/plugins/issues/828)                                |
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink)                                                               |               |                                                                                                                    |
 | [homebridge-modern-forms-fans-v2](https://www.npmjs.com/package/homebridge-modern-forms-fans-v2)                                           |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1055)                                |
+| [homebridge-moehlenhoff-alpha2](https://www.npmjs.com/package/homebridge-moehlenhoff-alpha2)                                               |   2026-12-25  |                               [↗](https://github.com/homebridge/plugins/issues/1484)                               |
 | [homebridge-monster-smart-lighting](https://www.npmjs.com/package/homebridge-monster-smart-lighting)                                       |   2026-07-13  |                                [↗](https://github.com/homebridge/plugins/issues/1091)                                |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo)                                                                         |               |                                                                                                                    |
 | [homebridge-moonraker](https://www.npmjs.com/package/homebridge-moonraker)                                                                 |  2024-04-13   |                               [↗](https://github.com/homebridge/plugins/issues/719)                                |
